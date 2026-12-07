@@ -1,0 +1,64 @@
+name: Daily AxManager Plugins Auto-Scan
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: ["main"]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-axplugins-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  sync-axplugins:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Scan AxManager plugins (with rate-limit cooldown retry)
+        run: |
+          set +e
+          python3 scripts/sync_axplugins.py --max-pages 45 --delay 1.2
+          code=$?
+          if [ "$code" -eq 75 ]; then
+            echo "::warning::Hit upstream rate limit; waiting 180 seconds before retrying..."
+            sleep 180
+            python3 scripts/sync_axplugins.py --max-pages 45 --delay 2.0
+            code=$?
+          fi
+          if [ "$code" -ne 0 ] && [ "$code" -ne 75 ]; then
+            exit "$code"
+          fi
+          set -e
+
+      - name: Summarize scan to Job Summary
+        if: always()
+        run: |
+          python3 -c "import json, pathlib; p = pathlib.Path('sync_meta.json'); m = json.loads(p.read_text()) if p.is_file() else {}; print('## AxPlugin Sync Summary'); [print(f'- **{k}**: {v}') for k, v in m.items()]" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit & push updated catalog
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add plugins.json sync_meta.json
+          if git diff --cached --quiet; then
+            echo "No new AxPlugin changes."
+            exit 0
+          fi
+          git commit -m "chore(sync): update AxManager plugin catalog"
+          git push

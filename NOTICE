@@ -1,0 +1,15 @@
+OmniShizuku-AxPlugin — License & Third-Party Notice
+
+1. Catalog Scripts & Automation
+   Repository scripts and index metadata are provided under the Apache License,
+   Version 2.0 (see LICENSE).
+
+2. AxManager Attribution
+   Plugin ecosystem structure inspired by fahrez182/AxManager
+   (https://github.com/fahrez182/AxManager), Apache License 2.0.
+
+3. Third-Party Plugin Listings
+   Entries in `plugins.json` link to external pages and plugin packages indexed
+   from https://www.magiskmodule.com/category/axmanager-plugin. Each listed
+   plugin remains the property and copyright of its respective author. No third-party
+   binary archives are hosted or relicensed by this repository.

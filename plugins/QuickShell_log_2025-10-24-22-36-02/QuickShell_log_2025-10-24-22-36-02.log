@@ -1,0 +1,31 @@
+[command] top -n 1
+[start] pid=21177
+[s[999C[999B[6n[u
+[H[J[?25l
+[H[J[s[999C[999B[6n[uTasks: 751 total,   1 running, 750 sleeping,   0 stopped,   0 zombie
+  Mem:  7885320K total,  7099432K used,   785888K free,     2672K buffers
+ Swap:  4319636K total,  1534264K used,  2785372K free,  2883220K cached
+800%cpu 111%user   4%nice  79%sys 589%idle   0%iow  14%irq   4%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS            
+ 1131 system       -3  -8  11G  61M  44M S 85.7   0.7 486:59.30 surfaceflinger
+21118 u0_a224      10 -10  17G 384M 297M S 46.4   4.9   0:00.96 com.frb.axmanag+
+ 1109 system       -3  -8  11G  10M 8.7M S 21.4   0.1 104:07.32 android.hardwar+
+21177 shell        20   0  10G 5.5M 4.2M R 10.7   0.0   0:00.05 top -n 1
+ 2239 u0_a175      20   0  18G 362M 178M S 10.7   4.6 148:32.43 com.android.sys+
+ 1806 system       18  -2  22G 373M 200M S  7.1   4.8 326:24.72 system_server
+21041 root         20   0    0    0    0 I  3.5   0.0   0:00.34 [kworker/u16:1-+
+20524 root         20   0    0    0    0 I  3.5   0.0   0:02.98 [kworker/u16:4-+
+ 8643 root         20   0    0    0    0 D  3.5   0.0   0:17.79 [kworker/u16:0++
+26374 root         10 -10    0    0    0 S  3.5   0.0   0:36.72 [main_thread]
+17166 root          0 -20    0    0    0 I  3.5   0.0   0:41.84 [kworker/u17:3-+
+18755 u0_a234      10 -10  17G 243M 123M S  3.5   3.1  17:02.95 dev.patrickgold+
+ 1112 system       20   0  10G 4.9M 4.6M S  3.5   0.0   5:07.03 android.hardwar+
+  571 root          0 -20    0    0    0 S  3.5   0.0  33:43.43 [kfps]
+   12 root         20   0    0    0    0 S  3.5   0.0   1:27.19 [ksoftirqd/0]
+21140 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kbase_event]
+20979 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/7:3H-k+
+20972 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/6:2]
+20965 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/7:1-ev+
+20963 root         20   0    0    0    0 I  0.0   0.0   0:00.08 [kworker/1:1-ev+[?25h[999H[K[?25h
+[?25h[999H[K
+[exit] code=0

@@ -1,0 +1,51 @@
+[command] tools --help
+[start] pid=16150
+compact         : Run continuous system compaction
+clear <pkg>     : Wipe application data, including dexopt artifacts
+killa           : Force-stop all user-running applications
+bgrest          : Apply background-restriction app-ops to pkglist
+bglist <mode>   : Manage background app-ops
+                  a = apply restrictions
+                  r = revert
+netpol <mode>   : Manage restrict-background network policy
+                  a = apply
+                  r = revert
+devconf <mode>  : Control device-config settings
+                  a = apply telemetry/analytics disable
+                  r = revert
+softreboot      : Soft reboot control and cleanup
+                  softreboot a  = trigger a soft reboot
+                  softreboot r  = revert changes made by softreboot
+mode <type>     : Set global operating mode
+                  c  = compile
+                  g  = gaming
+                  b  = battery
+                  cp = compact
+                  bs = battery-strict
+                  n  = none / unset mode
+[exit] code=0
+
+[command] clear com.android.vending
+[start] pid=16159
+Freed 199929060 bytes
+Profiles cleared
+Success
+[exit] code=0
+
+[command] tools -bgrest a
+[start] pid=16215
+appops are currently running
+[exit] code=0
+
+[command] tools -netpol a
+[start] pid=18000
+[exit] code=0
+
+[command] devconf a
+[start] pid=18311
+[exit] code=0
+
+[command] tools -mode n
+[start] pid=18823
+[exit] code=0
+

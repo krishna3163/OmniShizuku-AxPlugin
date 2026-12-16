@@ -1,0 +1,14 @@
+        KEY                 VALUE
+cooling_level              2
+cooling_mode	          1
+cooling_profile	        2
+fan_speed	                1
+fan_speed_steps        10
+fan_speed_level	     3
+fan_speed_curve      100
+custom_fan_speed   100
+custom_fan_control  1
+
+
+🚀SUPPORT  SYSTEM  TABLE &  GLOBAL  TABLE🚀
+FOLLOW  MY  TIKTOK  ACCOUNT  rush_tweaks❤️

@@ -1,0 +1,1182 @@
+[command] sh sdcard/Script_Aman_Update_4.8.6_Perfomance.sh
+[start] pid=22349
+🔒 Running without root (Brevent Mode)
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║    ███████╗██████╗ ███████╗    ██╗███╗   ██║     ██╗███████╗ ██████╗████████╗║
+║    ██╔════╝██╔══██╗██╔════╝    ██║████╗  ██║     ██║██╔════╝██╔════╝╚══██╔══╝║
+║    █████╗  ██████╔╝███████╗    ██║██╔██╗ ██║     ██║█████╗  ██║        ██║   ║
+║    ██╔══╝  ██╔═══╝ ╚════██║    ██║██║╚██╗██║██   ██║██╔══╝  ██║        ██║   ║
+║    ██║     ██║     ███████║    ██║██║ ╚████║╚█████╔╝███████╗╚██████╗   ██║   ║
+║    ╚═╝     ╚═╝     ╚══════╝    ╚═╝╚═╝  ╚═══╝ ╚════╝ ╚══════╝ ╚═════╝   ╚═╝   ║
+║                                                                              ║
+║      ULTIMATE PRO MAX - GAMING EDITION v4.8.6                                ║
+║            Updated: 31 December 2025                                         ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+🔷 [PROGRESS] Initializing directories...
+✅ [SUCCESS] Directories initialized (Created: 0, Existed: 5)
+🔷 [PROGRESS] Collecting device information...
+✅ [SUCCESS] Device information collected
+
+╔══════════════════════════════════════════════════════════════════════╗
+║  DEVICE INFORMATION                                                    ║
+╚══════════════════════════════════════════════════════════════════════╝
+   ├─ Model            : SM-A165F
+   ├─ Brand            : samsung
+   ├─ Android          : 16 (SDK 36)
+   ├─ Build ID         : BP2A.250605.031.A3
+   ├─ Build Type       : user
+   ├─ Security Patch   : 2025-12-01
+   ├─ CPU              : arm64-v8a
+   ├─ Hardware         : mt6789
+   ├─ Battery          : 0% (Unknown)
+   ├─ Battery Health   : Unknown
+   ├─ Battery Tech     : Unknown
+   ├─ Temperature      : 0°C
+   ├─ Storage Total    : 224G
+   ├─ Storage Free     : 186G
+   ├─ Memory Total     : 7655MB
+   ├─ Memory Available : MB
+   └─ Base OS          : samsung/a16nsxx/a16:16/BP2A.250605.031.A3/A165FXXU5CYK1:user/release-keys
+
+📋 WHITELIST APPLICATIONS:
+══════════════════════════════════════════════════════════════════
+   1. ⚠️  ✅                                                [Not Installed]
+   2. ⚠️  [SUCCESS]                                          [Not Installed]
+   3. ⚠️  Whitelist                                          [Not Installed]
+   4. ⚠️  loaded                                             [Not Installed]
+   5. ⚠️  from                                               [Not Installed]
+   6. ⚠️  file                                               [Not Installed]
+   7. ✅ com.whatsapp                                       [Installed]
+   8. ✅ com.whatsapp.w4b                                   [Installed]
+   9. ✅ tw.nekomimi.nekogram                               [Installed]
+  10. ✅ com.google.android.gm                              [Installed]
+  11. ✅ com.google.android.apps.maps                       [Installed]
+  12. ✅ com.google.android.googlequicksearchbox            [Installed]
+  13. ✅ com.sec.android.app.camera                         [Installed]
+  14. ✅ com.worldance.drama                                [Installed]
+  15. ✅ com.shopee.id                                      [Installed]
+  16. ✅ com.ss.android.ugc.trill                           [Installed]
+  17. ✅ com.instagram.android                              [Installed]
+══════════════════════════════════════════════════════════════════
+📊 Summary: 11 installed, 6 not installed
+🔷 [PROGRESS] Starting optimization sequence...
+╔══════════════════════════════════════════════════════════════════════╗
+║  SYSTEM WIDE OPTIMIZATIONS                                             ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+🔷 [PROGRESS] System Speed Mode Tweaks...
+    ✅ System Speed Mode: performance
+🔷 [PROGRESS] SPCM System Configuration...
+    ✅ SPCM System Configuration: spcm_enable=true, spcm_kill_skip=true
+🔷 [PROGRESS] SurfaceFlinger System Configuration...
+    ✅ SurfaceFlinger System Configuration: Brightness Zones, FPS & Phase Offsets Optimized
+🔷 [PROGRESS] Input System Configuration...
+    ✅ Input System Configuration: Pointer Speed 7, Fast Dispatch, Touch Boost
+🔷 [PROGRESS] GPS System Configuration...
+    ✅ GPS System Configuration: Optimization Enabled
+🔷 [PROGRESS] Google Play Services Location Tweaks...
+✅ [SUCCESS] Google Play Services Location Configured
+🔷 [PROGRESS] Disabling Blur Effects...
+✅ [SUCCESS] Blur Effects Disabled
+🔷 [PROGRESS] Optimizing Thermal Management...
+✅ [SUCCESS] Thermal Management Optimized
+🔷 [PROGRESS] Network Optimizations...
+✅ [SUCCESS] Network Optimized
+🔷 [PROGRESS] Animation Optimizations...
+✅ [SUCCESS] Animations Optimized
+🟡 [GAMING] Applying Integrated Gaming Boost Tweaks (Whitelist Only)...
+🔷 [PROGRESS] Configuring thermal optimizations for whitelist apps...
+    ✅ Thermal optimizations configured
+🔷 [PROGRESS] Configuring Speed Mode for whitelist apps...
+    ✅ Speed Mode configured (POWER_SAVE_PRE_HIDE_MODE=performance)
+✅ [INPUT] Applying Input Optimizations (Whitelist Only)...
+🔷 [PROGRESS] Configuring input optimizations for whitelist apps...
+    ✅ Input optimizations configured
+🔷 [GPS] Applying GPS Optimizations (Whitelist Only)...
+🔷 [PROGRESS] Configuring GPS optimizations for whitelist apps...
+    ✅ GPS optimizations configured
+🔷 [PROGRESS] Configuring audio optimizations for whitelist apps...
+    ✅ Audio optimizations configured
+🌸 [GAMEBOOST] Applying Latest GameBooster Tweaks for whitelist apps...
+    ✅ Latest GameBooster Tweaks configured (Whitelist Only)
+🔷 [PROGRESS] Configuring extra gaming boost for whitelist apps...
+    ✅ Extra gaming boost configured
+🔷 [PROGRESS] Configuring GPU/Display optimizations for whitelist apps...
+    ✅ GPU/Display optimizations configured
+🔷 [PROGRESS] Configuring GPU-specific optimizations for whitelist apps...
+    ✅ GPU-specific optimizations configured
+🔷 [PROGRESS] Configuring 240Hz refresh rate for whitelist apps...
+    ✅ Refresh rate and AA optimizations configured
+🔷 [PROGRESS] Configuring CPU/Performance optimizations for whitelist apps...
+    ✅ CPU/Performance optimizations configured
+🔷 [PROGRESS] Configuring SurfaceFlinger optimizations for whitelist apps...
+    ✅ SurfaceFlinger optimizations configured
+🟠 [SPCM] Applying SPCM optimizations for whitelist apps...
+    ✅ SPCM optimizations configured (spcm_enable=true)
+🔵 [SURFACEFLINGER] Applying SurfaceFlinger Brightness Zone & FPS Tweaks (Whitelist Only)...
+🔷 [PROGRESS] Configuring SurfaceFlinger Brightness Zones for whitelist apps...
+    ✅ SurfaceFlinger Brightness Zones configured
+🔷 [PROGRESS] Configuring SurfaceFlinger FPS & Refresh Rate for whitelist apps...
+    ✅ SurfaceFlinger FPS & Refresh Rate configured
+🔵 [SURFACEFLINGER] Applying SurfaceFlinger Phase Offset Tweaks (Whitelist Only)...
+🔷 [PROGRESS] Configuring SurfaceFlinger Phase Offsets for whitelist apps...
+    ✅ SurfaceFlinger Phase Offsets configured
+🔷 [PROGRESS] Applying game-specific SurfaceFlinger optimizations...
+    ✅ Game-specific SurfaceFlinger optimizations configured
+🔷 [PROGRESS] Enabling SurfaceFlinger performance monitoring...
+    ✅ SurfaceFlinger performance monitoring enabled
+🔷 [PROGRESS] Applying SurfaceFlinger tuning parameters...
+    ✅ SurfaceFlinger tuning parameters applied
+🔷 [PROGRESS] Verifying SurfaceFlinger optimizations...
+✅ [SUCCESS] SurfaceFlinger Brightness Zone & FPS & Phase Offset Tweaks applied
+
+    ╔════════════════════════════════════════════════════════════════╗
+    ║                  📊 SURFACEFLINGER REPORT                      ║
+    ╠════════════════════════════════════════════════════════════════╣
+    ║  Properties Verified    : 12 /14                       ║
+    ║  Brightness Zones      : ✅ 240:240:240 optimized        ║
+    ║  FPS Configuration     : ✅ 240Hz target                ║
+    ║  Scroll Boost          : ✅ 240Hz                       ║
+    ║  Touch Boost           : ✅ 240Hz                       ║
+    ║  Min FPS               : ✅ 240Hz                       ║
+    ║  Max FPS               : ✅ 240Hz                       ║
+    ║  Peak FPS              : ✅ 240Hz                       ║
+    ║  Early App Phase       : ✅ 500000ns                     ║
+    ║  Early GL Phase        : ✅ 3000000ns                    ║
+    ║  Early Phase           : ✅ 500000ns                     ║
+    ║  Phase as Durations    : ✅ Enabled                      ║
+    ║  Vsync Trace Info      : ✅ Disabled                     ║
+    ║  Speed Mode            : ✅ 1   level                   ║
+    ║  SPCM Integration      : ✅ true                           ║
+    ║  Scope                 : 🔒 Whitelist Only               ║
+    ╚════════════════════════════════════════════════════════════════╝
+🔷 [PROGRESS] Configuring Dalvik/ART runtime optimizations...
+    ✅ Dalvik/ART runtime optimizations configured
+✅ [SUCCESS] Integrated Gaming Boost Tweaks applied with SPCM + SurfaceFlinger + GameBooster + SQLite + Input + GPS optimization (Whitelist Only)
+🟠 [BOOST] Applying Latest SPCM Boost Tweaks (Whitelist & SurfaceFlinger)...
+🔷 [PROGRESS] Boosting SurfaceFlinger (System Critical)...
+🔷 [PROGRESS] Waiting for SystemUI before boosting...
+✅ [SUCCESS] SystemUI detected, proceeding with boost...
+✅ [SUCCESS] SurfaceFlinger boosted with SCHED_SP_FOREGROUND CPUSET_SP_TOP_APP
+🔷 [PROGRESS] Boosting whitelist applications...
+🔷 [PROGRESS] Boosted: com.whatsapp
+🔷 [PROGRESS] Boosted: com.whatsapp.w4b
+🔷 [PROGRESS] Boosted: tw.nekomimi.nekogram
+🔷 [PROGRESS] Boosted: com.google.android.gm
+🔷 [PROGRESS] Boosted: com.google.android.apps.maps
+🔷 [PROGRESS] Boosted: com.google.android.googlequicksearchbox
+🔷 [PROGRESS] Boosted: com.sec.android.app.camera
+🔷 [PROGRESS] Boosted: com.worldance.drama
+🔷 [PROGRESS] Boosted: com.shopee.id
+🔷 [PROGRESS] Boosted: com.ss.android.ugc.trill
+🔷 [PROGRESS] Boosted: com.instagram.android
+🔷 [PROGRESS] Boosting additional system processes...
+🔷 [PROGRESS] System process boosted: system_server
+🔷 [PROGRESS] System process boosted: android.hardware.graphics.composer3
+🔷 [PROGRESS] System process boosted: android.hardware.graphics.composer@2.4
+✅ [SUCCESS] SPCM Boost Tweaks applied
+
+    ╔════════════════════════════════════════════════════════════════╗
+    ║                  📊 SPCM BOOST REPORT                          ║
+    ╠════════════════════════════════════════════════════════════════╣
+    ║  Whitelist Apps Boosted  : 11 /17 apps                  ║
+    ║  SurfaceFlinger Boost    : ✅ Applied                      ║
+    ║  Boost Profile           : SCHED_SP_FOREGROUND CPUSET_SP_TOP_APP ║
+    ║  SystemUI Wait           : true                           ║
+    ║  Scope                   : 🔒 Whitelist Only               ║
+    ╚════════════════════════════════════════════════════════════════╝
+
+╔══════════════════════════════════════════════════════════════════════╗
+🟠 [BOOST] Starting SPCM Boost Service (Background)...
+✅ [SUCCESS] SPCM Boost Service started (PID: 2704)
+║  PERFORMANCE MODE - WHITELIST APPLICATIONS                             ║
+╚══════════════════════════════════════════════════════════════════════╝
+⚡ Performance Mode: com.whatsapp
+🔷 [PROGRESS] Applying Speed Mode optimization for com.whatsapp...
+    ├─ Speed Mode: ✅ Enabled (POWER_SAVE_PRE_HIDE_MODE=performance)
+    ├─ SPCM: ✅ Enabled (spcm_kill_skip=true)
+    ├─ Input Optimization: ✅ Pointer Speed 7, Fast Dispatch, Touch Boost
+    ├─ GPS Optimization: ✅ Enabled
+    ├─ Game Driver: ✅ Enabled
+    ├─ Security Center: ✅ Performance Mode
+    ├─ Power Mode: ✅ Performance
+    ├─ CPU/GPU Boost: ✅ Enabled
+    └─ Thermal Override: ✅ Applied
+⚡ Performance Mode: com.whatsapp.w4b
+🔷 [PROGRESS] Applying Speed Mode optimization for com.whatsapp.w4b...
+    ├─ Speed Mode: ✅ Enabled (POWER_SAVE_PRE_HIDE_MODE=performance)
+    ├─ SPCM: ✅ Enabled (spcm_kill_skip=true)
+    ├─ Input Optimization: ✅ Pointer Speed 7, Fast Dispatch, Touch Boost
+    ├─ GPS Optimization: ✅ Enabled
+    ├─ Game Driver: ✅ Enabled
+    ├─ Security Center: ✅ Performance Mode
+    ├─ Power Mode: ✅ Performance
+    ├─ CPU/GPU Boost: ✅ Enabled
+    └─ Thermal Override: ✅ Applied
+⚡ Performance Mode: tw.nekomimi.nekogram
+🔷 [PROGRESS] Applying Speed Mode optimization for tw.nekomimi.nekogram...
+    ├─ Speed Mode: ✅ Enabled (POWER_SAVE_PRE_HIDE_MODE=performance)
+    ├─ SPCM: ✅ Enabled (spcm_kill_skip=true)
+    ├─ Input Optimization: ✅ Pointer Speed 7, Fast Dispatch, Touch Boost
+    ├─ GPS Optimization: ✅ Enabled
+    ├─ Game Driver: ✅ Enabled
+    ├─ Security Center: ✅ Performance Mode
+    ├─ Power Mode: ✅ Performance
+    ├─ CPU/GPU Boost: ✅ Enabled
+    └─ Thermal Override: ✅ Applied
+⚡ Performance Mode: com.google.android.gm
+🔷 [PROGRESS] Applying Speed Mode optimization for com.google.android.gm...
+    ├─ Speed Mode: ✅ Enabled (POWER_SAVE_PRE_HIDE_MODE=performance)
+    ├─ SPCM: ✅ Enabled (spcm_kill_skip=true)
+    ├─ Input Optimization: ✅ Pointer Speed 7, Fast Dispatch, Touch Boost
+    ├─ GPS Optimization: ✅ Enabled
+    ├─ Game Driver: ✅ Enabled
+    ├─ Security Center: ✅ Performance Mode
+    ├─ Power Mode: ✅ Performance
+    ├─ CPU/GPU Boost: ✅ Enabled
+    └─ Thermal Override: ✅ Applied
+⚡ Performance Mode: com.google.android.apps.maps
+🔷 [PROGRESS] Applying Speed Mode optimization for com.google.android.apps.maps...
+    ├─ Speed Mode: ✅ Enabled (POWER_SAVE_PRE_HIDE_MODE=performance)
+    ├─ SPCM: ✅ Enabled (spcm_kill_skip=true)
+    ├─ Input Optimization: ✅ Pointer Speed 7, Fast Dispatch, Touch Boost
+    ├─ GPS Optimization: ✅ Enabled
+    ├─ Game Driver: ✅ Enabled
+    ├─ Security Center: ✅ Performance Mode
+    ├─ Power Mode: ✅ Performance
+    ├─ CPU/GPU Boost: ✅ Enabled
+    └─ Thermal Override: ✅ Applied
+⚡ Performance Mode: com.google.android.googlequicksearchbox
+🔷 [PROGRESS] Applying Speed Mode optimization for com.google.android.googlequicksearchbox...
+    ├─ Speed Mode: ✅ Enabled (POWER_SAVE_PRE_HIDE_MODE=performance)
+    ├─ SPCM: ✅ Enabled (spcm_kill_skip=true)
+    ├─ Input Optimization: ✅ Pointer Speed 7, Fast Dispatch, Touch Boost
+    ├─ GPS Optimization: ✅ Enabled
+    ├─ Game Driver: ✅ Enabled
+    ├─ Security Center: ✅ Performance Mode
+    ├─ Power Mode: ✅ Performance
+    ├─ CPU/GPU Boost: ✅ Enabled
+    └─ Thermal Override: ✅ Applied
+⚡ Performance Mode: com.sec.android.app.camera
+🔷 [PROGRESS] Applying Speed Mode optimization for com.sec.android.app.camera...
+    ├─ Speed Mode: ✅ Enabled (POWER_SAVE_PRE_HIDE_MODE=performance)
+    ├─ SPCM: ✅ Enabled (spcm_kill_skip=true)
+    ├─ Input Optimization: ✅ Pointer Speed 7, Fast Dispatch, Touch Boost
+    ├─ GPS Optimization: ✅ Enabled
+    ├─ Game Driver: ✅ Enabled
+    ├─ Security Center: ✅ Performance Mode
+    ├─ Power Mode: ✅ Performance
+    ├─ CPU/GPU Boost: ✅ Enabled
+    └─ Thermal Override: ✅ Applied
+⚡ Performance Mode: com.worldance.drama
+🔷 [PROGRESS] Applying Speed Mode optimization for com.worldance.drama...
+    ├─ Speed Mode: ✅ Enabled (POWER_SAVE_PRE_HIDE_MODE=performance)
+    ├─ SPCM: ✅ Enabled (spcm_kill_skip=true)
+    ├─ Input Optimization: ✅ Pointer Speed 7, Fast Dispatch, Touch Boost
+    ├─ GPS Optimization: ✅ Enabled
+    ├─ Game Driver: ✅ Enabled
+    ├─ Security Center: ✅ Performance Mode
+    ├─ Power Mode: ✅ Performance
+    ├─ CPU/GPU Boost: ✅ Enabled
+    └─ Thermal Override: ✅ Applied
+⚡ Performance Mode: com.shopee.id
+🔷 [PROGRESS] Applying Speed Mode optimization for com.shopee.id...
+    ├─ Speed Mode: ✅ Enabled (POWER_SAVE_PRE_HIDE_MODE=performance)
+    ├─ SPCM: ✅ Enabled (spcm_kill_skip=true)
+    ├─ Input Optimization: ✅ Pointer Speed 7, Fast Dispatch, Touch Boost
+    ├─ GPS Optimization: ✅ Enabled
+    ├─ Game Driver: ✅ Enabled
+    ├─ Security Center: ✅ Performance Mode
+    ├─ Power Mode: ✅ Performance
+    ├─ CPU/GPU Boost: ✅ Enabled
+    └─ Thermal Override: ✅ Applied
+⚡ Performance Mode: com.ss.android.ugc.trill
+🔷 [PROGRESS] Applying Speed Mode optimization for com.ss.android.ugc.trill...
+    ├─ Speed Mode: ✅ Enabled (POWER_SAVE_PRE_HIDE_MODE=performance)
+    ├─ SPCM: ✅ Enabled (spcm_kill_skip=true)
+    ├─ Input Optimization: ✅ Pointer Speed 7, Fast Dispatch, Touch Boost
+    ├─ GPS Optimization: ✅ Enabled
+    ├─ Game Driver: ✅ Enabled
+    ├─ Security Center: ✅ Performance Mode
+    ├─ Power Mode: ✅ Performance
+    ├─ CPU/GPU Boost: ✅ Enabled
+    └─ Thermal Override: ✅ Applied
+⚡ Performance Mode: com.instagram.android
+🔷 [PROGRESS] Applying Speed Mode optimization for com.instagram.android...
+    ├─ Speed Mode: ✅ Enabled (POWER_SAVE_PRE_HIDE_MODE=performance)
+    ├─ SPCM: ✅ Enabled (spcm_kill_skip=true)
+    ├─ Input Optimization: ✅ Pointer Speed 7, Fast Dispatch, Touch Boost
+    ├─ GPS Optimization: ✅ Enabled
+    ├─ Game Driver: ✅ Enabled
+    ├─ Security Center: ✅ Performance Mode
+    ├─ Power Mode: ✅ Performance
+    ├─ CPU/GPU Boost: ✅ Enabled
+    └─ Thermal Override: ✅ Applied
+══════════════════════════════════════════════════════════════════
+📊 PERFORMANCE MODE REPORT:
+   ├─ Total Apps      : 17
+   ├─ Success         : 11
+   └─ Skipped/Failed  : 6
+══════════════════════════════════════════════════════════════════
+
+╔══════════════════════════════════════════════════════════════════════╗
+║  WHITELIST SPECIFIC OPTIMIZATIONS                                      ║
+╚══════════════════════════════════════════════════════════════════════╝
+🔷 [PROGRESS] Optimizing: com.whatsapp
+Added: com.whatsapp
+    ✅ com.whatsapp (with Speed Mode & SPCM & SurfaceFlinger & Input & GPS)
+🔷 [PROGRESS] Optimizing: com.whatsapp.w4b
+Added: com.whatsapp.w4b
+    ✅ com.whatsapp.w4b (with Speed Mode & SPCM & SurfaceFlinger & Input & GPS)
+🔷 [PROGRESS] Optimizing: tw.nekomimi.nekogram
+Added: tw.nekomimi.nekogram
+    ✅ tw.nekomimi.nekogram (with Speed Mode & SPCM & SurfaceFlinger & Input & GPS)
+🔷 [PROGRESS] Optimizing: com.google.android.gm
+Added: com.google.android.gm
+    ✅ com.google.android.gm (with Speed Mode & SPCM & SurfaceFlinger & Input & GPS)
+🔷 [PROGRESS] Optimizing: com.google.android.apps.maps
+Added: com.google.android.apps.maps
+    ✅ com.google.android.apps.maps (with Speed Mode & SPCM & SurfaceFlinger & Input & GPS)
+🔷 [PROGRESS] Optimizing: com.google.android.googlequicksearchbox
+Added: com.google.android.googlequicksearchbox
+    ✅ com.google.android.googlequicksearchbox (with Speed Mode & SPCM & SurfaceFlinger & Input & GPS)
+🔷 [PROGRESS] Optimizing: com.sec.android.app.camera
+Added: com.sec.android.app.camera
+    ✅ com.sec.android.app.camera (with Speed Mode & SPCM & SurfaceFlinger & Input & GPS)
+🔷 [PROGRESS] Optimizing: com.worldance.drama
+Added: com.worldance.drama
+    ✅ com.worldance.drama (with Speed Mode & SPCM & SurfaceFlinger & Input & GPS)
+🔷 [PROGRESS] Optimizing: com.shopee.id
+Added: com.shopee.id
+    ✅ com.shopee.id (with Speed Mode & SPCM & SurfaceFlinger & Input & GPS)
+🔷 [PROGRESS] Optimizing: com.ss.android.ugc.trill
+Added: com.ss.android.ugc.trill
+    ✅ com.ss.android.ugc.trill (with Speed Mode & SPCM & SurfaceFlinger & Input & GPS)
+🔷 [PROGRESS] Optimizing: com.instagram.android
+Added: com.instagram.android
+    ✅ com.instagram.android (with Speed Mode & SPCM & SurfaceFlinger & Input & GPS)
+✅ [SUCCESS] Whitelist Optimizations: 11 apps optimized
+
+╔══════════════════════════════════════════════════════════════════════╗
+║  ADVANCED OVERLAY - WHITELIST APPLICATIONS                             ║
+╚══════════════════════════════════════════════════════════════════════╝
+🎯 Advanced Overlay: com.whatsapp
+   ├─ Mode: 2 | FPS: 240 | Downscale: 1.0
+   └─ ✅ Overlay Applied with Speed Mode & SPCM & SurfaceFlinger & Input & GPS
+🎯 Advanced Overlay: com.whatsapp.w4b
+   ├─ Mode: 2 | FPS: 240 | Downscale: 1.0
+   └─ ✅ Overlay Applied with Speed Mode & SPCM & SurfaceFlinger & Input & GPS
+🎯 Advanced Overlay: tw.nekomimi.nekogram
+   ├─ Mode: 2 | FPS: 240 | Downscale: 1.0
+   └─ ✅ Overlay Applied with Speed Mode & SPCM & SurfaceFlinger & Input & GPS
+🎯 Advanced Overlay: com.google.android.gm
+   ├─ Mode: 2 | FPS: 240 | Downscale: 1.0
+   └─ ✅ Overlay Applied with Speed Mode & SPCM & SurfaceFlinger & Input & GPS
+🎯 Advanced Overlay: com.google.android.apps.maps
+   ├─ Mode: 2 | FPS: 240 | Downscale: 1.0
+   └─ ✅ Overlay Applied with Speed Mode & SPCM & SurfaceFlinger & Input & GPS
+🎯 Advanced Overlay: com.google.android.googlequicksearchbox
+   ├─ Mode: 2 | FPS: 240 | Downscale: 1.0
+   └─ ✅ Overlay Applied with Speed Mode & SPCM & SurfaceFlinger & Input & GPS
+🎯 Advanced Overlay: com.sec.android.app.camera
+   ├─ Mode: 2 | FPS: 240 | Downscale: 1.0
+   └─ ✅ Overlay Applied with Speed Mode & SPCM & SurfaceFlinger & Input & GPS
+🎯 Advanced Overlay: com.worldance.drama
+   ├─ Mode: 2 | FPS: 240 | Downscale: 1.0
+   └─ ✅ Overlay Applied with Speed Mode & SPCM & SurfaceFlinger & Input & GPS
+🎯 Advanced Overlay: com.shopee.id
+   ├─ Mode: 2 | FPS: 240 | Downscale: 1.0
+   └─ ✅ Overlay Applied with Speed Mode & SPCM & SurfaceFlinger & Input & GPS
+🎯 Advanced Overlay: com.ss.android.ugc.trill
+   ├─ Mode: 2 | FPS: 240 | Downscale: 1.0
+   └─ ✅ Overlay Applied with Speed Mode & SPCM & SurfaceFlinger & Input & GPS
+🎯 Advanced Overlay: com.instagram.android
+   ├─ Mode: 2 | FPS: 240 | Downscale: 1.0
+   └─ ✅ Overlay Applied with Speed Mode & SPCM & SurfaceFlinger & Input & GPS
+══════════════════════════════════════════════════════════════════
+📊 OVERLAY REPORT: 11/17 successful
+══════════════════════════════════════════════════════════════════
+
+╔══════════════════════════════════════════════════════════════════════╗
+║  DEXAOT OPTIMIZATIONS                                                  ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+🔷 [PROGRESS] Global DEXAOT Settings...
+    ✅ USAP Pool Configured
+    ✅ ART Memory Optimized
+    ✅ Dex2OAT Configured
+🔷 [PROGRESS] Whitelist DEXAOT Settings...
+    ✅ Whitelist DEXAOT Applied with SPCM & SurfaceFlinger & Input & GPS
+✅ [SUCCESS] DEXAOT Optimizations Complete
+
+╔══════════════════════════════════════════════════════════════════════╗
+║  GPU & RENDERING OPTIMIZATIONS                                         ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+🔷 [PROGRESS] GPU Driver Settings...
+    ✅ GPU Debug Layers Enabled
+🔷 [PROGRESS] GPU Rendering Props...
+    ✅ GPU Hardware Acceleration Enabled
+🔷 [PROGRESS] Texture Cache Settings...
+    ✅ Texture Cache Optimized
+🔷 [PROGRESS] VSYNC Override for Whitelist...
+    ✅ VSYNC Override Applied with SPCM & SurfaceFlinger & Input & GPS
+✅ [SUCCESS] GPU Optimizations Complete with SPCM & SurfaceFlinger & Input & GPS
+
+╔══════════════════════════════════════════════════════════════════════╗
+║  SURFACEFLINGER & HWUI OPTIMIZATIONS                                   ║
+╚══════════════════════════════════════════════════════════════════════╝
+🔷 [PROGRESS] SurfaceFlinger RenderEngine...
+    ✅ RenderEngine Flags Applied
+🔷 [PROGRESS] HWUI Flags...
+    ✅ HWUI Flags Applied
+🔷 [PROGRESS] FPS & Refresh Rate Tweaks...
+    ✅ FPS Tweaks Applied
+🔷 [PROGRESS] SurfaceFlinger Phase Offset Tweaks...
+    ✅ SurfaceFlinger Phase Offsets Applied
+🔷 [PROGRESS] SPCM SurfaceFlinger Optimizations...
+    ✅ SPCM SurfaceFlinger Optimized
+🔷 [PROGRESS] SurfaceFlinger Brightness Zone Optimizations...
+    ✅ SurfaceFlinger Brightness Zones Optimized
+✅ [SUCCESS] SurfaceFlinger/HWUI Enhanced for 11 whitelist apps
+
+╔══════════════════════════════════════════════════════════════════════╗
+║  MONSTER MULTITASKING - WHITELIST APPLICATIONS ONLY                    ║
+╚══════════════════════════════════════════════════════════════════════╝
+🔷 [PROGRESS] Applying Monster Multitasking Configuration...
+    📊 Monster Multitasking Parameters:
+        ├─ Max Cached Processes: 192
+        ├─ GC Timeout: 1000ms
+        ├─ Background Settle Time: 600000ms
+        ├─ Service Restart Duration: 500ms
+        └─ Content Provider Retain: 999999999ms
+    ⚠️  ✅: Not installed (skipped)
+    ⚠️  [SUCCESS]: Not installed (skipped)
+    ⚠️  Whitelist: Not installed (skipped)
+    ⚠️  loaded: Not installed (skipped)
+    ⚠️  from: Not installed (skipped)
+    ⚠️  file: Not installed (skipped)
+🔷 [PROGRESS] Configuring Monster Multitasking for: com.whatsapp
+    ✅ com.whatsapp: Monster Multitasking configured with SPCM & SurfaceFlinger & Input & GPS
+🔷 [PROGRESS] Configuring Monster Multitasking for: com.whatsapp.w4b
+    ✅ com.whatsapp.w4b: Monster Multitasking configured with SPCM & SurfaceFlinger & Input & GPS
+🔷 [PROGRESS] Configuring Monster Multitasking for: tw.nekomimi.nekogram
+    ✅ tw.nekomimi.nekogram: Monster Multitasking configured with SPCM & SurfaceFlinger & Input & GPS
+🔷 [PROGRESS] Configuring Monster Multitasking for: com.google.android.gm
+    ✅ com.google.android.gm: Monster Multitasking configured with SPCM & SurfaceFlinger & Input & GPS
+🔷 [PROGRESS] Configuring Monster Multitasking for: com.google.android.apps.maps
+    ✅ com.google.android.apps.maps: Monster Multitasking configured with SPCM & SurfaceFlinger & Input & GPS
+🔷 [PROGRESS] Configuring Monster Multitasking for: com.google.android.googlequicksearchbox
+    ✅ com.google.android.googlequicksearchbox: Monster Multitasking configured with SPCM & SurfaceFlinger & Input & GPS
+🔷 [PROGRESS] Configuring Monster Multitasking for: com.sec.android.app.camera
+    ✅ com.sec.android.app.camera: Monster Multitasking configured with SPCM & SurfaceFlinger & Input & GPS
+🔷 [PROGRESS] Configuring Monster Multitasking for: com.worldance.drama
+    ✅ com.worldance.drama: Monster Multitasking configured with SPCM & SurfaceFlinger & Input & GPS
+🔷 [PROGRESS] Configuring Monster Multitasking for: com.shopee.id
+    ✅ com.shopee.id: Monster Multitasking configured with SPCM & SurfaceFlinger & Input & GPS
+🔷 [PROGRESS] Configuring Monster Multitasking for: com.ss.android.ugc.trill
+    ✅ com.ss.android.ugc.trill: Monster Multitasking configured with SPCM & SurfaceFlinger & Input & GPS
+🔷 [PROGRESS] Configuring Monster Multitasking for: com.instagram.android
+    ✅ com.instagram.android: Monster Multitasking configured with SPCM & SurfaceFlinger & Input & GPS
+🔷 [PROGRESS] Applying global multitasking optimizations...
+    ✅ Global Multitasking: Configured with SPCM & SurfaceFlinger & Input & GPS
+    ✅ Whitelist Apps Configured: 11/17 apps
+🔷 [PROGRESS] Verifying Monster Multitasking Settings...
+✅ [SUCCESS] Monster Multitasking Applied for Whitelist Only with SPCM & SurfaceFlinger & Input & GPS
+
+    ╔════════════════════════════════════════════════════════════════╗
+    ║                MONSTER MULTITASKING STATUS                     ║
+    ╠════════════════════════════════════════════════════════════════╣
+    ║  🔒 Scope          : Whitelist Applications Only               ║
+    ║  📊 Configured     : 11/17 apps           ║
+    ║  🚀 Max Cached     : 192 processes                            ║
+    ║  ⚡ GC Timeout     : 1000ms                                   ║
+    ║  🔧 Service Restart: 500ms                                    ║
+    ║  🎯 Background     : 600000ms settle time                     ║
+    ║  🔒 System-wide    : Optimized for whitelist support          ║
+    ║  ⚡ SPCM Enabled    : true                                  ║
+    ║  ⚡ SPCM Kill Skip  : true                                ║
+    ║  🎯 SurfaceFlinger  : Brightness Zones & FPS & Phase Offsets   ║
+    ║  🎮 Input          : Pointer Speed 7, Fast Dispatch, Boost    ║
+    ║  📍 GPS            : Optimization Enabled                     ║
+    ╚════════════════════════════════════════════════════════════════╝
+
+    ℹ️  Note: Monster Multitasking is optimized for whitelist applications.
+        Applications can keep more processes cached for instant switching.
+        Background services are managed more efficiently for better RAM usage.
+        SPCM optimization enhances process management and kill behavior.
+        SurfaceFlinger optimization provides better brightness, FPS and phase offset control.
+        Input optimization provides faster pointer speed and touch response.
+        GPS optimization provides faster location acquisition.
+
+╔══════════════════════════════════════════════════════════════════════╗
+║  MEMORY MANAGEMENT OPTIMIZATIONS                                       ║
+╚══════════════════════════════════════════════════════════════════════╝
+🔷 [PROGRESS] Activity Manager Settings...
+    ✅ Activity Manager Configured
+🔷 [PROGRESS] Dalvik VM Settings...
+    ✅ Dalvik VM Optimized
+🔷 [PROGRESS] HWUI Cache Settings...
+    ✅ HWUI Cache Optimized
+🔷 [PROGRESS] SPCM Memory Management...
+    ✅ SPCM Memory Management Configured
+🔷 [PROGRESS] SurfaceFlinger Memory Management...
+    ✅ SurfaceFlinger Memory Management Configured
+🔷 [PROGRESS] Input Memory Management...
+    ✅ Input Memory Management Configured
+🔷 [PROGRESS] GPS Memory Management...
+    ✅ GPS Memory Management Configured
+✅ [SUCCESS] Memory Management Complete with SPCM & SurfaceFlinger & Input & GPS
+
+╔══════════════════════════════════════════════════════════════════════╗
+║  ADAPTIVE REFRESH RATE LOCK - WHITELIST APPLICATIONS ONLY              ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+🔷 [PROGRESS] Detecting maximum display refresh rate...
+🔷 [PROGRESS] Detected maximum refresh rate: Hz
+🔷 [PROGRESS] Applying adaptive refresh rate: 240Hz for whitelist apps
+    📊 Total Whitelist Apps: 17
+    ⚠️  ✅: Not installed (skipped)
+    ⚠️  [SUCCESS]: Not installed (skipped)
+    ⚠️  Whitelist: Not installed (skipped)
+    ⚠️  loaded: Not installed (skipped)
+    ⚠️  from: Not installed (skipped)
+    ⚠️  file: Not installed (skipped)
+🔷 [PROGRESS] Configuring adaptive refresh rate for: com.whatsapp
+    ✅ com.whatsapp: 240Hz configured with SPCM & SurfaceFlinger & Input & GPS
+🔷 [PROGRESS] Configuring adaptive refresh rate for: com.whatsapp.w4b
+    ✅ com.whatsapp.w4b: 240Hz configured with SPCM & SurfaceFlinger & Input & GPS
+🔷 [PROGRESS] Configuring adaptive refresh rate for: tw.nekomimi.nekogram
+    ✅ tw.nekomimi.nekogram: 240Hz configured with SPCM & SurfaceFlinger & Input & GPS
+🔷 [PROGRESS] Configuring adaptive refresh rate for: com.google.android.gm
+    ✅ com.google.android.gm: 240Hz configured with SPCM & SurfaceFlinger & Input & GPS
+🔷 [PROGRESS] Configuring adaptive refresh rate for: com.google.android.apps.maps
+    ✅ com.google.android.apps.maps: 240Hz configured with SPCM & SurfaceFlinger & Input & GPS
+🔷 [PROGRESS] Configuring adaptive refresh rate for: com.google.android.googlequicksearchbox
+    ✅ com.google.android.googlequicksearchbox: 240Hz configured with SPCM & SurfaceFlinger & Input & GPS
+🔷 [PROGRESS] Configuring adaptive refresh rate for: com.sec.android.app.camera
+    ✅ com.sec.android.app.camera: 240Hz configured with SPCM & SurfaceFlinger & Input & GPS
+🔷 [PROGRESS] Configuring adaptive refresh rate for: com.worldance.drama
+    ✅ com.worldance.drama: 240Hz configured with SPCM & SurfaceFlinger & Input & GPS
+🔷 [PROGRESS] Configuring adaptive refresh rate for: com.shopee.id
+    ✅ com.shopee.id: 240Hz configured with SPCM & SurfaceFlinger & Input & GPS
+🔷 [PROGRESS] Configuring adaptive refresh rate for: com.ss.android.ugc.trill
+    ✅ com.ss.android.ugc.trill: 240Hz configured with SPCM & SurfaceFlinger & Input & GPS
+🔷 [PROGRESS] Configuring adaptive refresh rate for: com.instagram.android
+    ✅ com.instagram.android: 240Hz configured with SPCM & SurfaceFlinger & Input & GPS
+🔷 [PROGRESS] Applying per-app performance optimizations...
+    ✅ Whitelist Apps Configured: 11/17 apps
+🔷 [PROGRESS] Verifying Adaptive Refresh Rate Settings...
+✅ [SUCCESS] Adaptive Refresh Rate Lock Applied for Whitelist Only with SPCM & SurfaceFlinger & Input & GPS
+
+    ╔════════════════════════════════════════════════════════════════╗
+    ║              ADAPTIVE REFRESH RATE LOCK STATUS                 ║
+    ╠════════════════════════════════════════════════════════════════╣
+    ║  🔒 Scope          : Whitelist Applications Only               ║
+    ║  📊 Configured     : 11/17 apps           ║
+    ║  ⚡ Detected Max   : Hz                     ║
+    ║  🔄 Applied Rate   : 240Hz               ║
+    ║  🎯 Mode           : Per-App Configuration                    ║
+    ║  🔧 Adaptive Logic : 240/165/144/120/90Hz detection           ║
+    ║  ⚡ Speed Mode     : Integrated with refresh rate             ║
+    ║  ⚡ SPCM Mode      : spcm_enable=true                 ║
+    ║  ⚡ SPCM Kill Skip  : true                         ║
+    ║  🎯 SurfaceFlinger  : Brightness Zones, FPS & Phase Offsets   ║
+    ║  🎮 Input          : Pointer Speed 7, Fast Dispatch, Boost    ║
+    ║  📍 GPS            : Optimization Enabled                     ║
+    ║  🔒 System-wide    : Not modified (Whitelist Only)            ║
+    ╚════════════════════════════════════════════════════════════════╝
+
+    ℹ️  Note: Adaptive refresh rate is ONLY applied to whitelist applications.
+        System detects maximum display rate: Hz
+        Applied optimal rate: 240Hz
+        Speed Mode integrated for enhanced refresh rate performance
+        SPCM optimization improves display process management
+        SurfaceFlinger optimization provides better brightness, FPS and phase offset control
+        Input optimization provides faster pointer speed and touch response
+        GPS optimization provides faster location acquisition
+
+╔══════════════════════════════════════════════════════════════════════╗
+║  BATTERY OPTIMIZATION CONTROL                                          ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+🔷 [PROGRESS] Disabling Battery Optimization for Whitelist...
+    ✅ 11 apps whitelisted from Doze
+🔷 [PROGRESS] Power Settings...
+    ✅ Performance Power Mode Enabled
+🔷 [PROGRESS] SPCM Power Management...
+    ✅ SPCM Power Management Configured
+🔷 [PROGRESS] SurfaceFlinger Power Management...
+    ✅ SurfaceFlinger Power Management Configured
+🔷 [PROGRESS] Input Power Management...
+    ✅ Input Power Management Configured
+🔷 [PROGRESS] GPS Power Management...
+    ✅ GPS Power Management Configured
+✅ [SUCCESS] Battery Optimization Configured with SPCM & SurfaceFlinger & Input & GPS
+
+╔══════════════════════════════════════════════════════════════════════╗
+║  NETWORK OPTIMIZATIONS                                                 ║
+╚══════════════════════════════════════════════════════════════════════╝
+🔷 [PROGRESS] TCP/IP Buffer Sizes...
+    ✅ TCP Buffers Configured
+🔷 [PROGRESS] DNS Settings...
+    ✅ DNS: Cloudflare (1.1.1.1)
+🔷 [PROGRESS] WiFi Settings...
+    ✅ WiFi Optimized
+🔷 [PROGRESS] SPCM Network Management...
+    ✅ SPCM Network Management Configured
+🔷 [PROGRESS] SurfaceFlinger Network Management...
+    ✅ SurfaceFlinger Network Management Configured
+🔷 [PROGRESS] Input Network Management...
+    ✅ Input Network Management Configured
+🔷 [PROGRESS] GPS Network Management...
+    ✅ GPS Network Management Configured
+✅ [SUCCESS] Network Optimizations Complete with SPCM & SurfaceFlinger & Input & GPS
+
+╔══════════════════════════════════════════════════════════════════════╗
+║  SECURITY & PERMISSIONS                                                ║
+╚══════════════════════════════════════════════════════════════════════╝
+🔷 [PROGRESS] Granting Permissions to Whitelist...
+    ✅ 11 apps granted background permissions with SPCM & SurfaceFlinger & Input & GPS
+✅ [SUCCESS] Security Optimizations Complete with SPCM & SurfaceFlinger & Input & GPS
+
+╔══════════════════════════════════════════════════════════════════════╗
+║  COMPREHENSIVE CLEANUP & OPTIMIZATION                                  ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+🔷 [PROGRESS] Cleaning System Caches...
+
+╔══════════════════════════════════════════════════════════════════════╗
+║  ADVANCED CACHE MANAGEMENT SYSTEM                                      ║
+╚══════════════════════════════════════════════════════════════════════╝
+🟣 [CACHE] Initializing Advanced Cache Management System...
+✅ [SUCCESS] Cache Management System initialized
+┌──────────────────────────────────────────────────────────────────────┐
+│  Phase 1: System Cache Optimization                                    │
+└──────────────────────────────────────────────────────────────────────┘
+🟣 [CACHE] Trimming system caches with intelligent sizing...
+🔷 [PROGRESS] Calculated trim size: 274G (Disk: 224G + Margin: 50G)
+✅ [SUCCESS] System cache trimmed with 274G limit
+🔷 [PROGRESS] Cleaning additional system caches...
+✅ [SUCCESS] System cache optimization completed
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  Phase 2: Application Cache Cleaning                                   │
+└──────────────────────────────────────────────────────────────────────┘
+🟣 [CACHE] Starting intelligent app cache cleanup with protection...
+🟣 [CACHE] Foreground app detected: wmt_launcher (will be skipped)
+🟣 [CACHE] Clearing app caches over 15MB…
+🔷 [PROGRESS] Cleaning thumbnail caches...
+🔷 [PROGRESS] Cleared thumbnails: .thumbnails (1340KB)
+✅ [SUCCESS] Thumbnail cache freed: 1MB
+🔷 [PROGRESS] Cleaning temporary files...
+✅ [SUCCESS] App cache cleanup completed
+
+    📊 CACHE CLEANUP REPORT:
+    ┌──────────────────────────────────────────────────────────────────────┐
+    │  Apps Cleaned          : 0                     │
+    │  Apps Skipped          : 0                     │
+    │  System Apps Protected : 0                     │
+    │  Failed Attempts       : 0                     │
+    │  Total Space Freed     : 1340            KB    │
+    │  (~1 MB)                                │
+    └──────────────────────────────────────────────────────────────────────┘
+✅ [SUCCESS] Total cache freed: 1MB
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  Phase 3: Runtime Cache Optimization                                   │
+└──────────────────────────────────────────────────────────────────────┘
+🟣 [CACHE] Optimizing Dalvik/ART cache...
+🔷 [PROGRESS] Running background dex optimization...
+Job running...  To cancel it, run 'pm bg-dexopt-job --cancel'. in a separate shell.
+Job finished. See logs for details
+✅ [SUCCESS] Background DEX optimization scheduled
+🔷 [PROGRESS] Cleaning stale optimization files...
+✅ [SUCCESS] Dalvik/ART cache optimized
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  Phase 4: Memory Cache Optimization                                    │
+└──────────────────────────────────────────────────────────────────────┘
+🌸 [MEMORY] Managing memory caches...
+🟡 [WARNING] Cannot drop caches (permission denied)
+🔷 [PROGRESS] Triggering garbage collection...
+Unknown command: force-gc
+Broadcasting: Intent { act=android.intent.action.GARBAGE_COLLECT flg=0x400000 }
+Broadcast completed: result=0
+🔷 [PROGRESS] GC broadcast sent
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  Phase 5: Storage Optimization                                         │
+└──────────────────────────────────────────────────────────────────────┘
+🔷 [PROGRESS] Syncing filesystems...
+✅ [SUCCESS] Filesystems synced
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  Cache Statistics                                                      │
+└──────────────────────────────────────────────────────────────────────┘
+    📊 Total Apps Cleaned:  0
+✅ [SUCCESS] Advanced Cache Management Complete
+🔷 [PROGRESS] Optimizing Whitelist Apps (Safe Mode)...
+    ✅ 11 apps compiled (no data loss)
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  FSTRIM Storage Optimization                                           │
+└──────────────────────────────────────────────────────────────────────┘
+🔷 [PROGRESS] Detecting FSTRIM binary...
+✅ [SUCCESS] FSTRIM detected: Direct command
+    ╔════════════════════════════════════════════════════════╗
+    ║     📀 FSTRIM Optimization - Android 16 Compatible     ║
+    ╠════════════════════════════════════════════════════════╣
+    ║  Method: direct                                       ║
+    ║  ✅ DATA SAFE - No files will be deleted               ║
+    ╚════════════════════════════════════════════════════════╝
+
+    ── PRIMARY PARTITIONS ──
+    ⚠️  Data Partition: TRIM failed
+    ⚠️  Cache Partition: TRIM failed
+    ── ANDROID 10+ PARTITIONS ──
+    ╔════════════════════════════════════════════════════════╗
+    ║              📊 FSTRIM DETAILED REPORT                 ║
+    ╠════════════════════════════════════════════════════════╣
+    ║  Partitions Checked      : 2                          ║
+    ║  Successfully Trimmed    : 0                          ║
+    ║  Skipped                 : 0                          ║
+    ║  Success Rate            : 0%                         ║
+    ╚════════════════════════════════════════════════════════╝
+🔷 [PROGRESS] Additional Safe Optimizations...
+    ✅ Filesystem synced
+🔷 [PROGRESS] Android 16 Specific Optimizations...
+    ✅ Android 16 optimizations applied
+🟣 [SQLITE] Applying SQLite Database Optimizations...
+    ✅ SQLite Database Optimizations configured
+🔷 [PROGRESS] SPCM Cleanup Optimizations...
+    ✅ SPCM Cleanup Optimizations Applied
+🔷 [PROGRESS] SurfaceFlinger Cleanup Optimizations...
+    ✅ SurfaceFlinger Cleanup Optimizations Applied
+🔷 [PROGRESS] Input Cleanup Optimizations...
+    ✅ Input Cleanup Optimizations Applied
+🔷 [PROGRESS] GPS Cleanup Optimizations...
+    ✅ GPS Cleanup Optimizations Applied
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  Cache Management Statistics                                           │
+└──────────────────────────────────────────────────────────────────────┘
+    📊 Total Cache Operations:  0
+    🛡️  Foreground Apps Protected:  0
+    🛡️  System Apps Protected:  0
+
+    ╔════════════════════════════════════════════════════════════════╗
+    ║            ✅ DATA SAFETY CONFIRMATION                         ║
+    ╠════════════════════════════════════════════════════════════════╣
+    ║  ✓ No application data deleted                                 ║
+    ║  ✓ No login sessions affected                                  ║
+    ║  ✓ All user files intact                                       ║
+    ║  ✓ WhatsApp, Instagram, etc. - NO relogin required             ║
+    ║  ✓ Monster Multitasking only for whitelist apps                ║
+    ║  ✓ Adaptive refresh rate only for whitelist apps               ║
+    ║  ✓ Gaming boost tweaks only for whitelist apps                 ║
+    ║  ✓ Speed Mode optimization only for whitelist apps             ║
+    ║  ✓ SPCM optimization only for whitelist apps                   ║
+    ║  ✓ SPCM Boost optimization only for whitelist apps             ║
+    ║  ✓ GameBooster tweaks only for whitelist apps                  ║
+    ║  ✓ SurfaceFlinger tweaks only for whitelist apps               ║
+    ║  ✓ SurfaceFlinger Phase Offsets only for whitelist apps        ║
+    ║  ✓ Input optimizations only for whitelist apps                 ║
+    ║  ✓ GPS optimizations only for whitelist apps                   ║
+    ║  ✓ SQLite optimizations for all apps                           ║
+    ║  ✓ Intelligent cache management with size limits              ║
+    ║  ✓ Foreground app protection during cache clean               ║
+    ║  ✓ System app protection                                      ║
+    ║  ✓ Cache statistics tracking                                  ║
+    ║  ✓ SQLite performance mode: PERSIST               ║
+    ║  ✓ GameBooster FPS unlock: 240Hz                              ║
+    ║  ✓ Surface buffer: 3 acquired buffers                         ║
+    ║  ✓ SPCM Boost Profile: SCHED_SP_FOREGROUND CPUSET_SP_TOP_APP                         ║
+    ║  ✓ SPCM Boost Wait SystemUI: true             ║
+    ║  ✓ SurfaceFlinger Brightness Zones: 240:240:240 optimized     ║
+    ║  ✓ SurfaceFlinger FPS: 240Hz scroll & touch boost             ║
+    ║  ✓ SurfaceFlinger Phase Offsets: 500000ns early app phase     ║
+    ║  ✓ SurfaceFlinger Phase Offsets: 3000000ns early GL phase     ║
+    ║  ✓ Input: Pointer speed 7, fast dispatch, touch boost         ║
+    ║  ✓ GPS: Optimization enabled for faster location              ║
+    ╚════════════════════════════════════════════════════════════════╝
+
+✅ [SUCCESS] Comprehensive Cleanup Complete (DATA SAFE) with SPCM + SPCM Boost + GameBooster + SurfaceFlinger + Phase Offsets + Input + GPS + SQLite
+🔷 [PROGRESS] Starting background services...
+
+╔══════════════════════════════════════════════════════════════════════╗
+║  PRELOAD SERVICE                                                       ║
+╚══════════════════════════════════════════════════════════════════════╝
+✅ [SUCCESS] Whitelist backup created
+✅ [SUCCESS] Preload Service started (PID: 9045)
+
+╔══════════════════════════════════════════════════════════════════════╗
+
+╔══════════════════════════════════════════════════════════════════════╗
+║  CORESHIFT COMPACTION SERVICE                                          ║
+╚══════════════════════════════════════════════════════════════════════╝
+║  PERFORMANCE MONITOR                                                   ║
+╚══════════════════════════════════════════════════════════════════════╝
+🔹 CPU Information:
+🔷 [PROGRESS] Waiting for SystemUI...
+🔷 [PROGRESS] SystemUI detected, starting Coreshift Compaction Service...
+   ├─ Cores: 8
+   ├─ Frequency: 2.00 GHz
+   └─ Governor: Unknown
+🔹 Memory Information:
+Executing system compaction
+Finished system compaction
+   ├─ Total: 7655MB
+   ├─ Used: 7527MB
+   └─ Free: 128MB
+🔹 Display Information:
+   ├─ Current Refresh Rate:
+   ├─ Maximum Refresh Rate: Hz
+   └─ Max FPS:
+🔹 Performance Profile:
+   └─ Active: ✅ (Created: 2025-12-31)
+🔹 Coreshift Status:
+   ├─ Service: ✅ Running
+   └─ Whitelist: 11 apps
+🔹 FSTRIM Status:
+   ├─ Available: ✅
+   └─ Method: direct
+🔹 Monster Multitasking Status:
+   ├─ Scope: 🔒 Whitelist Only
+   ├─ Apps Configured: 11 apps
+   ├─ Max Cached Processes: 192
+   ├─ Service Restart Duration: 500ms
+   ├─ SPCM Enabled: true
+   └─ SPCM Kill Skip: true
+🔹 Adaptive Refresh Rate Status:
+   ├─ Scope: 🔒 Whitelist Only
+   ├─ Apps Configured: 11 apps
+   ├─ Max Display Rate: Hz
+   ├─ Adaptive Logic: 240/165/144/120/90Hz
+   ├─ SPCM Enabled: true
+   └─ SPCM Kill Skip: true
+🔹 Cache Management Status:
+   ├─ Last Clean: Never
+   ├─ Total Operations: 0
+   ├─ Threshold: 15MB
+   ├─ Foreground Protection: ✅ Enabled
+   ├─ System Protection: ✅ Enabled
+   ├─ SPCM DB Enable: true
+   └─ SPCM DB Launcher: true
+🔹 Gaming Boost Tweaks Status:
+   ├─ Applied to: 11 whitelist apps
+   ├─ Thermal Optimization: ✅ Active
+   ├─ Audio Latency: ✅ Optimized
+   ├─ GPU Boost: ✅ Enabled
+   ├─ CPU Performance: ✅ Max Frequency
+   ├─ SPCM Enabled: true
+   └─ SPCM Preload: true
+🔹 Speed Mode Status:
+   ├─ POWER_SAVE_PRE_HIDE_MODE: performance
+   ├─ speed_mode_enable: 1
+   ├─ speed_mode: 1
+   ├─ Scope: 🔒 Whitelist Only
+   ├─ Integration: ✅ Complete (Gaming, Multitasking, Refresh Rate)
+   ├─ SPCM Integration: ✅ Complete
+🔹 SPCM Status:
+   ├─ spcm_enable:
+   ├─ spcm_kill_skip:
+   ├─ samp_spcm_enable:
+   ├─ spcm_db_enable:
+   ├─ spcm_db_launcher:
+   ├─ spcm_preload_enable:
+   ├─ spcm_gcm_kill_enable:
+   ├─ Scope: 🔒 Whitelist Only
+   └─ Integration: ✅ Complete (Gaming, Multitasking, Refresh Rate, Cache, Memory)🔹 SQLite Optimizations Status:
+   ├─ Journal Mode: PERSIST
+   ├─ Sync Mode: NORMAL
+   ├─ WAL Sync Mode: NORMAL
+   ├─ WAL Truncate Size: 1048576
+   ├─ WAL Pool Size: 1048576
+   ├─ WAL AutoCheckpoint: 500
+🔹 Latest GameBooster Tweaks Status:
+   ├─ Turbo FPS:
+   ├─ Unlock High FPS:
+   ├─ Support High FPS:
+   ├─ Surface Buffer: 3
+   ├─ FHA Enable:
+   ├─ SDHA Background:  apps
+   ├─ HWUI FPS Divisor: 1
+   ├─ CPU Offset: 96 ns
+   ├─ GPU Offset: 96 ns
+   ├─ Quick FPS On:
+   ├─ NV FPS Limit:
+   ├─ DFPS Level:
+   ├─ Display Default FPS:
+   ├─ Smart DFPS:
+   ├─ Custom Game Access FPS:
+   ├─ HW FPS Level:
+   ├─ System Lock FPS:
+   └─ Turbo FPS GameBooster:
+🔹 SPCM Boost Status:
+   ├─ Service: ✅ Running (PID: 2704)
+   ├─ Enabled: true
+   ├─ Profile: SCHED_SP_FOREGROUND CPUSET_SP_TOP_APP
+   ├─ Wait SystemUI: true
+   ├─ Interval: 30 seconds
+   ├─ Scope: 🔒 Whitelist Only
+   ├─ SurfaceFlinger Boost: ✅ Active
+   └─ System Processes Boost: 3 processes
+🔹 SurfaceFlinger Tweaks Status:
+   ├─ Prim Perf Brightness Zone: 240:240:240,240:240:240,240:240:240
+   ├─ Prim Std Brightness Zone: 240:240:240,240:240:240
+   ├─ CLI Perf Brightness Zone: 240:240:240
+   ├─ CLI Std Brightness Zone: 240:240:240
+   ├─ Scroll Boost Refresh Rate: 240Hz
+   ├─ Touch Boost Refresh Rate: 240Hz
+   ├─ Min FPS: 240Hz
+   ├─ Max FPS: 240Hz
+   ├─ Peak FPS: 240Hz
+   ├─ Scope: 🔒 Whitelist Only
+   ├─ Integration: ✅ Complete (Gaming, Multitasking, Refresh Rate)
+   ├─ Speed Mode Integration: ✅ Complete
+   ├─ SPCM Integration: ✅ Complete
+   └─ GameBooster Integration: ✅ Complete
+🔹 SurfaceFlinger Phase Offset Tweaks Status:
+   ├─ Early App Phase Offset: 500000 ns
+   ├─ Early GL Phase Offset: 3000000 ns
+   ├─ Early Phase Offset: 500000 ns
+   ├─ Use Phase as Durations: 1
+   ├─ Vsync Trace Detailed Info: 0
+   ├─ Scope: 🔒 Whitelist Only
+   ├─ Integration: ✅ Complete with SurfaceFlinger
+   ├─ Speed Mode Integration: ✅ Complete
+   └─ SPCM Integration: ✅ Complete
+🔹 Input Optimizations Status:
+   ├─ Pointer Speed: 7
+   ├─ Input Dispatch Fast:
+   ├─ Touch Boost:
+   ├─ Scope: 🔒 Whitelist Only
+   ├─ Integration: ✅ Complete with Gaming Boost
+   ├─ Speed Mode Integration: ✅ Complete
+   └─ SPCM Integration: ✅ Complete
+🔹 GPS Optimizations Status:
+   ├─ GPS Optimization:
+   ├─ Scope: 🔒 Whitelist Only
+   ├─ Integration: ✅ Complete with Gaming Boost
+   ├─ Speed Mode Integration: ✅ Complete
+   └─ SPCM Integration: ✅ Complete
+
+╔══════════════════════════════════════════════════════════════════════╗
+║  🎮 OPTIMIZATION COMPLETE                                            ║
+╚══════════════════════════════════════════════════════════════════════╝
+📊 FINAL REPORT:
+   ├─ Script Version    : 4.8.6
+   ├─ Updated           : 31 December 2025
+   ├─ End Time          : 2025-12-31 23:23:15
+   ├─ Device Model      : SM-A165F
+   ├─ Android Version   : 16 (SDK 36)
+   ├─ Whitelist Apps    : 11 installed / 17 total
+   ├─ Coreshift Apps    : 11 apps optimized
+   ├─ Target FPS        : 240Hz
+   ├─ Monster Multitask : 🔒 WHITELIST ONLY
+   ├─ Adaptive RR Lock  : 🔒 WHITELIST ONLY
+   ├─ Gaming Boost      : 🎮 INTEGRATED TWEAKS
+   ├─ Speed Mode        : ⚡ POWER_SAVE_PRE_HIDE_MODE=performance
+   ├─ SPCM Optimization : ⚡ spcm_enable=true
+   ├─ SPCM Kill Skip    : ⚡ true
+   ├─ SPCM Boost        : ⚡ BOOST_PROFILE=SCHED_SP_FOREGROUND CPUSET_SP_TOP_APP
+   ├─ GameBooster       : 🚀 Turbo FPS, Unlock High FPS
+   ├─ SQLite Optimized  : 💾 Journal=PERSIST, Sync=NORMAL
+   ├─ SurfaceFlinger    : 🎯 Brightness Zones, FPS & Phase Offsets
+   ├─ Input Optimization: 🎮 Pointer Speed 7, Fast Dispatch, Touch Boost
+   ├─ GPS Optimization  : 📍 Enabled for Faster Location
+   ├─ Detection Logic   : 240/165/144/120/90Hz
+   ├─ FSTRIM Method     : direct
+   ├─ Cache Management  : 🧹 15MB threshold
+   ├─ Coreshift Service : ✅ Running (Background)
+   ├─ SPCM Boost Service: ✅ Running (Background)
+   ├─ Cache Cleaner     : ✅ Intelligent Management
+   ├─ Cache Protection  : ✅ Foreground & System
+   ├─ Gaming Optimized  : ✅ Thermal/Audio/GPU/CPU
+   ├─ Speed Mode Status : ✅ Integrated Complete
+   ├─ SPCM Status       : ✅ Integrated Complete
+   ├─ SPCM Boost Status : ✅ Integrated Complete
+   ├─ GameBooster Status: ✅ Integrated Complete
+   ├─ SurfaceFlinger    : ✅ Brightness Zones, FPS & Phase Offsets
+   ├─ Input Status      : ✅ Pointer Speed 7, Fast Dispatch, Touch Boost
+   ├─ GPS Status        : ✅ Optimization Enabled
+   ├─ SQLite Status     : ✅ High Performance Mode
+   └─ Data Safety       : ✅ All data preserved
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║                    ✅ ALL OPTIMIZATIONS APPLIED                              ║
+║                                                                              ║
+╠══════════════════════════════════════════════════════════════════════════════╣
+║                                                                              ║
+║  ✅ System Wide Optimizations              [APPLIED]                         ║
+║  🎮 Gaming Boost Tweaks                   [WHITELIST ONLY]                  ║
+║  ⚡ SPCM Boost Tweaks                     [WHITELIST ONLY]                  ║
+║  ⚡ Performance Mode                       [WHITELIST ONLY]                  ║
+║  🎯 Advanced Overlay                       [WHITELIST ONLY]                  ║
+║  🔧 DEXAOT Optimizations                   [APPLIED]                         ║
+║  🎮 GPU & Rendering                        [ENHANCED]                        ║
+║  🎨 SurfaceFlinger/HWUI                    [ENHANCED]                        ║
+║  💾 Memory Management                      [OPTIMIZED]                       ║
+║  🦾 Monster Multitasking                  [192 CACHED PROCESSES]            ║
+║  🔥 FPS & Refresh Rate                     [ADAPTIVE WHITELIST]              ║
+║  🔄 Adaptive Refresh Rate Lock            [240/165/144/120/90Hz]           ║
+║  ⚡ Speed Mode Optimization               [POWER_SAVE_PRE_HIDE_MODE=%s]    ║ performance
+║  ⚡ SPCM Optimization                     [spcm_enable=%s]                ║ true
+║  ⚡ SPCM Kill Skip                        [%s]                              ║ true
+║  ⚡ SPCM Boost Profile                    [%s]                              ║ SCHED_SP_FOREGROUND CPUSET_SP_TOP_APP
+║  ⚡ SPCM Boost Wait SystemUI              [%s]                              ║ true
+║  ⚡ SPCM Preload Control                  [%s]                              ║ true
+║  ⚡ SPCM GCM Kill                         [%s]                              ║ true
+║  🚀 GameBooster Turbo FPS                [ENABLED]                         ║
+║  🚀 GameBooster Unlock High FPS          [ENABLED]                         ║
+║  🚀 GameBooster Support High FPS         [ENABLED]                         ║
+║  🚀 Surface Buffer Control               [3 ACQUIRED BUFFERS]              ║
+║  🚀 FHA Enable                           [TRUE]                            ║
+║  🚀 SDHA Background Apps                 [8 APPS MINIMUM]                  ║
+║  🚀 HWUI FPS Divisor                     [1]                               ║
+║  🚀 Quick FPS On                         [TRUE]                            ║
+║  💾 SQLite Journal Mode                  [%s]                              ║ PERSIST
+║  💾 SQLite Sync Mode                     [%s]                              ║ NORMAL
+║  💾 SQLite WAL Sync Mode                 [%s]                              ║ NORMAL
+║  💾 SQLite WAL Truncate Size             [%s BYTES]                        ║ 1048576
+║  💾 SQLite WAL Pool Size                 [%s BYTES]                        ║ 1048576
+║  💾 SQLite WAL AutoCheckpoint            [%s]                              ║ 500
+║  💾 SQLite Idle Timeout                  [%s MS]                           ║ 30000
+║  🎯 SurfaceFlinger Brightness Zone       [240:240:240 OPTIMIZED]           ║
+║  🎯 SurfaceFlinger FPS Boost             [240Hz SCROLL/TOUCH]              ║
+║  🎯 SurfaceFlinger Min FPS               [240Hz]                           ║
+║  🎯 SurfaceFlinger Max FPS               [240Hz]                           ║
+║  🎯 SurfaceFlinger Peak FPS              [240Hz]                           ║
+║  🔋 Battery Optimization                   [CONFIGURED]                      ║
+║  🌐 Network Optimizations                  [APPLIED]                         ║
+║  🔒 Security & Permissions                 [OPTIMIZED]                       ║
+║  🧹 Comprehensive Cleanup                  [DATA SAFE]                       ║
+║  📀 FSTRIM Optimization                    [direct     ]                      ║
+║  🧹 Advanced Cache Management             [15MB THRESHOLD]                      ║
+║  🧹 Cache Foreground Protection          [✅ ENABLED]                      ║
+║  🧹 Cache System Protection              [✅ ENABLED]                      ║
+║  ⚡ Coreshift Compaction                   [RUNNING    ]                      ║
+║  ⚡ SPCM Boost Service                     [RUNNING    ]                      ║
+║  🎮 Gaming Thermal Disable                [✅ ACTIVE ]                      ║
+║  🎮 Gaming Audio Latency                  [✅ OPTIMIZED]                      ║
+║  🎮 Gaming GPU Boost                      [✅ ENABLED]                      ║
+║  🎮 Gaming CPU Performance                [✅ MAX FREQ]                      ║
+║  ⚡ Speed Mode Integration                [✅ COMPLETE]                      ║
+║  ⚡ SPCM Integration                      [✅ COMPLETE]                      ║
+║  ⚡ SPCM Boost Integration                [✅ COMPLETE]                      ║
+║  🚀 GameBooster Integration              [✅ COMPLETE]                      ║
+║  🎯 SurfaceFlinger Integration           [✅ COMPLETE]                      ║
+║  💾 SQLite Integration                   [✅ COMPLETE]                      ║
+║  ⚡ POWER_SAVE_PRE_HIDE_MODE              [performance]                      ║
+║  ⚡ speed_mode_enable                     [1          ]                      ║
+║  ⚡ speed_mode                            [1          ]                      ║
+║  ⚡ spcm_enable                           [true       ]                      ║
+║  ⚡ spcm_kill_skip                        [true       ]                      ║
+║  ⚡ samp_spcm_enable                      [true       ]                      ║
+║  ⚡ spcm_db_enable                        [true       ]                      ║
+║  ⚡ spcm_db_launcher                      [true       ]                      ║
+║  ⚡ spcm_preload_enable                   [true       ]                      ║
+║  ⚡ spcm_gcm_kill_enable                  [true       ]                      ║
+║  ⚡ BOOST_PROFILE                         [SCHED_SP_FOREGROUND CPUSET_SP_TOP_APP]                      ║
+║  ⚡ BOOST_WAIT_SYSTEMUI                   [true       ]                      ║
+║  ⚡ BOOST_ENABLE                          [true       ]                      ║
+║  🚀 turbo_fps_GameBooster                [1          ]                      ║
+║  🚀 unlock_high_fps_GameBooster          [1          ]                      ║
+║  🚀 support_high_fps_GameBooster         [1          ]                      ║
+║  🚀 surface_flinger_buffer               [3 BUFFERS  ]                      ║
+║  🚀 fha_enable                           [true       ]                      ║
+║  🚀 sdha_apps_bg_min                     [8 APPS     ]                      ║
+║  🚀 hwui_fps_divisor                     [1          ]                      ║
+║  🚀 quick_fpson                          [true       ]                      ║
+║  🎯 prim_perf_brightness_zone            [240:240:240]                      ║
+║  🎯 prim_std_brightness_zone             [240:240:240]                      ║
+║  🎯 cli_perf_brightness_zone             [240:240:240]                      ║
+║  🎯 cli_std_brightness_zone              [240:240:240]                      ║
+║  🎯 scroll_boost_refreshrate             [240Hz      ]                      ║
+║  🎯 touch_boost_refreshrate              [240Hz      ]                      ║
+║  🎯 refresh_rate_min_fps                 [240Hz      ]                      ║
+║  🎯 refresh_rate_max_fps                 [240Hz      ]                      ║
+║  🎯 refresh_rate_peak_fps                [240Hz      ]                      ║
+║  🧹 Cache Statistics Tracking             [✅ ENABLED]                      ║
+║  🚀 Preload Service                        [ACTIVE]                          ║
+║                                                                              ║
+╠══════════════════════════════════════════════════════════════════════════════╣
+║                                                                              ║
+║  🔒 STRICT WHITELIST POLICY:                                                ║
+║     ✓ Monster Multitasking ONLY for whitelist apps                          ║
+║     ✓ Adaptive refresh rate ONLY for whitelist apps                         ║
+║     ✓ Gaming boost tweaks ONLY for whitelist apps                           ║
+║     ✓ Speed Mode optimization ONLY for whitelist apps                       ║
+║     ✓ SPCM optimization ONLY for whitelist apps                             ║
+║     ✓ SPCM Boost optimization ONLY for whitelist apps                       ║
+║     ✓ GameBooster tweaks ONLY for whitelist apps                            ║
+║     ✓ SurfaceFlinger tweaks ONLY for whitelist apps                         ║
+║     ✓ Performance mode ONLY for whitelist apps                              ║
+║     ✓ Max 192 cached processes for whitelist apps                           ║
+║     ✓ POWER_SAVE_PRE_HIDE_MODE=performance for whitelist      ║
+║     ✓ speed_mode_enable=1 for whitelist                    ║
+║     ✓ speed_mode=1 for whitelist                            ║
+║     ✓ spcm_enable=true for whitelist                                ║
+║     ✓ spcm_kill_skip=true for whitelist                          ║
+║     ✓ samp_spcm_enable=true for whitelist                      ║
+║     ✓ spcm_db_enable=true for whitelist                          ║
+║     ✓ spcm_db_launcher=true for whitelist                      ║
+║     ✓ spcm_preload_enable=true for whitelist                ║
+║     ✓ spcm_gcm_kill_enable=true for whitelist              ║
+║     ✓ BOOST_PROFILE=SCHED_SP_FOREGROUND CPUSET_SP_TOP_APP for whitelist                            ║
+║     ✓ BOOST_WAIT_SYSTEMUI=true for whitelist                ║
+║     ✓ turbo_fps_GameBooster=1 for whitelist                                 ║
+║     ✓ unlock_high_fps_GameBooster=1 for whitelist                           ║
+║     ✓ support_high_fps_GameBooster=1 for whitelist                          ║
+║     ✓ surface_flinger_buffer=3 for whitelist                                ║
+║     ✓ fha_enable=true for whitelist                                         ║
+║     ✓ sdha_apps_bg_min=8 for whitelist                                      ║
+║     ✓ prim_perf_brightness_zone=240:240:240 for whitelist                   ║
+║     ✓ prim_std_brightness_zone=240:240:240 for whitelist                    ║
+║     ✓ cli_perf_brightness_zone=240:240:240 for whitelist                    ║
+║     ✓ cli_std_brightness_zone=240:240:240 for whitelist                     ║
+║     ✓ scroll_boost_refreshrate=240Hz for whitelist                          ║
+║     ✓ touch_boost_refreshrate=240Hz for whitelist                           ║
+║     ✓ refresh_rate_min_fps=240Hz for whitelist                              ║
+║     ✓ refresh_rate_max_fps=240Hz for whitelist                              ║
+║     ✓ refresh_rate_peak_fps=240Hz for whitelist                             ║
+║     ✓ Intelligent cache management with foreground protection               ║
+║     ✓ System app protection in cache cleaning                               ║
+║     ✓ Cache statistics and history tracking                                 ║
+║     ✓ SQLite optimizations for all apps (Journal: PERSIST)      ║
+║     ✓ SurfaceFlinger optimizations for whitelist apps                       ║
+║     ✓ XDA 2025 gaming optimizations integrated                              ║
+║     ✓ All data preserved - NO relogin required                              ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+🎮 ENJOY COMPLETE GAMING OPTIMIZATION: MONSTER MULTITASKING + MAXIMUM REFRESH RATE + INTEGRATED GAMING BOOST + SPEED MODE OPTIMIZATION + SPCM OPTIMIZATION + SPCM BOOST + GAMEBOOSTER TWEAKS + SURFACEFLINGER OPTIMIZATIONS + SQLITE OPTIMIZATION + INTELLIGENT CACHE MANAGEMENT! 🎮
+
+ℹ️  NOTES:
+  • Gaming boost includes thermal disable, audio latency optimization, GPU/CPU boost
+  • Speed Mode: POWER_SAVE_PRE_HIDE_MODE=performance, speed_mode_enable=1, speed_mode=1
+  • SPCM Optimization: spcm_enable=true, spcm_kill_skip=true
+  • SPCM Boost: BOOST_PROFILE=SCHED_SP_FOREGROUND CPUSET_SP_TOP_APP, BOOST_WAIT_SYSTEMUI=true
+  • GameBooster Tweaks: Turbo FPS, Unlock High FPS, Support High FPS enabled
+  • SurfaceFlinger Tweaks: Brightness Zones (240:240:240), FPS (240Hz scroll/touch boost)
+  • SQLite Optimizations: Journal=PERSIST, Sync=NORMAL, WAL=NORMAL
+  • Cache cleaning skips foreground app and protects system apps
+  • All optimizations are 100% DATA SAFE - no app data will be deleted
+  • Cache threshold: 15MB (apps with cache larger than this will be cleaned)
+  • Whitelist-only approach ensures system stability
+  • Cache statistics are saved in: /data/local/tmp/cache_manager/cache_stats.json
+  • Gaming tweaks based on XDA 2025 proven optimizations
+  • Speed Mode integrated across all optimization layers
+  • SPCM integrated across all optimization layers for enhanced performance
+  • SPCM Boost provides additional process priority optimization
+  • GameBooster provides additional FPS optimization and buffer control
+  • SurfaceFlinger provides brightness zone and FPS optimization
+  • SQLite optimizations improve database performance for all applications
+[exit] code=0
+

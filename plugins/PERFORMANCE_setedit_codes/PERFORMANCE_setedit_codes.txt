@@ -1,0 +1,20 @@
+       KEY                                                    VALUE
+boot.fps	                                                      25
+debug_hwc_win_overrides	                     1
+debug_sf_frame_rate_override	              120
+debug_sf_high_fps_allowance	               100
+debug_sf_high_fps_frames	                     90
+debug_sf_high_fps_mode	                       1
+debug_sf_layer_blit	                                 1
+performance.disturb	                              false
+performance.level_overdrive	               true
+performance.tuning	                               1
+performance_mode	                                1
+performance_schema	                            1
+performance_schema_digests_size        9950000
+system.frame_rate_limit                          90
+
+
+
+🚀SUPPORT  SYSTEM  TABLE  &  GLOBAL  TABLE🚀
+FOLLOW  MY  TIKTOK  ACCOUNT  rush_tweaks❤️

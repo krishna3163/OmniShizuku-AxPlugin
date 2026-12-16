@@ -1,0 +1,17 @@
+Targeted system refinement and aggressive cleanup module providing
+Vulkan-based rendering, reduced system overhead, disabled logging and
+tracing pipelines, and strict background controls applied to system apps.
+
+SKIAVK is enabled by default; the configuration assumes a capable SoC
+and a device running at least Android 14.
+
+All parameters are hardcoded and may be adjusted manually to fit
+specific requirements or preferences.
+
+Designed around an 8-core SoC and tuned for high-end devices, this
+configuration may cause hangs, instability, or crashes on less capable
+hardware. The module assumes strong CPU scheduling capacity and reliable
+Vulkan support.
+
+Users with weaker SoCs should adjust the hardcoded values to suit their
+device’s capabilities and prevent performance issues.

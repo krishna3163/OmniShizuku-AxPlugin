@@ -1,0 +1,15 @@
+# GAMING FIX LAG.zip
+
+- **Category:** AxManager / OmniShizuku
+- **File:** `GAMING FIX LAG.zip`
+- **Type:** `.zip`
+- **Size:** 10.9 KB
+
+## Description
+
+Compressed AxManager / OmniShizuku plugin/module archive. Extract or import directly in AxManager / OmniShizuku.
+
+## Usage
+
+1. Download `GAMING FIX LAG.zip` from this folder.
+2. Import or load it in **AxManager / OmniShizuku** as needed.

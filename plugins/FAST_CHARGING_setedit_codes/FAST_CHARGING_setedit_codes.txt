@@ -1,0 +1,16 @@
+   KEY                                      VALUE
+adaptive_fast_charging	         1
+charging_control	                    0
+charging_speed	                      1
+charging_restriction	              0
+charging_option	                     1,0
+charging_limit_disabled	       1
+charging_limit	                        0
+charging_disabled	                 0
+charging_control_disabled	   1
+
+
+🚀SUPPORT  SYSTEM TABLE  &  GLOBAL  TABLE🚀
+
+
+FOLLOW  MY  TIKTOK  ACCOUNT  rush_tweaks❤️

@@ -1,0 +1,1 @@
+su -c service call SurfaceFlinger 1035 i32 1

@@ -13,6 +13,8 @@ plugins/
 
 ## Skipped Files (> 49 MB)
 
+Available in [GitHub Releases (`v1.0-large-files`)](https://github.com/krishna3163/OmniShizuku-AxPlugin/releases/tag/v1.0-large-files):
+
 - `120FPS + AIMLOCK.zip` (111.4 MB)
 - `BLOODSTRIKE CONFIG UPDATE FREE VERSION.zip` (162.0 MB)
 - `LOSKISAV FREE CONFIG.zip` (789.8 MB)

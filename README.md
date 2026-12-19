@@ -27,6 +27,27 @@ This repository currently contains **565 plugin/resource folders**. Each item is
   <a href="https://github.com/krishna3163/OmniShizuku-AxPlugin/issues"><strong>Report an issue →</strong></a>
 </p>
 
+## Featured plugins
+
+A quick selection from the catalog. Each **Open / Download** link takes you to that plugin's folder, where you can review its README and download the archive.
+
+| Plugin | Short description | Download |
+|---|---|---|
+| **DNS-set Plugin Net Optimizer** | DNS and network-optimization themed plugin archive. | [Open / Download](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/plugins/DNS-set_Plugin_Net_Optimizer) |
+| **Performance-AI V2.2** | Performance-tuning themed AxManager plugin archive. | [Open / Download](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/plugins/Performance-AI_V2.2_(AxM_Plugin)) |
+| **SkiaGL Renderer v1.0** | Renderer-related plugin for the SkiaGL graphics path. | [Open / Download](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/plugins/SkiaGL_Renderer_[_AxM_Plugin]_v1.0) |
+| **SkiaVK Renderer v1.0** | Renderer-related plugin for the Skia Vulkan path. | [Open / Download](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/plugins/SkiaVK_Renderer_[_AxM_Plugin]_v1.0) |
+| **Shell-AI x AxManager** | Shell/AI-themed AxManager plugin archive; detailed feature list is not included in its current README. | [Open / Download](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/plugins/Shell-Ai_x_AxManager_plugin) |
+| **AXM CODM VIP** | Call of Duty: Mobile-labelled plugin archive. | [Open / Download](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/plugins/AXM_CODM_VIP_PLUGIN) |
+| **ZYV3X VIP** | VIP-labelled AxManager plugin archive; functionality is not specified in its current README. | [Open / Download](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/plugins/ZYV3X_VIP_PLUGIN) |
+| **SUKUNA VIP** | VIP-labelled AxManager plugin archive; functionality is not specified in its current README. | [Open / Download](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/plugins/SUKUNA_VIP_PLUGIN) |
+| **ARISE VIP** | VIP-labelled AxManager plugin archive; functionality is not specified in its current README. | [Open / Download](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/plugins/ARISE_VIP_PLUGIN_(🥜)) |
+| **ACU Non-Root Plugin** | Non-root-labelled AxManager plugin archive. Check its files for exact requirements and features. | [Open / Download](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/plugins/%5BAX-NON-ROOT-PLUGIN%5DACU) |
+| **Drake.plugin** | AxManager plugin archive; detailed functionality is not documented in its current README. | [Open / Download](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/plugins/Drake.plugin) |
+| **S26 Ultra Balance** | Device-profile-labelled plugin for the Samsung Galaxy S26 Ultra. Verify device compatibility before use. | [Open / Download](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/plugins/S26Ultra_Balance_AxManager_Plugin_v1) |
+
+> **Note:** These short summaries are based on the plugin names and the documentation currently present in the repository. They are not independent compatibility or safety certifications. The catalog contains many more items—use **Browse all plugins** to explore all 565 folders.
+
 ## Repository layout
 
 ```text
@@ -46,7 +67,7 @@ OmniShizuku-AxPlugin/
 ## Downloading files
 
 1. Open the [plugin catalog](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/plugins).
-2. Select a plugin folder.
+2. Select a plugin folder or use one of the featured links above.
 3. Read its `README.md` and review the included files.
 4. Open the required file and use GitHub's **Download raw file** option.
 
@@ -63,7 +84,6 @@ The following files were skipped from the regular repository and are available i
 | `LOSKISAV FREE CONFIG.zip` | 789.8 MB |
 | `Pubg Mobile Optimizer V1.3 [ Natsu Modz] (2).zip` | 541.4 MB |
 | `RealmeUI EXP 12.3.zip` | 504.3 MB |
-| `SHIZUKO MONSTER👹.zip` | 170.0 MB |
 | `SHIZUKO MONSTER👹.zip` | 170.0 MB |
 
 ## Compatibility and safety

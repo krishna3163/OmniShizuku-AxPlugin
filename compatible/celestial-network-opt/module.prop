@@ -1,0 +1,6 @@
+id=celestial_network_opt
+name=Celestial Network Opt (Safe Edition)
+version=1.0-eol-compat
+versionCode=10
+author=Kzyoo | kazuyoo-stuff (cleaned for OmniShizuku)
+description=Safe, Shizuku-compatible DNS-over-TLS and Wi-Fi background scan/logging optimizer ported from Celestial-Network-Opt EOL Revised. Strips root /proc/sys/net writes, wifi_country_code=GB, preferred_network_mode=11, 39-key netstats/netpolicy zeroing, and destructive Private DNS wipe on uninstall.

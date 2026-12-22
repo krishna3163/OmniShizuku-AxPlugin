@@ -1,4 +1,4 @@
-# Compatible Plugins (First 126 Entries Audited)
+# Compatible Plugins (First 132 Entries Audited)
 
 Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (original `plugins/` archives remain untouched):
 
@@ -178,5 +178,13 @@ Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (orig
 | `CelestialDivineLight` | **CRITICAL UNSAFE — Skipped** | `pgrep -f "thermal" \| xargs kill -9`, `chmod 000` on all `thermal_zone*`/`hwmon*` temp sensors, `mount -o bind /dev/null /vendor/bin/hw/thermal-hal-2-0`, 30+ `thermal-*.conf` overrides, 554 KB native binary & zero rollback |
 | `Celestial_-_Flinger_-_Flux_[_AxM_-_KSU_-_Other_]_v2.0` | Skipped (older) | Older `v2.0` (`versionCode=20`) superseded by `compatible/celestial-flinger-flux/` (`v2.2`) in Batch 23 |
 | `Celestial_-_Game_Opt_V2.8_[_AxM_]` | Skipped (older/dup) | Older `v2.8` (`versionCode=28`) superseded by `compatible/celestial-game-opt/` (`v2.9`) in Batch 23 |
+
+## Batch 25 (127–132)
+| Original | Status / Fixed Folder | Key Fixes / Notes |
+|---|---|---|
+| `Celestial_Flinger_Flux_AxM_KSU_Other_2_0_Safefileku` | Skipped (older/dup) | Exact duplicate (`153,326 B`) of #125 (`v2.0`), superseded by `compatible/celestial-flinger-flux/` (`v2.2`) |
+| `Celestial_Game_Opt_AxM,_KSU,_Other_2_3` / `2_4` / `2_5` | Skipped (older) | Superseded by `compatible/celestial-game-opt/` (`v2.9`) in Batch 23 |
+| `Celestial_Kernel_Tweaks_KSU_Other_1_7T_Safefileku` | Root-Only (skipped) | KernelSU/Magisk-only (`resetprop -n dalvik.vm.*`, `/sys/devices/system/cpu/*/cpufreq`, `/proc/sys/kernel`/`vm`, `ro.*` props, `log.tag=S`) |
+| `Celestial_Network_Opt_AxM_Ksu_Other_EOL_Revised_Safefileku` | `compatible/celestial-network-opt/` | Fixed `versionCode=000` → `10`; stripped root `post-fs-data.sh`, `/proc/sys/net/*` writes, `wifi_country_code=GB`, `preferred_network_mode=11`, `cmd phone data enable`, 39-key `netstats_*`/`netpolicy_*=0` wipe loop & destructive Private DNS wipe on uninstall. Kept safe DoT (`1dot1dot1dot1.cloudflare-dns.com`), Wi-Fi/BLE scan & verbose-logging reductions + toggle & backup/restore |
 
 Run `python3 scripts/build_compatible_zips.py` to generate installable `.zip` archives under `dist/`.

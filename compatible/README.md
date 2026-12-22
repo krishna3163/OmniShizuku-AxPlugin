@@ -1,4 +1,4 @@
-# Compatible Plugins (First 42 Audited)
+# Compatible Plugins (First 46 Audited)
 
 Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (original `plugins/` archives remain untouched):
 
@@ -77,5 +77,13 @@ Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (orig
 | `AkuriBoost` | `compatible/akuriboost/` | Fixed ID spaces, broken `post-fs-data.sh` syntax, undefined `set_dns`/`$app`, invalid `system.prop` `setprop` lines, thermal override, and infinite loop |
 | `AndroidSourcegl` | `compatible/android-source-gl/` | Fixed ID spaces, added integer `versionCode=1`, removed thermal throttle disable, renderer disable, VSync disable, and broken `reset_device_config` call |
 | `Anti_Overheat-1` | `compatible/anti-overheat/` | Fixed ID spaces & float `versionCode`, removed `thermalservice override-status 0`, removed heat-inducing `min_refresh_rate=120` & `mobile_data_always_on=1`, stopped forcing 60Hz on uninstall |
+
+## Batch 11 (43–46)
+| Original | Status / Fixed Folder | Key Fixes / Notes |
+|---|---|---|
+| `Anti_Overheat` | Duplicate (skipped) | Exact duplicate of `Anti_Overheat-1` (`573,807 B`) |
+| `AnySkia` | `compatible/anyskia/` | Fixed capital `VersionCode` → `versionCode=131`, removed `chmod -R 777` & `axeronPlugin` stripping, **removed destructive `other/bye.sh` (`cmd activity crash` loop on all apps)**, wired safe `skiagl`↔`skiavk` toggle & rollback |
+| `AppEraser_AXManager_WebUI_v2` | `compatible/app-eraser/` | Removed broken 4-byte `.jpg` banner; converted empty scripts to safe read-only bloatware scanner (never auto-uninstalls) |
+| `Astrax-v0.5.0-beta.1_(Safefileku)` | Incomplete beta (skipped) | `astrax.sh` has `#no content yet`, superseded by `Astrax-v0.5.0-beta.3` in Batch 12 |
 
 Run `python3 scripts/build_compatible_zips.py` to generate installable `.zip` archives under `dist/`.

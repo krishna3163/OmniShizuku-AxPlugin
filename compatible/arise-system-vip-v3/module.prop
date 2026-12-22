@@ -1,0 +1,8 @@
+id=arise_vip_v3
+name=ARISE SYSTEM VIP PAID ENGINE V3 (Compat)
+version=3.0
+versionCode=30
+author=ARISE SYSTEM (@arisestark)
+description=OmniShizuku-compatible dynamic RAM/CPU class gaming optimizer (flattened root, renamed services.sh->service.sh, removed Google appops/permission revokes, root-only sysfs writes, and ui_print sleeps).
+axeronPlugin=13170
+action=action.sh

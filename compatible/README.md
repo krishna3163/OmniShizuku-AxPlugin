@@ -1,4 +1,4 @@
-# Compatible Plugins (First 17 Audited)
+# Compatible Plugins (First 22 Audited)
 
 Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (original `plugins/` archives remain untouched):
 
@@ -33,5 +33,12 @@ Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (orig
 | `ARISE_GAME_DETECTE_ENGINE_V2` | `compatible/arise-game-detect-v2/` | Cleaned blank lines in `module.prop`, removed infinite `am kill-all` loop, added prop rollback |
 | `ARISE_GAME_HUB_ENGINE` | `compatible/arise-game-hub-engine/` | Cleaned `module.prop`, removed infinite `am kill-all` loop & `am kill-all` in `uninstall.sh`, added prop rollback |
 | `ARISE_LOW_LATENCY_ENGINE_ULTRA` | `compatible/arise-low-latency-ultra/` | Cleaned `module.prop`, removed 180s `am kill-all` loop, added prop rollback |
+
+## Batch 5 (19–22)
+| Original | Status / Fixed Folder | Key Fixes / Notes |
+|---|---|---|
+| `ARISE_System_VIP_PAID_V3` | `compatible/arise-system-vip-v3/` | Flattened wrapper subfolder, renamed `services.sh` → `service.sh`, removed GMS `READ_CONTACTS`/`WRITE_CONTACTS` revoke, Google appops loop, root-only sysfs/`drop_caches`, and `sleep 1` spam; added toggle `action.sh` & clean rollback |
+| `ARISE_VIP_PLUGIN_(🥜)` | **CRITICAL MALWARE — Skipped** | Disguised payload (`id=device destroyer`, `description=I will destroye your fucking device`): attempts `wm size 100x100`, `wm density 10`, overwriting `/system/build.prop` & `/system/etc/hosts`, and `dd if=/dev/zero` wipe in `uninstall.sh`. **Delete from `plugins/` immediately.** |
+| `AUTO` (5.6.0) + `AUTO[v6.4.0]` (6.4.0) | `compatible/auto-performance-v6/` | Consolidated to latest v6.4.0 with integer `versionCode=640`; removed undefined `$AXERONXBIN/onetime`, blocking `getevent` volume-key prompts, `dumpsys battery set temp 200`, `thermalservice override-status 0`, `captive_portal_mode 0`, `safety_center clear-data`, and `/data/data/*/cache` wipes |
 
 Run `python3 scripts/build_compatible_zips.py` to generate installable `.zip` archives under `dist/`.

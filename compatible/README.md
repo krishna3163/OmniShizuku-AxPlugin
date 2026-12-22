@@ -1,4 +1,4 @@
-# Compatible Plugins (First 151 Entries Audited)
+# Compatible Plugins (First 156 Entries Audited)
 
 Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (original `plugins/` archives remain untouched):
 
@@ -220,5 +220,14 @@ Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (orig
 | `Daily_Tweaking` | **CRITICAL UNSAFE — Skipped** | Nested `daily-tweak.zip`: force-stops **all** packages, clears `lock_settings`/`font`/`safety_center`/`blob_store`/`wifi` suggestions, removes all system apps from Doze whitelist, `logcat -c` x999 + `logcat -G 512m` loop, and resets `appops` across all packages in `uninstall.sh` |
 | `DexFusion-Engine-V5` | `compatible/dexfusion-engine/` | Dropped 1.47 MB banner, subscribe spam, root `su -c resetprop` calls & placebo `persist.sys.dex2pro_*` props; kept safe ART `dexopt_enabled`, `force_disable_pr_dexopt`, secondary ISA flag & `debug.usejit` + toggle & backup/restore |
 | `DisableVsync120Hz` | Root-Only / Binary-only (skipped) | KSU/APatch module launching closed-source 7 KB ELF `system/bin/perlica` with `chmod 0777` |
+
+## Batch 30 (152–156)
+| Original | Status / Fixed Folder | Key Fixes / Notes |
+|---|---|---|
+| `Disable_V-sync_AxManager_Plugin_(No_Root)` | Unsafe / Placebo (skipped) | Disables VSync/choreographer (`disable_vsync=true`, `no_hw_vsync=1`, `choreographer.vsync=false`), 2.2 MB banner; `uninstall.sh` forces `fakevsync=1` |
+| `DragonBoost2.8` | Root-Only / Outdated (skipped) | Magisk module writing `/proc/sys/vm/page-cluster`, ZRAM, Adreno snapshot sysfs & deprecated conflicting `ro.*`/`hw3d.force` props |
+| `Drake.plugin` | Unsafe / No rollback (skipped) | Disables thermal service twice (`thermalservice override-status 0`, `debug.thermal.disable=1`, `persist.thermal.management=0`) with zero `uninstall.sh` |
+| `EX-SIMPLE[V10.3.8]` | `compatible/ex-simple-perf/` | Fixed `versionCode=1038`; stripped `thermalservice override-status 0`, fake battery temp spoof (`250`), 5s polling loop, `$AXERONXBIN`, `jobscheduler monitor-battery off` & 39-key `netstats`/`netpolicy` delete; safe on-demand ADPF/SF/HWUI toggle + backup/restore |
+| `FAST_CHARGING_setedit_codes` | Placebo `.txt` (skipped) | TikTok SetEdit snippet with nonexistent keys (`charging_speed=1`, `charging_control_disabled=1`, etc.) |
 
 Run `python3 scripts/build_compatible_zips.py` to generate installable `.zip` archives under `dist/`.

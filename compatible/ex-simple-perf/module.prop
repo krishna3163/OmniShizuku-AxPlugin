@@ -1,0 +1,6 @@
+id=ex_simple_perf
+name=EX-SIMPLE Performance (Safe Edition)
+version=10.3.8-compat
+versionCode=1038
+author=HTD (cleaned for OmniShizuku)
+description=Safe, on-demand Performance / Normal toggle ported from EX-SIMPLE v10.3.8. Strips thermalservice override, fake battery temp spoof (250), infinite 5s polling loop, $AXERONXBIN paths, jobscheduler monitor-battery off, and 39-key netstats/netpolicy deletion.

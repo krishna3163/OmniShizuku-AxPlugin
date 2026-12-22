@@ -1,4 +1,4 @@
-# Compatible Plugins (First 161 Entries Audited)
+# Compatible Plugins (First 166 Entries Audited)
 
 Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (original `plugins/` archives remain untouched):
 
@@ -238,5 +238,14 @@ Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (orig
 | `FIX_SMOKER_LAG📓` | Unsafe / Broken (skipped) | Sets `logcat -G` to full RAM GB, moves missing `CRFX` binary into `$AXERONXBIN`, empty `uninstall.sh` |
 | `FORKT_PANEL` | Complex WebUI (deferred) | 5.9 MB WebUI panel (3.1 MB GIF, 2.3 MB banner, 1.3 MB JS) launching background daemons into `/data/local/tmp/` with AxManager-only toast intents |
 | `FPS_OPTIMIZER[PREMIUM]` | Duplicate (skipped) | Rebranded copy of `Better_Frame_Rate_V1.0` (`uninstall.sh` still logs `Better Frame Rate V1.0`), already cleaned in `compatible/better-frame-rate/` (Batch 16) |
+
+## Batch 32 (162–166)
+| Original | Status / Fixed Folder | Key Fixes / Notes |
+|---|---|---|
+| `FREE_NI_LIGHT_BAKA_I_BENTA_NYO_PA_TO` | Obfuscated / Unsafe (skipped) | `id=axmanager.prince` (`@justicelight`); base64 `eval` via `_execute_core`/`_rollback_core`, touches thermal props/service, `ro.config.low_ram`, fake `game_gfx_*` keys |
+| `Fluid` | Unsafe Rollback (skipped) | `id=Fish` (`versionCode=1.0.3` float); simple `pm disable-user --user 0` on `applist.txt` with blind `pm enable` rollback (ignores prior disabled state) |
+| `FolkPure_v1.4.6.r341_13180-debug` | Non-plugin `.apk` (skipped) | 40.9 MB Android APK (`40,882,977 B`), not a plugin archive |
+| `FramePacing-2.5.0` | `compatible/frame-pacing/` | ASCII `id=frame_pacing`, int `versionCode=250`; stripped destructive `customize.sh` (`/data/data/*/no_backup/*` & `app_webview/*` deletes, `logcat -G/-c`, cross-app cache wipes), raw `SurfaceFlinger 1035` binder call, `AxManager.TOAST`, LTPO-killing `min_refresh_rate` lock, vendor `persist.sys.*` & placebo props; kept dynamic refresh-rate SF frame-pacing duration math + safe HWUI buffer flags, read-only `action.sh`, and targeted original-value backup/restore |
+| `Frieren_Ai_non_root_version` | **CRITICAL MALWARE / SECURITY RISK — Skipped** | Curls `https://api.frieren-ai-system.com/v1/register` with device/chipset info & hardcoded key `FRN-789456-XANDER-2026`, attempts copying `su` to `/data/local/tmp/frieren_ai/` with `chmod 06755` (setuid root), sets `ro.debuggable 1`, `service.adb.root 1`, `persist.sys.root_access 3`, `ro.allow.mock.location 1`, and runs `pm grant android android.permission.ROOT`. **Delete from `plugins/` immediately.** |
 
 Run `python3 scripts/build_compatible_zips.py` to generate installable `.zip` archives under `dist/`.

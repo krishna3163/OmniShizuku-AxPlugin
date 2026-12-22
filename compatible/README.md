@@ -1,4 +1,4 @@
-# Compatible Plugins (First 146 Entries Audited)
+# Compatible Plugins (First 151 Entries Audited)
 
 Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (original `plugins/` archives remain untouched):
 
@@ -211,5 +211,14 @@ Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (orig
 | `CoreShiftFrameworks` | Binary-packed (skipped) | 10 closed-source native ELF binaries (`core`, `core_benchmark`, `core_daemos`, `core_kratos`, etc.) + WebUI |
 | `Cpu_Boost-2.0.0-1` + `Cpu_Boost-2.0.0` | `compatible/cpu-boost/` | Exact duplicates (`9,856 B`); added missing `module.prop`; stripped destructive `/data/data/*/no_backup/*` & `app_webview/*` deletes, `deviceidle disable`, infinite loop, `pkill -f "sleep 0."` bug & Battery Saver forcing; kept safe ADPF/hint-manager toggle + backup/restore |
 | `DNS-set_Plugin_Net_Optimizer` | `compatible/dns-set-optimizer/` | Stripped destructive `/data/data/*/no_backup/*` & `app_webview/*` deletes, `wifi remove-all-suggestions`, `logcat -G/-c`, network app force-stops, Telegram popup & forced Private DNS disable; safe 4-provider DoT cycler (Cloudflare/Google/Quad9/AdGuard) + backup/restore |
+
+## Batch 29 (147–151)
+| Original | Status / Fixed Folder | Key Fixes / Notes |
+|---|---|---|
+| `DNS-set_Plugin_Net_Optimizer_(1)` | Duplicate (skipped) | Exact duplicate (`644,660 B`, `sha256:2fb7dcafb3ed`) of #146 (`compatible/dns-set-optimizer/`) |
+| `DOC-20260316-WA0153` | Non-plugin `.apk` (skipped) | Standalone Android APK (`classes.dex`, `androidx.*`) renamed without `.apk` extension |
+| `Daily_Tweaking` | **CRITICAL UNSAFE — Skipped** | Nested `daily-tweak.zip`: force-stops **all** packages, clears `lock_settings`/`font`/`safety_center`/`blob_store`/`wifi` suggestions, removes all system apps from Doze whitelist, `logcat -c` x999 + `logcat -G 512m` loop, and resets `appops` across all packages in `uninstall.sh` |
+| `DexFusion-Engine-V5` | `compatible/dexfusion-engine/` | Dropped 1.47 MB banner, subscribe spam, root `su -c resetprop` calls & placebo `persist.sys.dex2pro_*` props; kept safe ART `dexopt_enabled`, `force_disable_pr_dexopt`, secondary ISA flag & `debug.usejit` + toggle & backup/restore |
+| `DisableVsync120Hz` | Root-Only / Binary-only (skipped) | KSU/APatch module launching closed-source 7 KB ELF `system/bin/perlica` with `chmod 0777` |
 
 Run `python3 scripts/build_compatible_zips.py` to generate installable `.zip` archives under `dist/`.

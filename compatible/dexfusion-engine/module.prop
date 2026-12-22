@@ -1,0 +1,6 @@
+id=dexfusion_engine
+name=DexFusion Engine (Safe Edition)
+version=V5-compat
+versionCode=5
+author=modulegimang6969fps (cleaned for OmniShizuku)
+description=Safe, Shizuku-compatible ART dexopt and JIT flags ported from DexFusion Engine V5. Drops 1.47 MB banner, subscribe spam, root resetprop calls, and placebo persist.sys.dex2pro props; adds clean backup and restore.

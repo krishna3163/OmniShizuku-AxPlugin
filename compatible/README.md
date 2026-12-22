@@ -1,4 +1,4 @@
-# Compatible Plugins (First 119 Entries Audited)
+# Compatible Plugins (First 126 Entries Audited)
 
 Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (original `plugins/` archives remain untouched):
 
@@ -169,5 +169,14 @@ Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (orig
 | `Carlotta-Render-Tweaks` | Non-standard script pack (skipped) | Missing `module.prop`, nested `gugu/gaga/gigu/gogo/Carlotta.sh`, hardcodes `/storage/emulated/0/` & reads root sysfs |
 | `Celestial-Flinger-Flux-2.2-15032026-release_(Safefileku)` | `compatible/celestial-flinger-flux/` | Stripped native `CFX32`/`CFX64` binaries, root `post-fs-data.sh` (`resetprop`), `$AXERONXBIN` copy & `logcat -G/-c`; kept safe SurfaceFlinger props + read-only frame-info Action (`awk` instead of `bc`) + rollback |
 | `Celestial-Game-Opt-2.7` / `2.8` / `2.9` | `compatible/celestial-game-opt/` | Consolidated 3 versions to `2.9` (`versionCode=29`); stripped native binaries (`RC`/`kazuyoo`/`cnss_diag`), root `.rc` overrides, `logcat -G`, and **broken `uninstall.sh`** (Private DNS wipe, 60Hz force, doubled `for` syntax error, 35+ network deletes); kept safe Android 14+ ADPF & frame-rate hints + toggle + rollback |
+
+## Batch 24 (120–126)
+| Original | Status / Fixed Folder | Key Fixes / Notes |
+|---|---|---|
+| `Celestial-Game-Opt_[_AxM,_KSU,_Other_]_2.6` | Skipped (older) | Older `v2.6` (`versionCode=26`) superseded by `compatible/celestial-game-opt/` (`v2.9`) in Batch 23 |
+| `Celestial-Render-FlowX` (`1.5G` root / `1.6G` / `1.7G`) | `compatible/celestial-render-flowx/` | Consolidated to `v1.7G` (`versionCode=17`). **Critical fix**: stripped destructive `/data/data/*/no_backup/*` & `app_webview/*` deletes, `logcat -G/-c`, donation-redirect `action.sh`, `egl.cfg` writes, GPU/DDR 95°C thermal trip-point raise, `chmod 000` Adreno temp sensor, hardcoded Adreno 610 `1114800000` clock, `mount --bind`, `drop_caches` & root `.rc`. Kept safe SurfaceFlinger/HWUI/ADPF props + Android 14+ `device_config` flags, read-only status Action & clean rollback |
+| `CelestialDivineLight` | **CRITICAL UNSAFE — Skipped** | `pgrep -f "thermal" \| xargs kill -9`, `chmod 000` on all `thermal_zone*`/`hwmon*` temp sensors, `mount -o bind /dev/null /vendor/bin/hw/thermal-hal-2-0`, 30+ `thermal-*.conf` overrides, 554 KB native binary & zero rollback |
+| `Celestial_-_Flinger_-_Flux_[_AxM_-_KSU_-_Other_]_v2.0` | Skipped (older) | Older `v2.0` (`versionCode=20`) superseded by `compatible/celestial-flinger-flux/` (`v2.2`) in Batch 23 |
+| `Celestial_-_Game_Opt_V2.8_[_AxM_]` | Skipped (older/dup) | Older `v2.8` (`versionCode=28`) superseded by `compatible/celestial-game-opt/` (`v2.9`) in Batch 23 |
 
 Run `python3 scripts/build_compatible_zips.py` to generate installable `.zip` archives under `dist/`.

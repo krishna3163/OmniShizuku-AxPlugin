@@ -1,4 +1,4 @@
-# Compatible Plugins (First 171 Entries Audited)
+# Compatible Plugins (First 200 Entries Audited)
 
 Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (original `plugins/` archives remain untouched):
 
@@ -256,5 +256,35 @@ Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (orig
 | `GAME` | `compatible/driver-engine/` | `id=GFX-Optimizer` (`Driver-Engine V2`, `@zennzxc`); ASCII `id=driver_engine`, `versionCode=2`; stripped Play Store auto-open, `AxManager.TOAST`, subscribe spam, `notification post` package dump, global all-app `updatable_driver_production_opt_in_apps`/`game_driver_opt_in_apps` override, invalid `"sphal_libraries"` strings & broken `service.sh` (`debug.gfx.driver=0`). Kept safe UBWC gralloc + `updatable_driver_all_apps` toggle (`action.sh`) and targeted original-value backup/restore (`uninstall.sh`) |
 | `GAMING_BOOSTER_FPS_AND_PERFORMANCE-1` | Unsafe / No rollback (skipped) | `id=SHAM` (`@SHAM`); disables thermal protection (`thermalservice override-status 0`, `persist.thermal.management=0`, `debug.thermal.disable=1`, `vendor.thermal.config=0`), locks `min_refresh_rate=120`, zero `uninstall.sh`, placebo `action.sh` |
 | `GAMING_BOOSTER_FPS_AND_PERFORMANCE-2` | Exact duplicate (skipped) | Identical SHA256 (`7e29194007ba593905c68ed488e8bf463ac436165db079264a8fd5fb65b698a6`, `9,061 B`) of #170 |
+
+## Batch 34 (172–200)
+| Original | Status / Fixed Folder | Key Fixes / Notes |
+|---|---|---|
+| `GAMING_BOOSTER_FPS_AND_PERFORMANCE` | Exact duplicate (skipped) | Identical SHA256 (`7e29194007ba593905c68ed488e8bf463ac436165db079264a8fd5fb65b698a6`, `9,061 B`) of #170/#171 (thermal disable) |
+| `GAMING_FIX_LAG` / `-1` / `-2` / `-3` | `compatible/gaming-fix-lag-overlay/` | All 4 exact duplicates (`24bee560...`, `11,142 B`); added `module.prop`, `action.sh` toggle & `uninstall.sh`; changed forced `0.6x` to safer `0.8x/120fps` overlay applied only to installed supported games (CODM, MLBB, Blood Strike) |
+| `GAMING_MODE_PRO_V1_NO_ROOT_AX_MANAGER_MODULE_BY_SUIKA_CODES_` | Nested bundle (deferred) | 1.54 MB wrapper containing nested `Gaming Mode Pro v1.0.zip` |
+| `GJmkJwm0gBq0fJ.rDfVJw` | Non-plugin `.lua` (skipped) | Standalone `.lua` script (`2,596 B`), not an AxPlugin archive |
+| `GMI_SkiaGL_Performance_Edition3.1` | Skipped (overlapping/unsafe reset) | Overlaps with `compatible/anyskia/`; reads root sysfs, disables HDR types & blindly resets settings on uninstall |
+| `GMS-Optimizer(23042026-released)` | Unsafe / Root-hybrid (skipped) | Disables GMS `DeviceAdminReceiver`/`GmsIntentOperationService`, root `post-fs-data.sh` XML patching, `logcat -G` |
+| `GMS_AppOps_Optimizer` | **CRITICAL UNSAFE — Skipped** | Strips `RUN_IN_BACKGROUND`/`WAKE_LOCK`/`GET_ACCOUNTS`/`READ_PHONE_STATE` appops on `com.google.android.gms`, `gsf` & sync adapters (breaks push notifications, login & sync) |
+| `GMS_Optimizer_AxM_KSU_Other_EOL_Revised_2_Safefileku` | Older/Unsafe (skipped) | Older GMS optimizer with same `DeviceAdminReceiver` disable & root XML patching as #180 |
+| `GV2R_1.12-250711200-release` | Non-plugin `.apk` (skipped) | Standalone Android APK (`8.83 MB`), not a plugin archive |
+| `Game-Asset-Prefetcher-1.0-11032026-release_(Safefileku)` | Binary-packed / Root-hybrid (skipped) | Copies & runs native `GAP`/`vmtouch` binaries in `$AXERONXBIN`, `logcat -G`, `/sdcard/kzyo_preload.log` |
+| `Game-Dashbord-OptimizerV6.0(AxM-shell)_(Safefileku)` | `compatible/game-dashboard-opt/` | Stripped 17 KB ASCII spam, destructive `DEL.sh` & 100+ unverified Doze whitelists; kept safe Performance ↔ Balanced `cmd power` toggle + clean `uninstall.sh` |
+| `GameBoostPlugin_AxManagerReady` | `compatible/game-boost-lite/` | Fixed non-standard `system/main.sh` layout, added int `versionCode=1`; stripped nonexistent keys & aggressive `background_process_limit 4`; kept safe `0.5x` animation toggle + backup/restore |
+| `GameUnclokerEXT_EOL_(Safefileku)` | **Unsafe / Device Spoof — Skipped** | Spoofs Realme 14 5G (`RMX5070`/`SM6650`), deletes `/data/system/package_cache/*` in 24h loop, deletes `/data/data/*/cache/*`, Telegram auto-open |
+| `Game_Control_Pref_1.7` | Non-plugin `.apk` (skipped) | Standalone Android APK (`7.20 MB`), not a plugin archive |
+| `Game_Enhancer_[_ft._AxMngr._]` | **CRITICAL UNSAFE — Skipped** | Deletes `/data/data/*/no_backup/*` & `app_webview/*`, sets `debug.sf.late.sf.duration=72000000000000` (72s!) and invalid `glviewport.width=9` |
+| `Game_Tuner` | Complex WebUI / Paid (deferred) | 1.68 MB `@justicelight` `light.menu` WebUI with embedded `.mp4` & JS |
+| `Game_Tuner_by_light` | Duplicate/WebUI (deferred) | 1.06 MB lighter variant of #190 (`id=light.menu`) |
+| `Game_space_1.5` | Non-plugin `.apk` (skipped) | Standalone Android APK (`12.48 MB`), not a plugin archive |
+| `Games_Optimizer_V1` | Unsafe / Broken (skipped) | Telegram-redirect `action.sh`, `logcat -G 128K`, deprecated `uninstall.sh` (`debug.egl.hw=0`, `debug.sf.hw=0`, `video.accelerate.hw=0`) |
+| `GamingBoost-kSU` | Root-Only `.rar` (skipped) | Tiny `688 B` KernelSU `.rar` archive |
+| `GxPride_AXM_New_Integration_System_&_Domain_System_Safefileku` | `compatible/gx-pride-perf/` | Stripped `thermalservice override-status 0`, fake `power_check_max_cpu_1..4` (`105`), donation redirect & **broken `uninstall.sh`** (`trace_gpu_resources=true`, `force_msaa=true`); safe Performance ↔ Balanced toggle + HWUI target backup/restore |
+| `HOT_60i_optimization` | Unsafe / Root-only (skipped) | Writes CPU/GPU governors, `start thermal-engine`, `/proc/` `drop_caches` writes, WebUI + `.mp4` |
+| `HY8PVQPQRf` | Binary-packed / Complex WebUI (skipped) | `Specter 2.6 Lumine`, same closed-source ELF family (`fred`/`specter`/`ywhy`) as #167 |
+| `HYD_TEST_CONFIG_AIM+` | **Flagged / Skipped** | 37.7 MB game-cheat/aim config ZIP (`37,692,378 B`) |
+| `HYPERAX_Gaming_Turbo_v3.0.2_(1)` | **Unsafe / Root-only — Skipped** | Weakens security (`ro.hidden_api_policy=1`, `ro.permission_reviewer_required=false`, `package_verifier_enable=0`), 32 KB `service.sh`, 24 KB `action.sh`, `sysctl` writes, `ro.*` props |
+| `Hand-Sanitizer` | Binary-only / Root-only (skipped) | Closed-source 572 KB ELF `system/bin/hand_sanitizer`, `/data/adb/modules/` check & infinite hourly loop |
 
 Run `python3 scripts/build_compatible_zips.py` to generate installable `.zip` archives under `dist/`.

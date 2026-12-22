@@ -1,4 +1,4 @@
-# Compatible Plugins (First 136 Entries Audited)
+# Compatible Plugins (First 141 Entries Audited)
 
 Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (original `plugins/` archives remain untouched):
 
@@ -194,5 +194,14 @@ Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (orig
 | `Clean_Ram_(AxM_-_No_Root)` | **Obfuscated / Binary-packed — Skipped** | `id=KANG` v5.0.0: heavily base64+bzip2+gzip obfuscated scripts (`service.sh` 46 KB, `verify.sh` 117 KB) + two 453 KB opaque native binaries (`system/bin/NR`, `system/bin/R`) |
 | `Clynkx-(Special-Edition)` | **CRITICAL UNSAFE — Skipped** | Disables thermal protection (`thermalservice inject-temperature ... 10`), wipes all global `*_constants` & `device_config`, attempts uninstalling 70+ system apps (MIUI security input, fingerprint HAL, camera, Samsung SM, grilservice), and deletes game files (`GenshinImpact`, `dragon2017`) in `uninstall.sh` |
 | `ClynkxImmune` | `compatible/clynkx-immune/` | **CRITICAL fix**: removed global `device_config` wipe from `uninstall.sh` and unverified `/sdcard/Android/data/com.omarea.vtools/up.sh` execution; ASCII `id=clynkx_immune`, `versionCode=1`; kept safe Dcx400 telemetry-reduction flags + toggle + targeted backup/restore |
+
+## Batch 27 (137–141)
+| Original | Status / Fixed Folder | Key Fixes / Notes |
+|---|---|---|
+| `Cmd` | Skipped (older/dup family) | `id=cmd_tweaks` pre-release (`249 KB` hex-gzip `eval` `customize.sh`) — same CMDLite/CMD-Tweaks family already consolidated in `compatible/cmd-tweaks-lite/` (Batch 18) |
+| `Combo_Sendiri` | Nested bundle (deferred) | Archive of 4 nested plugin ZIPs (`CoreLatency`, `Ram Compaction 1.3`, `SkiaGL Renderer 1.0`, `belebele v1.3`) |
+| `CoreBase` | **CRITICAL UNSAFE — Skipped** | `system/bin/reset` resets **all** global settings across every package via `cmd settings reset global "$a"`; sets `persist.log.tag=CORE` & blindly replays raw settings dump on uninstall |
+| `CoreGameShell` | `compatible/coreshift-gameshell/` | Fixed `versionCode=v1.0` → `1`; stripped `thermalservice override-status 0/1`, infinite 15s polling loop, `vsync=false`, `memory-factor 2` & AxManager toast intents; safe on-demand Game Mode ↔ Normal Mode toggle + backup/restore |
+| `CoreLatency` | Binary-only (skipped) | `service.sh` only launches two closed-source ELF binaries (`daemos`, `latency`) with no source or `uninstall.sh` |
 
 Run `python3 scripts/build_compatible_zips.py` to generate installable `.zip` archives under `dist/`.

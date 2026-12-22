@@ -1,0 +1,6 @@
+id=coreshift_gameshell
+name=CoreShift GameShell (Safe Edition)
+version=1.0-compat
+versionCode=1
+author=t.me/Diky_I (cleaned for OmniShizuku)
+description=Safe, on-demand Game Mode / Normal Mode profile toggle ported from CoreShift GameShell. Strips thermalservice overrides, infinite 15s polling loop, vsync disable, and AxManager toast intents; adds clean backup and restore.

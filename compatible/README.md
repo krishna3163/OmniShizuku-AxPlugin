@@ -1,4 +1,4 @@
-# Compatible Plugins (First 82 Entries Audited)
+# Compatible Plugins (First 86 Entries Audited)
 
 Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (original `plugins/` archives remain untouched):
 
@@ -112,5 +112,13 @@ Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (orig
 | `BATTERY_&_PERFORMANCE` | `compatible/battery-performance-dcx/` | Removed system-app `appops` stripping (18 ops), blocking `getevent` prompt, `eval log.tag` rewrite, Doze whitelist wipe, `bmgr enable 0`, and `am kill` loop in `uninstall.sh` |
 | `BBoost[24102025]` | `compatible/bnoop-boost/` | Removed `sqlite.syncmode=OFF`, Wi-Fi suggestion wipe, `thermalservice override-status 0`, `kill-all`, `peak_refresh_rate=-1`, and `/sdcard/Btool` writes; added clean rollback |
 | `BR-60-90-120FPS` | `compatible/br-60-90-120fps/` | Converted CRLF → LF, removed `/sdcard/BR-FPS.log`, undocumented `SurfaceFlinger 1008` binder call & `swapinterval=0`, replaced broken `restart` uninstall with clean refresh-rate cycle & rollback |
+
+## Batch 16 (83–86)
+| Original | Status / Fixed Folder | Key Fixes / Notes |
+|---|---|---|
+| `BatteryOptimizer` | `compatible/battery-optimizer/` | Fixed **inverted 1/2 choice bug**, removed blocking `read -p` & hardcoded `/data/adb/modules/` path; added toggle & clean rollback |
+| `Beast_Mode_No_Passcode` | `compatible/beast-mode/` | Fixed float `versionCode`, removed thermal-engine/zone disabling, CPU/GPU overclock & infinite loop, and **critical `cpu*/online=0` bug in `uninstall.sh`** |
+| `Better_Frame_Rate_V1.0` | `compatible/better-frame-rate/` | Removed Telegram popup `action.sh`, `logcat -c`, root-only sysfs/VM writes, `/data/adb rm -rf`, and `/sdcard` log |
+| `BosstingToolV2_(2)` | **SUSPICIOUS APK — Skipped** | 42.1 MB obfuscated AndLua/NP-Protected `.apk` bundling nested `.xapk` files (`Prrivify vpn.xapk`, `don't delete this.xapk`), Accessibility Service config, and Unicode zip-bomb-style deep path. **Delete from `plugins/` immediately.** |
 
 Run `python3 scripts/build_compatible_zips.py` to generate installable `.zip` archives under `dist/`.

@@ -1,0 +1,8 @@
+id=battery_optimizer
+name=Battery Optimizer (Compat)
+version=1.2
+versionCode=3
+author=t.me/sibengal (cleaned for OmniShizuku)
+description=OmniShizuku-compatible Balance/Aggressive battery saver (fixed inverted 1/2 menu bug, removed blocking read -p & hardcoded /data/adb/modules path, added toggle action.sh and clean rollback).
+axeronPlugin=1
+action=action.sh

@@ -1,4 +1,4 @@
-# Compatible Plugins (First 34 Audited)
+# Compatible Plugins (First 38 Audited)
 
 Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (original `plugins/` archives remain untouched):
 
@@ -63,5 +63,11 @@ Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (orig
 | `AX_IMMUNE_DEBUGGING` | `compatible/ax-debugging-immune/` | **Security fix**: removed infinite `while true` loop, `stop`/`start adbd` kill, `persist.adb.tcp.port=5555` network exposure, and `persist.adb.notify=0` hidden notification; converted to safe one-shot Wireless Debugging toggle |
 | `AX_MANGER_NO_ROOT_ONLY_Plug_40.zip` | Mega-bundle (deferred) | 26.4 MB archive containing ~44 nested plugins (`Core tools/`, `Celestial Updated/`, `Games booster/`, `Tools ax/`, `tools/`) |
 | `AX_MANGER_NO_ROOT_ONLY_Plug_40.zip_(1)` | Duplicate (skipped) | Exact duplicate of `AX_MANGER_NO_ROOT_ONLY_Plug_40.zip` (`26,462,677 B`) |
+
+## Batch 9 (35–38)
+| Original | Status / Fixed Folder | Key Fixes / Notes |
+|---|---|---|
+| `AZenith-4-3` | Root-Only (skipped) | Magisk/KernelSU/APatch module renamed `.bin` with native daemon binaries, `/data/adb/.config/AZenith`, `resetprop --delete`, and `azenithtoast.apk` |
+| `AdShieldPro_AXManager_v5_3` + `AdShield_AXManager_WebUI_v1` + `AdShield_AXManager_WebUI_v5_1` | `compatible/adshield-pro/` | Consolidated 3 versions to v5.3 (`versionCode=530`), dropped broken 4-byte `.jpg` banner, wired real Private DNS (DoT) backup/toggle/restore using `dns.adguard-dns.com` |
 
 Run `python3 scripts/build_compatible_zips.py` to generate installable `.zip` archives under `dist/`.

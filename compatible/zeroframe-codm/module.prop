@@ -1,0 +1,7 @@
+id=freetweaks
+name=ZeroFrame CODM (OmniShizuku Fixed)
+version=1.0-compat
+versionCode=61
+author=@freetweaks
+description=CODM performance optimization module (OmniShizuku-compatible: fixed relative paths, removed destructive pm clear, added safe uninstall rollback).
+axeronPlugin=14300

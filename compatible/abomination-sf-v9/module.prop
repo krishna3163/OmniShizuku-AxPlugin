@@ -1,0 +1,7 @@
+id=surface_flinger_v9
+name=SurfaceFlinger V9 (OmniShizuku Compat)
+version=9.9-compat
+versionCode=99
+author=Unknown (split from ABOMINATION bundle)
+description=Standalone split of SF V9.zip from ABOMINATION bundle. Normalized ASCII ID, integer versionCode, uses awk instead of missing bc binary.
+axeronPlugin=12900

@@ -1,4 +1,4 @@
-# Compatible Plugins (First 86 Entries Audited)
+# Compatible Plugins (First 90 Entries Audited)
 
 Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (original `plugins/` archives remain untouched):
 
@@ -120,5 +120,13 @@ Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (orig
 | `Beast_Mode_No_Passcode` | `compatible/beast-mode/` | Fixed float `versionCode`, removed thermal-engine/zone disabling, CPU/GPU overclock & infinite loop, and **critical `cpu*/online=0` bug in `uninstall.sh`** |
 | `Better_Frame_Rate_V1.0` | `compatible/better-frame-rate/` | Removed Telegram popup `action.sh`, `logcat -c`, root-only sysfs/VM writes, `/data/adb rm -rf`, and `/sdcard` log |
 | `BosstingToolV2_(2)` | **SUSPICIOUS APK — Skipped** | 42.1 MB obfuscated AndLua/NP-Protected `.apk` bundling nested `.xapk` files (`Prrivify vpn.xapk`, `don't delete this.xapk`), Accessibility Service config, and Unicode zip-bomb-style deep path. **Delete from `plugins/` immediately.** |
+
+## Batch 17 (87–90)
+| Original | Status / Fixed Folder | Key Fixes / Notes |
+|---|---|---|
+| `Bspoof` | **Unsafe Battery Spoof — Skipped** | Infinite loop runs `cmd battery set status 3`, `ac 0`, `temp 200`, and `unplug` while AC charging — risks battery health & thermal protection; `uninstall.sh` has zero rollback |
+| `ButteryBattery_(1)` | `compatible/buttery-battery/` | Added missing `version=2.0`, integer `versionCode=20`, ASCII `id=buttery_battery`; fixed `exho` typo; removed infinite Doze loop, unreachable dead code, syntax error & root tracing writes; safe adaptive battery + freezer + standby toggle & rollback |
+| `CLYNKK_VIP` | **CRITICAL MALWARE / BRICKWARE — Skipped** | Disguised as `FRAMEㄨ120FPS` CODM booster (`id=zibrekganing`): `service.sh` launches `brick.sh`, running **`wm size 100x100`**, **`wm density 600`**, `"brick now!!"` / `"system brick"` alerts, **`rm -rf /data/user/0/$CURRENT_APP/cache/*`**, and root sysfs writes. **Delete from `plugins/` immediately.** |
+| `CMD-List-A16-(xiaomi)` | Reference docs (skipped) | Not a plugin — archive of ~100 Android 16 Xiaomi `cmd <service> help` `.txt` dumps |
 
 Run `python3 scripts/build_compatible_zips.py` to generate installable `.zip` archives under `dist/`.

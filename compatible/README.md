@@ -1,4 +1,4 @@
-# Compatible Plugins (First 30 Audited)
+# Compatible Plugins (First 34 Audited)
 
 Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (original `plugins/` archives remain untouched):
 
@@ -55,5 +55,13 @@ Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (orig
 | `AXM_ERESHIKIMAZ_GAMING_TWEAK_(2)` | Duplicate (skipped) | Exact duplicate of `AXM_ERESHIKIMAZ_GAMING_TWEAK_(2)-1` (`30,282 B`) |
 | `AXM•ZØGEN•BLOODS_STRIKE-1` + `AXM•ZØGEN•BLOODS_STRIKE` | `compatible/zogen-blood-strike/` | Exact duplicates; **critical fix**: removed full global `device_config` wipe loop from `uninstall.sh`, ASCII `id`, integer `versionCode=1`, targeted rollback for `com.netease.newspike` |
 | `AXM•ZØGEN•CODM•STABLE•FPS-1` | `compatible/zogen-codm-stable-fps/` | ASCII `id`, integer `versionCode=2`, fixed undefined `$CODM` var, removed `ro.`/`persist.hwui.renderer` & root-only CPU online writes, added clean rollback |
+
+## Batch 8 (31–34)
+| Original | Status / Fixed Folder | Key Fixes / Notes |
+|---|---|---|
+| `AXM•ZØGEN•CODM•STABLE•FPS` | Duplicate (skipped) | Exact duplicate of `AXM•ZØGEN•CODM•STABLE•FPS-1` (`259,026 B`) |
+| `AX_IMMUNE_DEBUGGING` | `compatible/ax-debugging-immune/` | **Security fix**: removed infinite `while true` loop, `stop`/`start adbd` kill, `persist.adb.tcp.port=5555` network exposure, and `persist.adb.notify=0` hidden notification; converted to safe one-shot Wireless Debugging toggle |
+| `AX_MANGER_NO_ROOT_ONLY_Plug_40.zip` | Mega-bundle (deferred) | 26.4 MB archive containing ~44 nested plugins (`Core tools/`, `Celestial Updated/`, `Games booster/`, `Tools ax/`, `tools/`) |
+| `AX_MANGER_NO_ROOT_ONLY_Plug_40.zip_(1)` | Duplicate (skipped) | Exact duplicate of `AX_MANGER_NO_ROOT_ONLY_Plug_40.zip` (`26,462,677 B`) |
 
 Run `python3 scripts/build_compatible_zips.py` to generate installable `.zip` archives under `dist/`.

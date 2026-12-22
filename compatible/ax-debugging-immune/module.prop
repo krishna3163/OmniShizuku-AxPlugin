@@ -1,0 +1,8 @@
+id=ax_debugging_immune
+name=Ax Debugging Immune (Safe Compat)
+version=1.0
+versionCode=1
+author=Xyaeve (cleaned for OmniShizuku)
+description=OmniShizuku-compatible one-shot Wireless Debugging toggle (removed infinite while-true loop, stop/start adbd session kill, persist.adb.tcp.port=5555 network exposure, and persist.adb.notify=0 hidden notification).
+axeronPlugin=14600
+action=action.sh

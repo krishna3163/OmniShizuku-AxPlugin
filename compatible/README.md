@@ -1,4 +1,4 @@
-# Compatible Plugins (First 38 Audited)
+# Compatible Plugins (First 42 Audited)
 
 Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (original `plugins/` archives remain untouched):
 
@@ -69,5 +69,13 @@ Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (orig
 |---|---|---|
 | `AZenith-4-3` | Root-Only (skipped) | Magisk/KernelSU/APatch module renamed `.bin` with native daemon binaries, `/data/adb/.config/AZenith`, `resetprop --delete`, and `azenithtoast.apk` |
 | `AdShieldPro_AXManager_v5_3` + `AdShield_AXManager_WebUI_v1` + `AdShield_AXManager_WebUI_v5_1` | `compatible/adshield-pro/` | Consolidated 3 versions to v5.3 (`versionCode=530`), dropped broken 4-byte `.jpg` banner, wired real Private DNS (DoT) backup/toggle/restore using `dns.adguard-dns.com` |
+
+## Batch 10 (39–42)
+| Original | Fixed Folder | Key Fixes |
+|---|---|---|
+| `Adaptive-Composition-Engine_V4` | `compatible/adaptive-composition-engine/` | Removed missing APK unzip, `su`/`0777` calls, SD-card script drop, and YouTube/Telegram ad spam; added real prop rollback |
+| `AkuriBoost` | `compatible/akuriboost/` | Fixed ID spaces, broken `post-fs-data.sh` syntax, undefined `set_dns`/`$app`, invalid `system.prop` `setprop` lines, thermal override, and infinite loop |
+| `AndroidSourcegl` | `compatible/android-source-gl/` | Fixed ID spaces, added integer `versionCode=1`, removed thermal throttle disable, renderer disable, VSync disable, and broken `reset_device_config` call |
+| `Anti_Overheat-1` | `compatible/anti-overheat/` | Fixed ID spaces & float `versionCode`, removed `thermalservice override-status 0`, removed heat-inducing `min_refresh_rate=120` & `mobile_data_always_on=1`, stopped forcing 60Hz on uninstall |
 
 Run `python3 scripts/build_compatible_zips.py` to generate installable `.zip` archives under `dist/`.

@@ -1,4 +1,4 @@
-# Compatible Plugins (First 166 Entries Audited)
+# Compatible Plugins (First 171 Entries Audited)
 
 Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (original `plugins/` archives remain untouched):
 
@@ -247,5 +247,14 @@ Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (orig
 | `FolkPure_v1.4.6.r341_13180-debug` | Non-plugin `.apk` (skipped) | 40.9 MB Android APK (`40,882,977 B`), not a plugin archive |
 | `FramePacing-2.5.0` | `compatible/frame-pacing/` | ASCII `id=frame_pacing`, int `versionCode=250`; stripped destructive `customize.sh` (`/data/data/*/no_backup/*` & `app_webview/*` deletes, `logcat -G/-c`, cross-app cache wipes), raw `SurfaceFlinger 1035` binder call, `AxManager.TOAST`, LTPO-killing `min_refresh_rate` lock, vendor `persist.sys.*` & placebo props; kept dynamic refresh-rate SF frame-pacing duration math + safe HWUI buffer flags, read-only `action.sh`, and targeted original-value backup/restore |
 | `Frieren_Ai_non_root_version` | **CRITICAL MALWARE / SECURITY RISK — Skipped** | Curls `https://api.frieren-ai-system.com/v1/register` with device/chipset info & hardcoded key `FRN-789456-XANDER-2026`, attempts copying `su` to `/data/local/tmp/frieren_ai/` with `chmod 06755` (setuid root), sets `ro.debuggable 1`, `service.adb.root 1`, `persist.sys.root_access 3`, `ro.allow.mock.location 1`, and runs `pm grant android android.permission.ROOT`. **Delete from `plugins/` immediately.** |
+
+## Batch 33 (167–171)
+| Original | Status / Fixed Folder | Key Fixes / Notes |
+|---|---|---|
+| `G4uKxXawdV` | Binary-packed / Complex WebUI (skipped/deferred) | `id=spect` (`Specter 2.4 Lumine`, `sxSoleum`); launches 3 closed-source native ELF binaries (`system/bin/fred`, `specter`, `ywhy`), uses `chmod -R 777`, writes `/proc/sys/kernel/*panic*`, sets `debug.thermal.throttle.support=no` & `security.perf_harden=0`, hardcodes AxManager paths, 450 KB WebUI |
+| `GAME-OPTIMIZER_BY_OWKININAM` | Non-plugin `.apk` (skipped) | 4.2 MB standalone Android APK (`4,205,403 B`), not a plugin archive |
+| `GAME` | `compatible/driver-engine/` | `id=GFX-Optimizer` (`Driver-Engine V2`, `@zennzxc`); ASCII `id=driver_engine`, `versionCode=2`; stripped Play Store auto-open, `AxManager.TOAST`, subscribe spam, `notification post` package dump, global all-app `updatable_driver_production_opt_in_apps`/`game_driver_opt_in_apps` override, invalid `"sphal_libraries"` strings & broken `service.sh` (`debug.gfx.driver=0`). Kept safe UBWC gralloc + `updatable_driver_all_apps` toggle (`action.sh`) and targeted original-value backup/restore (`uninstall.sh`) |
+| `GAMING_BOOSTER_FPS_AND_PERFORMANCE-1` | Unsafe / No rollback (skipped) | `id=SHAM` (`@SHAM`); disables thermal protection (`thermalservice override-status 0`, `persist.thermal.management=0`, `debug.thermal.disable=1`, `vendor.thermal.config=0`), locks `min_refresh_rate=120`, zero `uninstall.sh`, placebo `action.sh` |
+| `GAMING_BOOSTER_FPS_AND_PERFORMANCE-2` | Exact duplicate (skipped) | Identical SHA256 (`7e29194007ba593905c68ed488e8bf463ac436165db079264a8fd5fb65b698a6`, `9,061 B`) of #170 |
 
 Run `python3 scripts/build_compatible_zips.py` to generate installable `.zip` archives under `dist/`.

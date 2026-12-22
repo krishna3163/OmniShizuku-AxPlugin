@@ -1,0 +1,6 @@
+id=game_dashboard_opt
+name=Game Dashboard Optimizer (OmniShizuku Safe)
+version=6.0
+versionCode=60
+author=@LIMITGAMING (cleaned for OmniShizuku)
+description=Safe on-demand Android power-mode toggle (Fixed Performance / Balanced) without unverified package whitelisting or destructive cleanup scripts.

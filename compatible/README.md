@@ -1,6 +1,6 @@
-# Compatible Plugins (First 8 Audited)
+# Compatible Plugins (First 13 Audited)
 
-Cleaned, unobfuscated, OmniShizuku-compatible versions of the first 8 items in `plugins/` (original archives remain untouched):
+Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (original `plugins/` archives remain untouched):
 
 ## Batch 1 (1–4)
 | Original | Fixed Folder | Key Fixes |
@@ -10,13 +10,20 @@ Cleaned, unobfuscated, OmniShizuku-compatible versions of the first 8 items in `
 | `120hz調整_-_Xylo` | `compatible/chosei-120hz/` | Decoded base64 `eval` scripts to plain shell, ASCII `id=chosei_120hz`, int `versionCode=2`, `ui_print` fallback |
 | `ABOMINATION_(Extract_first)` | `compatible/abomination-auto/` + `compatible/abomination-sf-v9/` | Split nested ZIP into 2 standalone modules, removed blocking `getevent`, replaced `bc` with `awk` |
 
-## Batch 2 (5–8 + Skip)
+## Batch 2 (5–9)
 | Original | Status / Fixed Folder | Key Fixes / Notes |
 |---|---|---|
 | `ABOMINATION_(_extract_first_)` | Duplicate bundle (skipped) | Nested `AUTO.zip` + `SF tweak.zip` variant already covered by Batch 1 splits |
-| `ADPF-Engine-V5` | `compatible/adpf-engine-v5/` | Removed `nohup am start` YouTube popup, added toggle `action.sh` & proper prop reset in `uninstall.sh` |
+| `ADPF-Engine-V5` | `compatible/adpf-engine-v5/` | Removed YouTube auto-open, added toggle `action.sh` & proper prop reset in `uninstall.sh` |
 | `AIMBOT_FOR_CODM_AND_AIM_ASSIST` | **Flagged / Skipped** | Third-party game-cheat `.apk`, not an AxPlugin module |
-| `ANGLE_DRIVER_BY_SASUKETWEAKS_[AXM]` | `compatible/angle-driver-codm/` | **Critical fix**: removed `cmd package revoke --all-permissions` on all Google packages and silent `pm uninstall` of Photos/apps; fixed float `versionCode`, invalid `pm trim-caches`, and ANGLE rollback |
-| `AOSP-Debloater-v2.0` | `compatible/aosp-debloater-v2/` | Added integer `versionCode=1945`, removed `chmod -R 777`, removed `$AXERON` gate |
+| `ANGLE_DRIVER_BY_SASUKETWEAKS_[AXM]` | `compatible/angle-driver-codm/` | **Critical fix**: removed `revoke --all-permissions` on Google packages and silent `pm uninstall` of Photos/apps; fixed float `versionCode`, invalid `pm trim-caches`, and ANGLE rollback |
+| `AOSP-Debloater-v2.0` | `compatible/aosp-debloater-v2/` | Added integer `versionCode=1945`, removed `chmod -R 777` & `$AXERON` gate |
+
+## Batch 3 (10–14)
+| Original | Status / Fixed Folder | Key Fixes / Notes |
+|---|---|---|
+| `APL-(250911)` / `APL-(251020)` / `APL-(251116)` | `compatible/auto-preload/` | Latest `APL-(251116).bin` was a ZIP renamed `.bin`; removed `disown`/`bc`/`force-stop com.android.shell`/Telegram+`input tap`/`chmod 777`; added integer `versionCode=251116` & safe `uninstall.sh` |
+| `APL_x_Game_Shell_script` | Nested bundle (skipped) | Contains duplicate `APL-(251020).zip` + EOL `[EOL-AX]G7X1.zip` |
+| `ARISE_120FPS_PERFORMANCE` | `compatible/arise-120fps/` | Flattened extra wrapper subfolder so `module.prop` sits at ZIP root; removed hard Android-version block & `sleep 1` spam; added missing `uninstall.sh` |
 
 Run `python3 scripts/build_compatible_zips.py` to generate installable `.zip` archives under `dist/`.

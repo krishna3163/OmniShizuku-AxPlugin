@@ -1,0 +1,7 @@
+id=arise_120fps
+name=ARISE 120FPS PERFORMANCE ENGINE (Compat)
+version=1.0-compat
+versionCode=2
+author=ARISE SYSTEM
+description=Flattened root-level module (removed wrapper subfolder), safe refresh/animation/game tuning, and added missing uninstall.sh rollback.
+axeronPlugin=14700

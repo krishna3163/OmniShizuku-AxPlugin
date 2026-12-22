@@ -1,4 +1,4 @@
-# Compatible Plugins (First 54 Audited)
+# Compatible Plugins (First 82 Entries Audited)
 
 Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (original `plugins/` archives remain untouched):
 
@@ -100,5 +100,17 @@ Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (orig
 | `AxM_All_Plugins_in_1` | Mega-bundle (deferred) | 12.4 MB archive bundle |
 | `AxManager.mais.de.40.módulos` | Mega-bundle (deferred) | 22.5 MB archive bundle |
 | `AxManager.mais.de.40.módulos_(1)` | Duplicate (skipped) | Exact duplicate of `AxManager.mais.de.40.módulos` (`22,517,277 B`) |
+
+## Batch 14 (55–78 — non-plugin entries skipped)
+- Skipped **23 `AxManager_*` APK/install-log entries** (`AxManager_1.4.5.r312` through `AxManager_v1.4.7.r343_14700-release_2604052306`, plus 4 `.log` files) — manager APKs/logs, not plugins.
+- Deferred **`AxMenager.97.módulos`** (mega-bundle).
+
+## Batch 15 (79–82)
+| Original | Status / Fixed Folder | Key Fixes / Notes |
+|---|---|---|
+| `AxPlugin` | Nested bundle (deferred) | 2.75 MB archive with 11 nested plugin ZIPs |
+| `BATTERY_&_PERFORMANCE` | `compatible/battery-performance-dcx/` | Removed system-app `appops` stripping (18 ops), blocking `getevent` prompt, `eval log.tag` rewrite, Doze whitelist wipe, `bmgr enable 0`, and `am kill` loop in `uninstall.sh` |
+| `BBoost[24102025]` | `compatible/bnoop-boost/` | Removed `sqlite.syncmode=OFF`, Wi-Fi suggestion wipe, `thermalservice override-status 0`, `kill-all`, `peak_refresh_rate=-1`, and `/sdcard/Btool` writes; added clean rollback |
+| `BR-60-90-120FPS` | `compatible/br-60-90-120fps/` | Converted CRLF → LF, removed `/sdcard/BR-FPS.log`, undocumented `SurfaceFlinger 1008` binder call & `swapinterval=0`, replaced broken `restart` uninstall with clean refresh-rate cycle & rollback |
 
 Run `python3 scripts/build_compatible_zips.py` to generate installable `.zip` archives under `dist/`.

@@ -1,0 +1,8 @@
+id=battery_performance_dcx
+name=Battery & Performance (Compat)
+version=1.0
+versionCode=1
+author=@dcx @vector @neykoarami (cleaned for OmniShizuku)
+description=OmniShizuku-compatible balanced battery & smoothness plugin (removed system-app appops stripping, getevent blocking prompt, eval log.tag rewrite, Doze whitelist wipe, bmgr enable 0, and am kill loop on uninstall).
+axeronPlugin=1900
+action=action.sh

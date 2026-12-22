@@ -1,0 +1,8 @@
+id=bnoop_boost
+name=Bnoop Boost (Compat)
+version=1.0
+versionCode=10
+author=@Brains82 (cleaned for OmniShizuku)
+description=OmniShizuku-compatible ADPF & SurfaceFlinger boost (removed SQLite syncmode OFF, Wi-Fi suggestion wipe, thermalservice override, activity kill-all, peak_refresh_rate=-1, and /sdcard/Btool writes; added rollback).
+axeronPlugin=12900
+action=action.sh

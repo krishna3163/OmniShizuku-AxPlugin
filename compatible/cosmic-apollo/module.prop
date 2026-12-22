@@ -1,0 +1,7 @@
+id=cosmic_apollo
+name=COSMIC Apollo
+version=1.4.7
+versionCode=147
+author=@ReiiEja (OmniShizuku compatible port)
+description=Safe ADPF and graphics-hint gaming helper consolidated from COSMIC 1.4.7 Apollo & Beta. Removed Google/system appops & permission revokes.
+axeronPlugin=14400

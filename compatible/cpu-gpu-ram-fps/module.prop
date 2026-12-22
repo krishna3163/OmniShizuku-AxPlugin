@@ -1,0 +1,7 @@
+id=cpu_gpu_ram_fps
+name=CPU-GPU-RAM-FPS
+version=1.0
+versionCode=1
+author=Renz (OmniShizuku compatible port)
+description=Safe non-root power, adaptive battery, and cached-apps freezer optimizer. Removed root sysfs writes & restart uninstall.
+axeronPlugin=1300

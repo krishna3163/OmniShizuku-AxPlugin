@@ -1,0 +1,7 @@
+id=cmd_tweaks_lite
+name=CMD-Tweaks Lite
+version=260303
+versionCode=260303
+author=t.me/HoyoSlave (OmniShizuku compatible port)
+description=Safe Performance/Balanced game-mode and battery profile toggle consolidated from CMDLite (250927-260303).
+axeronPlugin=13000

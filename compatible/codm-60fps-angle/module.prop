@@ -1,0 +1,7 @@
+id=codm_60fps_angle
+name=CODM 60FPS ANGLE
+version=3.0
+versionCode=3
+author=Harashi Neru (OmniShizuku compatible port)
+description=Safe ANGLE 60FPS game overlay profile for CODM without GPU spoofing or single-buffer tearing.
+axeronPlugin=14600

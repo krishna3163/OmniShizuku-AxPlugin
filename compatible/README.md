@@ -1,4 +1,4 @@
-# Compatible Plugins (First 90 Entries Audited)
+# Compatible Plugins (First 110 Entries Audited)
 
 Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (original `plugins/` archives remain untouched):
 
@@ -128,5 +128,32 @@ Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (orig
 | `ButteryBattery_(1)` | `compatible/buttery-battery/` | Added missing `version=2.0`, integer `versionCode=20`, ASCII `id=buttery_battery`; fixed `exho` typo; removed infinite Doze loop, unreachable dead code, syntax error & root tracing writes; safe adaptive battery + freezer + standby toggle & rollback |
 | `CLYNKK_VIP` | **CRITICAL MALWARE / BRICKWARE — Skipped** | Disguised as `FRAMEㄨ120FPS` CODM booster (`id=zibrekganing`): `service.sh` launches `brick.sh`, running **`wm size 100x100`**, **`wm density 600`**, `"brick now!!"` / `"system brick"` alerts, **`rm -rf /data/user/0/$CURRENT_APP/cache/*`**, and root sysfs writes. **Delete from `plugins/` immediately.** |
 | `CMD-List-A16-(xiaomi)` | Reference docs (skipped) | Not a plugin — archive of ~100 Android 16 Xiaomi `cmd <service> help` `.txt` dumps |
+
+## Batch 18 (91–98 — all 8 CMDLite entries consolidated)
+| Original | Status / Fixed Folder | Key Fixes / Notes |
+|---|---|---|
+| `CMDLite-(250927)` / `(251129)` / `(251129)_2` / `(260101)` / `(260130)` / `(260130)_2` / `(260303)` / `(260303)_2` | `compatible/cmd-tweaks-lite/` | Consolidated all 8 versions/duplicate `.bin`+`.zip` pairs to latest `260303`. Removed 242 KB hex-gzip `eval`, `thermalservice inject-temperature 10`, `cmd battery set temp 200` loop, Google perm revokes, `/sdcard/Android/data` deletion, global `*_constants`/`device_config` wipes, `log.tag` rewrite, 3 AM `dex2oat` wake loop, root `root.sh` & Play Store popup. Kept safe Performance/Balanced toggle & rollback |
+
+## Batch 19 (99–102)
+| Original | Status / Fixed Folder | Key Fixes / Notes |
+|---|---|---|
+| `CODM3_PAID-1` + `CODM3_PAID` | `compatible/codm3-120hz/` | Exact duplicates (`261,272 B`); ASCII `id`, `versionCode=3`, fixed broken merged `setprcmd` line & `com.garena.game.cod` typo, invalid `device_config delete namespace`, and placebo props; safe Game Mode + toggle + rollback |
+| `CODM60FPSLASTVERSION` | `compatible/codm-60fps-angle/` | Fixed stray `schedule)` syntax error in `service.sh`, added `versionCode=3`, removed GPU spoof (`Adreno (TM) 750`) & `single_buffer=1`; safe `useAngle=true` + triple buffering + rollback |
+| `CODMGARENA` | `compatible/zxreii-codm-90fps/` | ASCII `id`, `versionCode=1`, added `service.sh`, fixed invalid 4-arg `device_config put game_overlay` syntax & removed placebo `debug.vulkan.*`/`debug.gpu.*` props; safe 90FPS overlay toggle + rollback |
+
+## Batch 20 (103–106)
+| Original | Status / Fixed Folder | Key Fixes / Notes |
+|---|---|---|
+| `CODM_CONFIG_V2` | **Flagged / Skipped** | 5.8 MB password-encrypted ZIP containing 3,328 `AIM_ASSIST_*` & `CONFIG_*` game-cheat/config files |
+| `CODM_ULTRA_STABLE_AXMANAGER` | `compatible/codm-ultra-stable/` | Added `versionCode=2`, `service.sh`, `action.sh` toggle, and backup/restore `uninstall.sh` for 0.5x animation scale |
+| `CODM_ZNT_BOOSTER_V1` | `compatible/zenitsu-codm-boost/` | **CRITICAL fix**: removed global `device_config` wipe loop from `uninstall.sh`; fixed `sleep1` typo & leading slash banner; safe CODM Game Mode + SkiaVK/animation toggle + targeted rollback |
+| `COOLING_setedit_codes` | Placebo `.txt` (skipped) | TikTok SetEdit text snippet with nonexistent `fan_speed`/`cooling_level` keys |
+
+## Batch 21 (107–110)
+| Original | Status / Fixed Folder | Key Fixes / Notes |
+|---|---|---|
+| `COSMIC(1.4.7_-_Apollo_Gforce)_(Safefileku)` + `COSMIC(BETA_#1_AXM)_(RELEASE)_(Safefileku)_(2)` | `compatible/cosmic-apollo/` | Consolidated to `1.4.7` (`versionCode=147`). **CRITICAL fix**: removed `revoke --all-permissions` on Google packages & system-app `appops` stripping, asset `mv`, `SurfaceFlinger 1008`, and wrong `uninstall.sh` flags; safe ADPF/graphics hint toggle + rollback |
+| `CPU-GPU-RAM-FPS-BATTERY` | `compatible/cpu-gpu-ram-fps/` | Removed `/sdcard` log, root sysfs writes & broken `restart` uninstall; safe non-root power/adaptive battery/freezer toggle + rollback |
+| `CPU-GPU_Tweaks_AxManager` | `compatible/cpu-gpu-tweak/` | Added `versionCode=40`, `service.sh`, `action.sh`, `uninstall.sh`; dropped 4 MB unused banner, `thermalservice override-status 0`, `deviceidle disable`, `perf_harden=0`, `logcat -c/-G`, root sysfs writes & `ro.*` props |
 
 Run `python3 scripts/build_compatible_zips.py` to generate installable `.zip` archives under `dist/`.

@@ -1,0 +1,7 @@
+id=celestial_flinger_flux
+name=Celestial-Flinger-Flux
+version=2.2
+versionCode=22
+author=Kzyoo (OmniShizuku compatible port)
+description=Safe non-root SurfaceFlinger flags and read-only frame-info Action. Removed native CFX binaries, root resetprop & logcat wipes.
+axeronPlugin=13000

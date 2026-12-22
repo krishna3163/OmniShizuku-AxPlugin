@@ -1,4 +1,4 @@
-# Compatible Plugins (First 114 Entries Audited)
+# Compatible Plugins (First 119 Entries Audited)
 
 Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (original `plugins/` archives remain untouched):
 
@@ -162,5 +162,12 @@ Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (orig
 | `CPU_Cooler` | Non-plugin `.apk` (skipped) | Standalone APK (`1.12 MB`), not an AxPlugin module |
 | `CPU_Throttling_Test-1.3.4-13_(1)` | Non-plugin `.apk` (skipped) | Standalone benchmark APK (`4.84 MB`), not an AxPlugin module |
 | `Cache_Cleaner_-1` + `Cache_Cleaner_-1_(Safefileku)` | `compatible/cache-cleaner/` | Exact duplicates (`242,175 B`); **critical fix**: removed `rm -rf /data/data/*/no_backup/*` & `app_webview/*`, cross-app cache wipes, `safety_center clear-data`, `font clear`, `lock_settings`/`autofill`/`batterystats`/`usagestats` resets, and `logcat -c/-G`. Kept safe `sm fstrim`, `cmd package art cleanup`, and `pm trim-caches` on-demand Action |
+
+## Batch 23 (115–119)
+| Original | Status / Fixed Folder | Key Fixes / Notes |
+|---|---|---|
+| `Carlotta-Render-Tweaks` | Non-standard script pack (skipped) | Missing `module.prop`, nested `gugu/gaga/gigu/gogo/Carlotta.sh`, hardcodes `/storage/emulated/0/` & reads root sysfs |
+| `Celestial-Flinger-Flux-2.2-15032026-release_(Safefileku)` | `compatible/celestial-flinger-flux/` | Stripped native `CFX32`/`CFX64` binaries, root `post-fs-data.sh` (`resetprop`), `$AXERONXBIN` copy & `logcat -G/-c`; kept safe SurfaceFlinger props + read-only frame-info Action (`awk` instead of `bc`) + rollback |
+| `Celestial-Game-Opt-2.7` / `2.8` / `2.9` | `compatible/celestial-game-opt/` | Consolidated 3 versions to `2.9` (`versionCode=29`); stripped native binaries (`RC`/`kazuyoo`/`cnss_diag`), root `.rc` overrides, `logcat -G`, and **broken `uninstall.sh`** (Private DNS wipe, 60Hz force, doubled `for` syntax error, 35+ network deletes); kept safe Android 14+ ADPF & frame-rate hints + toggle + rollback |
 
 Run `python3 scripts/build_compatible_zips.py` to generate installable `.zip` archives under `dist/`.

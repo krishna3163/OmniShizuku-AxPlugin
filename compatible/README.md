@@ -1,4 +1,4 @@
-# Compatible Plugins (First 156 Entries Audited)
+# Compatible Plugins (First 161 Entries Audited)
 
 Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (original `plugins/` archives remain untouched):
 
@@ -229,5 +229,14 @@ Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (orig
 | `Drake.plugin` | Unsafe / No rollback (skipped) | Disables thermal service twice (`thermalservice override-status 0`, `debug.thermal.disable=1`, `persist.thermal.management=0`) with zero `uninstall.sh` |
 | `EX-SIMPLE[V10.3.8]` | `compatible/ex-simple-perf/` | Fixed `versionCode=1038`; stripped `thermalservice override-status 0`, fake battery temp spoof (`250`), 5s polling loop, `$AXERONXBIN`, `jobscheduler monitor-battery off` & 39-key `netstats`/`netpolicy` delete; safe on-demand ADPF/SF/HWUI toggle + backup/restore |
 | `FAST_CHARGING_setedit_codes` | Placebo `.txt` (skipped) | TikTok SetEdit snippet with nonexistent keys (`charging_speed=1`, `charging_control_disabled=1`, etc.) |
+
+## Batch 31 (157–161)
+| Original | Status / Fixed Folder | Key Fixes / Notes |
+|---|---|---|
+| `FIX_SMOKER_LAG_AND_STABLE_60_FPS` | Unsafe / No rollback (skipped) | Disables thermal service (`override-status 0`, `debug.thermal.disable=1`, `persist.thermal.management=0`), invalid spaces in `id`, zero `uninstall.sh` |
+| `FIX_SMOKER_LAG_V3_[AX_MANAGER]📓` | **CRITICAL UNSAFE — Skipped** | `customize.sh` executes every installed package name (`pm list packages` → `"$a" &`), calls `SurfaceFlinger 1008`, disables HW overlays (`disable_hwc 1`), broken shell escapes |
+| `FIX_SMOKER_LAG📓` | Unsafe / Broken (skipped) | Sets `logcat -G` to full RAM GB, moves missing `CRFX` binary into `$AXERONXBIN`, empty `uninstall.sh` |
+| `FORKT_PANEL` | Complex WebUI (deferred) | 5.9 MB WebUI panel (3.1 MB GIF, 2.3 MB banner, 1.3 MB JS) launching background daemons into `/data/local/tmp/` with AxManager-only toast intents |
+| `FPS_OPTIMIZER[PREMIUM]` | Duplicate (skipped) | Rebranded copy of `Better_Frame_Rate_V1.0` (`uninstall.sh` still logs `Better Frame Rate V1.0`), already cleaned in `compatible/better-frame-rate/` (Batch 16) |
 
 Run `python3 scripts/build_compatible_zips.py` to generate installable `.zip` archives under `dist/`.

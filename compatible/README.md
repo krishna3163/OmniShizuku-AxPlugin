@@ -1,4 +1,4 @@
-# Compatible Plugins (First 46 Audited)
+# Compatible Plugins (First 50 Audited)
 
 Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (original `plugins/` archives remain untouched):
 
@@ -85,5 +85,12 @@ Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (orig
 | `AnySkia` | `compatible/anyskia/` | Fixed capital `VersionCode` → `versionCode=131`, removed `chmod -R 777` & `axeronPlugin` stripping, **removed destructive `other/bye.sh` (`cmd activity crash` loop on all apps)**, wired safe `skiagl`↔`skiavk` toggle & rollback |
 | `AppEraser_AXManager_WebUI_v2` | `compatible/app-eraser/` | Removed broken 4-byte `.jpg` banner; converted empty scripts to safe read-only bloatware scanner (never auto-uninstalls) |
 | `Astrax-v0.5.0-beta.1_(Safefileku)` | Incomplete beta (skipped) | `astrax.sh` has `#no content yet`, superseded by `Astrax-v0.5.0-beta.3` in Batch 12 |
+
+## Batch 12 (47–50)
+| Original | Status / Fixed Folder | Key Fixes / Notes |
+|---|---|---|
+| `Astrax-v0.5.0-beta.3` | `compatible/astrax-telemetry-lite/` | Fixed leading-zero `versionCode=05` → `5`, removed `§-∆` placeholders & `sed` typos; safe `adservices`/`runtime_native`/`activity_manager` telemetry reduction + toggle & clean rollback |
+| `AutoPreLoad-Performance(250911)` | Duplicate (skipped) | Older version already consolidated into Batch 3's `compatible/auto-preload/` |
+| `Auto_Latch_Unsignaled-V2` + `Auto_Latch_Unsignaled-V5` | `compatible/auto-latch-unsignaled/` | Consolidated V2 & V5 (`versionCode=5`); removed `su`/`0777`, missing `system/*` unzip, ad spam & temp script drops; added clean rollback |
 
 Run `python3 scripts/build_compatible_zips.py` to generate installable `.zip` archives under `dist/`.

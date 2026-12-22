@@ -1,0 +1,8 @@
+id=astrax_telemetry_lite
+name=Astrax Telemetry Lite (Compat)
+version=0.5.0-beta.3
+versionCode=5
+author=AstraxCh (cleaned for OmniShizuku)
+description=OmniShizuku-compatible background telemetry reducer (fixed leading-zero versionCode=05, removed §-∆ placeholders & sed typos, added toggle action.sh and clean device_config rollback).
+axeronPlugin=12200
+action=action.sh

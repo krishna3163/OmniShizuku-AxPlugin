@@ -1,0 +1,8 @@
+id=auto_latch_unsignaled
+name=Auto Latch Unsignaled v5 (Compat)
+version=5.0
+versionCode=5
+author=@modulegaming6969fps (cleaned for OmniShizuku)
+description=OmniShizuku-compatible SurfaceFlinger latch_unsignaled toggle (consolidated V2 & V5; removed su/0777 calls, missing system/* unzip, ad spam, and /sdcard|/data/local/tmp script drops; added clean rollback).
+axeronPlugin=14600
+action=action.sh

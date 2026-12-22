@@ -1,4 +1,4 @@
-# Compatible Plugins (First 13 Audited)
+# Compatible Plugins (First 17 Audited)
 
 Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (original `plugins/` archives remain untouched):
 
@@ -25,5 +25,13 @@ Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (orig
 | `APL-(250911)` / `APL-(251020)` / `APL-(251116)` | `compatible/auto-preload/` | Latest `APL-(251116).bin` was a ZIP renamed `.bin`; removed `disown`/`bc`/`force-stop com.android.shell`/Telegram+`input tap`/`chmod 777`; added integer `versionCode=251116` & safe `uninstall.sh` |
 | `APL_x_Game_Shell_script` | Nested bundle (skipped) | Contains duplicate `APL-(251020).zip` + EOL `[EOL-AX]G7X1.zip` |
 | `ARISE_120FPS_PERFORMANCE` | `compatible/arise-120fps/` | Flattened extra wrapper subfolder so `module.prop` sits at ZIP root; removed hard Android-version block & `sleep 1` spam; added missing `uninstall.sh` |
+
+## Batch 4 (15–18)
+| Original | Fixed Folder | Key Fixes |
+|---|---|---|
+| `ARISE_FREE_MODULE` | `compatible/arise-free-module/` | Underscore ID, removed root-only `drop_caches`, added full touch/phantom-proc rollback |
+| `ARISE_GAME_DETECTE_ENGINE_V2` | `compatible/arise-game-detect-v2/` | Cleaned blank lines in `module.prop`, removed infinite `am kill-all` loop, added prop rollback |
+| `ARISE_GAME_HUB_ENGINE` | `compatible/arise-game-hub-engine/` | Cleaned `module.prop`, removed infinite `am kill-all` loop & `am kill-all` in `uninstall.sh`, added prop rollback |
+| `ARISE_LOW_LATENCY_ENGINE_ULTRA` | `compatible/arise-low-latency-ultra/` | Cleaned `module.prop`, removed 180s `am kill-all` loop, added prop rollback |
 
 Run `python3 scripts/build_compatible_zips.py` to generate installable `.zip` archives under `dist/`.

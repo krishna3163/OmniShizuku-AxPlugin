@@ -1,0 +1,7 @@
+id=adpf_engine_v5
+name=ADPF Engine V5 (OmniShizuku Compat)
+version=5.0-compat
+versionCode=5
+author=@modulegaming6969fps
+description=Safe ADPF CPU hint control for SurfaceFlinger (removed YouTube auto-open, added proper uninstall reset).
+axeronPlugin=14600

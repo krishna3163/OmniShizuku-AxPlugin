@@ -1,0 +1,7 @@
+id=aosp_debloater_v2
+name=AOSP Debloater v2.0 (OmniShizuku Compat)
+version=2.0-compat
+versionCode=1945
+author=t.me/SimplifiedModz
+description=Safe OmniShizuku-compatible metadata wrapper for AOSP Debloater v2.0 (added integer versionCode, removed chmod 777 and Axeron-only gate).
+axeronPlugin=12100

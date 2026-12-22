@@ -1,0 +1,7 @@
+id=anglesasuke_codm
+name=ANGLE Driver & Boost CODM (Safe Compat)
+version=1.0-compat
+versionCode=1
+author=t.me/SASUKEFILES
+description=Enables ANGLE GL driver and safe 120Hz/touch tuning for CODM. Removed dangerous Google permission revoke and silent app uninstalls.
+axeronPlugin=14500

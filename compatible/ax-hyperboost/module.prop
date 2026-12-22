@@ -1,0 +1,8 @@
+id=ax_hyperboost
+name=AX HyperBoost v2.1 (Compat)
+version=2.1
+versionCode=210
+author=Willy Gailo (cleaned for OmniShizuku)
+description=Lightweight OmniShizuku-compatible profile switcher (battery/balanced/gaming/extreme). Removed 17MB unused PNG assets, placeholder-only native lib refs, chmod 777, Magisk set_perm_recursive, broken bare axengine PATH calls, and root-only sysfs/thermal writes.
+axeronPlugin=10400
+action=action.sh

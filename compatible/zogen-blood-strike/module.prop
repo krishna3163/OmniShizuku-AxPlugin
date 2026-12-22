@@ -1,0 +1,8 @@
+id=zogen_blood_strike
+name=ZOGEN VIP Blood Strike (Compat)
+version=1.0
+versionCode=1
+author=@ZOGEN_TWEAKS
+description=OmniShizuku-compatible Blood Strike FPS tuning (ASCII id, integer versionCode=1, removed critical global device_config wipe from uninstall.sh, removed adb shell prefix & root-only CPU online writes).
+axeronPlugin=1562
+action=action.sh

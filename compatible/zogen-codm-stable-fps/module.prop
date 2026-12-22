@@ -1,0 +1,8 @@
+id=zogen_codm_stable_fps
+name=ZOGEN VIP CODM Stable Ultra FPS (Compat)
+version=2.0
+versionCode=2
+author=@ZOGEN_TWEAKS
+description=OmniShizuku-compatible CODM FPS tuning (ASCII id, integer versionCode=2, fixed undefined $CODM variable, dropped ro./persist.hwui.renderer & root-only CPU online writes, added clean rollback).
+axeronPlugin=14563
+action=action.sh

@@ -1,4 +1,4 @@
-# Compatible Plugins (First 22 Audited)
+# Compatible Plugins (First 30 Audited)
 
 Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (original `plugins/` archives remain untouched):
 
@@ -40,5 +40,20 @@ Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (orig
 | `ARISE_System_VIP_PAID_V3` | `compatible/arise-system-vip-v3/` | Flattened wrapper subfolder, renamed `services.sh` → `service.sh`, removed GMS `READ_CONTACTS`/`WRITE_CONTACTS` revoke, Google appops loop, root-only sysfs/`drop_caches`, and `sleep 1` spam; added toggle `action.sh` & clean rollback |
 | `ARISE_VIP_PLUGIN_(🥜)` | **CRITICAL MALWARE — Skipped** | Disguised payload (`id=device destroyer`, `description=I will destroye your fucking device`): attempts `wm size 100x100`, `wm density 10`, overwriting `/system/build.prop` & `/system/etc/hosts`, and `dd if=/dev/zero` wipe in `uninstall.sh`. **Delete from `plugins/` immediately.** |
 | `AUTO` (5.6.0) + `AUTO[v6.4.0]` (6.4.0) | `compatible/auto-performance-v6/` | Consolidated to latest v6.4.0 with integer `versionCode=640`; removed undefined `$AXERONXBIN/onetime`, blocking `getevent` volume-key prompts, `dumpsys battery set temp 200`, `thermalservice override-status 0`, `captive_portal_mode 0`, `safety_center clear-data`, and `/data/data/*/cache` wipes |
+
+## Batch 6 (23–26)
+| Original | Fixed Folder | Key Fixes |
+|---|---|---|
+| `AXBalanceWebUI_AXManager_v7` | `compatible/ax-balance-webui/` | Removed broken 4-byte `.jpg` banner, wired real `cached_apps_freezer`/`app_standby`/`adaptive_battery` service + toggle `action.sh` + clean rollback |
+| `AXHyperBoost_v2_1_FPS_UNLOCK_NATIVE` | `compatible/ax-hyperboost/` | Stripped 17MB unused PNGs & placeholder-only `.so` stubs, fixed bare `axengine` PATH bug, removed `chmod 777` & root-only sysfs/thermal writes, kept safe 4-profile switcher |
+| `AXM_CODM_VIP_PLUGIN` | `compatible/axm-codm-vip/` | Fixed non-integer `versionCode=V5` → `5`, **removed critical `pm clear`/`pm uninstall com.android.angle` bug** from `uninstall.sh`, removed root-only CPU online writes |
+| `AXM_ERESHIKIMAZ_GAMING_TWEAK_(2)-1` | `compatible/ereshikimaz-gaming-tweak/` | Removed invalid `adb shell` prefixes, broken `= 1` lines, Samsung GOS/thermal disabling, Telegram popup, slow `1.6x` animations, and `echo"..."` syntax typos; added toggle & rollback |
+
+## Batch 7 (27–30)
+| Original | Status / Fixed Folder | Key Fixes / Notes |
+|---|---|---|
+| `AXM_ERESHIKIMAZ_GAMING_TWEAK_(2)` | Duplicate (skipped) | Exact duplicate of `AXM_ERESHIKIMAZ_GAMING_TWEAK_(2)-1` (`30,282 B`) |
+| `AXM•ZØGEN•BLOODS_STRIKE-1` + `AXM•ZØGEN•BLOODS_STRIKE` | `compatible/zogen-blood-strike/` | Exact duplicates; **critical fix**: removed full global `device_config` wipe loop from `uninstall.sh`, ASCII `id`, integer `versionCode=1`, targeted rollback for `com.netease.newspike` |
+| `AXM•ZØGEN•CODM•STABLE•FPS-1` | `compatible/zogen-codm-stable-fps/` | ASCII `id`, integer `versionCode=2`, fixed undefined `$CODM` var, removed `ro.`/`persist.hwui.renderer` & root-only CPU online writes, added clean rollback |
 
 Run `python3 scripts/build_compatible_zips.py` to generate installable `.zip` archives under `dist/`.

@@ -1,4 +1,4 @@
-# Compatible Plugins (First 110 Entries Audited)
+# Compatible Plugins (First 114 Entries Audited)
 
 Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (original `plugins/` archives remain untouched):
 
@@ -155,5 +155,12 @@ Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (orig
 | `COSMIC(1.4.7_-_Apollo_Gforce)_(Safefileku)` + `COSMIC(BETA_#1_AXM)_(RELEASE)_(Safefileku)_(2)` | `compatible/cosmic-apollo/` | Consolidated to `1.4.7` (`versionCode=147`). **CRITICAL fix**: removed `revoke --all-permissions` on Google packages & system-app `appops` stripping, asset `mv`, `SurfaceFlinger 1008`, and wrong `uninstall.sh` flags; safe ADPF/graphics hint toggle + rollback |
 | `CPU-GPU-RAM-FPS-BATTERY` | `compatible/cpu-gpu-ram-fps/` | Removed `/sdcard` log, root sysfs writes & broken `restart` uninstall; safe non-root power/adaptive battery/freezer toggle + rollback |
 | `CPU-GPU_Tweaks_AxManager` | `compatible/cpu-gpu-tweak/` | Added `versionCode=40`, `service.sh`, `action.sh`, `uninstall.sh`; dropped 4 MB unused banner, `thermalservice override-status 0`, `deviceidle disable`, `perf_harden=0`, `logcat -c/-G`, root sysfs writes & `ro.*` props |
+
+## Batch 22 (111–114)
+| Original | Status / Fixed Folder | Key Fixes / Notes |
+|---|---|---|
+| `CPU_Cooler` | Non-plugin `.apk` (skipped) | Standalone APK (`1.12 MB`), not an AxPlugin module |
+| `CPU_Throttling_Test-1.3.4-13_(1)` | Non-plugin `.apk` (skipped) | Standalone benchmark APK (`4.84 MB`), not an AxPlugin module |
+| `Cache_Cleaner_-1` + `Cache_Cleaner_-1_(Safefileku)` | `compatible/cache-cleaner/` | Exact duplicates (`242,175 B`); **critical fix**: removed `rm -rf /data/data/*/no_backup/*` & `app_webview/*`, cross-app cache wipes, `safety_center clear-data`, `font clear`, `lock_settings`/`autofill`/`batterystats`/`usagestats` resets, and `logcat -c/-G`. Kept safe `sm fstrim`, `cmd package art cleanup`, and `pm trim-caches` on-demand Action |
 
 Run `python3 scripts/build_compatible_zips.py` to generate installable `.zip` archives under `dist/`.

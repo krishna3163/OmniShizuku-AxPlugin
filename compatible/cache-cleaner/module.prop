@@ -1,0 +1,7 @@
+id=cache_cleaner_safe
+name=Cache Cleaner (Safe)
+version=1.0
+versionCode=10
+author=Kzyoo (OmniShizuku compatible port)
+description=Safe non-root storage trim, ART cleanup, and package-manager cache trim. Removed destructive /data/data wipes & system resets.
+axeronPlugin=11200

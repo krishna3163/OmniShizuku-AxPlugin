@@ -1,0 +1,6 @@
+id=cpu_boost
+name=CpuBoost (Safe Edition)
+version=2.0.0-compat
+versionCode=200
+author=b-cpuboost (cleaned for OmniShizuku)
+description=Safe ADPF and HWUI hint-manager toggle ported from Cpu Boost 2.0.0. Adds missing module.prop; strips destructive no_backup/webview deletes, deviceidle disable, infinite loop, broken pkill uninstall, and Battery Saver forcing.

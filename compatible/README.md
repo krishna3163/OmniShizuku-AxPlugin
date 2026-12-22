@@ -1,4 +1,4 @@
-# Compatible Plugins (First 141 Entries Audited)
+# Compatible Plugins (First 146 Entries Audited)
 
 Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (original `plugins/` archives remain untouched):
 
@@ -203,5 +203,13 @@ Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (orig
 | `CoreBase` | **CRITICAL UNSAFE — Skipped** | `system/bin/reset` resets **all** global settings across every package via `cmd settings reset global "$a"`; sets `persist.log.tag=CORE` & blindly replays raw settings dump on uninstall |
 | `CoreGameShell` | `compatible/coreshift-gameshell/` | Fixed `versionCode=v1.0` → `1`; stripped `thermalservice override-status 0/1`, infinite 15s polling loop, `vsync=false`, `memory-factor 2` & AxManager toast intents; safe on-demand Game Mode ↔ Normal Mode toggle + backup/restore |
 | `CoreLatency` | Binary-only (skipped) | `service.sh` only launches two closed-source ELF binaries (`daemos`, `latency`) with no source or `uninstall.sh` |
+
+## Batch 28 (142–146)
+| Original | Status / Fixed Folder | Key Fixes / Notes |
+|---|---|---|
+| `CorePreload` | `compatible/coreshift-preload-metrics/` | Fixed `versionCode=v1.0` → `1`; stripped missing external `kasane` binary lookup, infinite 4s polling loop & AxManager toast intents; kept clean read-only memory/PSI/ZRAM metrics `action.sh` |
+| `CoreShiftFrameworks` | Binary-packed (skipped) | 10 closed-source native ELF binaries (`core`, `core_benchmark`, `core_daemos`, `core_kratos`, etc.) + WebUI |
+| `Cpu_Boost-2.0.0-1` + `Cpu_Boost-2.0.0` | `compatible/cpu-boost/` | Exact duplicates (`9,856 B`); added missing `module.prop`; stripped destructive `/data/data/*/no_backup/*` & `app_webview/*` deletes, `deviceidle disable`, infinite loop, `pkill -f "sleep 0."` bug & Battery Saver forcing; kept safe ADPF/hint-manager toggle + backup/restore |
+| `DNS-set_Plugin_Net_Optimizer` | `compatible/dns-set-optimizer/` | Stripped destructive `/data/data/*/no_backup/*` & `app_webview/*` deletes, `wifi remove-all-suggestions`, `logcat -G/-c`, network app force-stops, Telegram popup & forced Private DNS disable; safe 4-provider DoT cycler (Cloudflare/Google/Quad9/AdGuard) + backup/restore |
 
 Run `python3 scripts/build_compatible_zips.py` to generate installable `.zip` archives under `dist/`.

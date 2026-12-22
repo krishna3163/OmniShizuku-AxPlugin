@@ -1,4 +1,4 @@
-# Compatible Plugins (First 132 Entries Audited)
+# Compatible Plugins (First 136 Entries Audited)
 
 Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (original `plugins/` archives remain untouched):
 
@@ -186,5 +186,13 @@ Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (orig
 | `Celestial_Game_Opt_AxM,_KSU,_Other_2_3` / `2_4` / `2_5` | Skipped (older) | Superseded by `compatible/celestial-game-opt/` (`v2.9`) in Batch 23 |
 | `Celestial_Kernel_Tweaks_KSU_Other_1_7T_Safefileku` | Root-Only (skipped) | KernelSU/Magisk-only (`resetprop -n dalvik.vm.*`, `/sys/devices/system/cpu/*/cpufreq`, `/proc/sys/kernel`/`vm`, `ro.*` props, `log.tag=S`) |
 | `Celestial_Network_Opt_AxM_Ksu_Other_EOL_Revised_Safefileku` | `compatible/celestial-network-opt/` | Fixed `versionCode=000` → `10`; stripped root `post-fs-data.sh`, `/proc/sys/net/*` writes, `wifi_country_code=GB`, `preferred_network_mode=11`, `cmd phone data enable`, 39-key `netstats_*`/`netpolicy_*=0` wipe loop & destructive Private DNS wipe on uninstall. Kept safe DoT (`1dot1dot1dot1.cloudflare-dns.com`), Wi-Fi/BLE scan & verbose-logging reductions + toggle & backup/restore |
+
+## Batch 26 (133–136)
+| Original | Status / Fixed Folder | Key Fixes / Notes |
+|---|---|---|
+| `ChronoFPS` | KernelSU WebUI-only (skipped) | Empty `service.sh`/`uninstall.sh`; relies on CDN `kernelsu@1.0.6` WebUI JS + 2.7 MB banner `.png` |
+| `Clean_Ram_(AxM_-_No_Root)` | **Obfuscated / Binary-packed — Skipped** | `id=KANG` v5.0.0: heavily base64+bzip2+gzip obfuscated scripts (`service.sh` 46 KB, `verify.sh` 117 KB) + two 453 KB opaque native binaries (`system/bin/NR`, `system/bin/R`) |
+| `Clynkx-(Special-Edition)` | **CRITICAL UNSAFE — Skipped** | Disables thermal protection (`thermalservice inject-temperature ... 10`), wipes all global `*_constants` & `device_config`, attempts uninstalling 70+ system apps (MIUI security input, fingerprint HAL, camera, Samsung SM, grilservice), and deletes game files (`GenshinImpact`, `dragon2017`) in `uninstall.sh` |
+| `ClynkxImmune` | `compatible/clynkx-immune/` | **CRITICAL fix**: removed global `device_config` wipe from `uninstall.sh` and unverified `/sdcard/Android/data/com.omarea.vtools/up.sh` execution; ASCII `id=clynkx_immune`, `versionCode=1`; kept safe Dcx400 telemetry-reduction flags + toggle + targeted backup/restore |
 
 Run `python3 scripts/build_compatible_zips.py` to generate installable `.zip` archives under `dist/`.

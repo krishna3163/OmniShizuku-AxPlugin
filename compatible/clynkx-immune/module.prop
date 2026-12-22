@@ -1,0 +1,6 @@
+id=clynkx_immune
+name=ClynkxImmune (Safe Telemetry-Lite)
+version=1.0-compat
+versionCode=1
+author=@C1lynkx x @Dcx400 (cleaned for OmniShizuku)
+description=Safe, Shizuku-compatible Dcx400 telemetry-reduction device_config flags ported from ClynkxImmune. CRITICAL fix: removes global device_config wipe from uninstall.sh and unverified /sdcard script execution; uses targeted backup and restore.

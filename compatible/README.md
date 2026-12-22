@@ -1,4 +1,4 @@
-# Compatible Plugins (First 50 Audited)
+# Compatible Plugins (First 54 Audited)
 
 Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (original `plugins/` archives remain untouched):
 
@@ -92,5 +92,13 @@ Cleaned, unobfuscated, OmniShizuku-compatible versions under `compatible/` (orig
 | `Astrax-v0.5.0-beta.3` | `compatible/astrax-telemetry-lite/` | Fixed leading-zero `versionCode=05` → `5`, removed `§-∆` placeholders & `sed` typos; safe `adservices`/`runtime_native`/`activity_manager` telemetry reduction + toggle & clean rollback |
 | `AutoPreLoad-Performance(250911)` | Duplicate (skipped) | Older version already consolidated into Batch 3's `compatible/auto-preload/` |
 | `Auto_Latch_Unsignaled-V2` + `Auto_Latch_Unsignaled-V5` | `compatible/auto-latch-unsignaled/` | Consolidated V2 & V5 (`versionCode=5`); removed `su`/`0777`, missing `system/*` unzip, ad spam & temp script drops; added clean rollback |
+
+## Batch 13 (51–54)
+| Original | Status / Fixed Folder | Key Fixes / Notes |
+|---|---|---|
+| `AxAdaptiveGaming` | `compatible/ax-adaptive-gaming/` | Added integer `versionCode=1` & `uninstall.sh`, removed cross-app `/sdcard/Android/data/*/cache` wipe, replaced battery-draining 5s infinite polling loop with on-demand thermal check |
+| `AxM_All_Plugins_in_1` | Mega-bundle (deferred) | 12.4 MB archive bundle |
+| `AxManager.mais.de.40.módulos` | Mega-bundle (deferred) | 22.5 MB archive bundle |
+| `AxManager.mais.de.40.módulos_(1)` | Duplicate (skipped) | Exact duplicate of `AxManager.mais.de.40.módulos` (`22,517,277 B`) |
 
 Run `python3 scripts/build_compatible_zips.py` to generate installable `.zip` archives under `dist/`.

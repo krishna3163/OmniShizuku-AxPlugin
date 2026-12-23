@@ -1,0 +1,8 @@
+id=skiagl_renderer_kzyoo
+name=SkiaGL Renderer (Compat)
+version=1.0
+versionCode=17
+author=kazuyoo (cleaned for OmniShizuku)
+description=Safe SkiaGL HWUI and RenderEngine backend setter with backup/restore (MIT). Removed destructive eval force-stop-all-apps loop, screen lock keyevent, and logcat/rm tweaks.
+axeronPlugin=13000
+action=action.sh

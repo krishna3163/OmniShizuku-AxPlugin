@@ -1,0 +1,8 @@
+id=skiavk_renderer_kzyoo
+name=SkiaVK Renderer (Compat)
+version=1.0
+versionCode=10
+author=kazuyoo (cleaned for OmniShizuku)
+description=Safe SkiaVK Vulkan HWUI and RenderEngine backend setter with backup/restore (MIT). Removed destructive eval force-stop-all-apps loop, screen lock keyevent, and logcat/rm tweaks.
+axeronPlugin=13000
+action=action.sh

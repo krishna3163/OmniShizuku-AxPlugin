@@ -1,0 +1,6 @@
+id=mlbb_game_overlay
+name=MLBB Game Overlay 90/120FPS (OmniShizuku Safe)
+version=1.0
+versionCode=1
+author=Neruxml (cleaned for OmniShizuku)
+description=Applies real Android game_overlay settings (90/120 FPS toggle, 0.8x downscale) for Mobile Legends when installed, replacing 36 KB of nonexistent device_config keys from ML90FPS/ML_120FPS.

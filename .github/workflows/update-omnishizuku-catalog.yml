@@ -1,0 +1,48 @@
+name: Update OmniShizuku Plugin Catalog
+
+on:
+  push:
+    branches: ["main"]
+    paths:
+      - "plugins/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-omnishizuku-catalog-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  update-catalog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+
+      - name: Refresh OmniShizuku local plugin catalog
+        run: python3 scripts/sync_axplugins.py --local-only
+
+      - name: Summarize catalog update
+        if: always()
+        run: |
+          python3 -c "import json, pathlib; p = pathlib.Path('sync_meta.json'); m = json.loads(p.read_text()) if p.is_file() else {}; print('## OmniShizuku Catalog Update'); [print(f'- **{k}**: {v}') for k, v in m.items()]" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit & push updated plugins.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add plugins.json sync_meta.json
+          if git diff --cached --quiet; then
+            echo "Catalog is already up to date."
+            exit 0
+          fi
+          git commit -m "chore(catalog): sync latest OmniShizuku plugins"
+          git push

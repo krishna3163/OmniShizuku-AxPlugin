@@ -446,16 +446,29 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--max-pages", type=int, default=45)
     parser.add_argument("--delay", type=float, default=1.0)
+    parser.add_argument(
+        "--local-only",
+        action="store_true",
+        help="Skip scraping magiskmodule.com and only refresh local plugins/*.zip entries in plugins.json",
+    )
     args = parser.parse_args()
 
     out_path = ROOT / "plugins.json"
     existing = load_existing(out_path)
-    scraped_items, new_count, hit_rl = scrape_category(
-        "axmanager-plugin",
-        existing,
-        max_pages=args.max_pages,
-        page_delay=args.delay,
-    )
+    if args.local_only:
+        scraped_items = [
+            item for item in existing.values()
+            if not str(item.get("url", "")).startswith(REPO_RAW_BASE)
+        ]
+        new_count = 0
+        hit_rl = False
+    else:
+        scraped_items, new_count, hit_rl = scrape_category(
+            "axmanager-plugin",
+            existing,
+            max_pages=args.max_pages,
+            page_delay=args.delay,
+        )
     local_items = scan_local_plugins()
 
     merged_items: list[dict] = []

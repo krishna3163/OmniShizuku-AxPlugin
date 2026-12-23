@@ -1,0 +1,89 @@
+name: Validate AxPlugins Compatibility
+
+on:
+  pull_request:
+    branches: ["main"]
+    paths:
+      - "plugins/**"
+      - "compatible/**"
+      - "scripts/validate_axplugins.py"
+      - ".github/workflows/validate-axplugins.yml"
+  push:
+    branches: ["main"]
+    paths:
+      - "plugins/**"
+      - "scripts/validate_axplugins.py"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: write
+
+concurrency:
+  group: validate-axplugins-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+
+      - name: Validate changed plugins (PR)
+        if: github.event_name == 'pull_request'
+        run: |
+          mapfile -t CHANGED_ZIPS < <(git diff --name-only --diff-filter=AMR "${{ github.event.pull_request.base.sha }}" "${{ github.sha }}" -- 'plugins/**/*.zip')
+          if [ "${#CHANGED_ZIPS[@]}" -gt 0 ]; then
+            python3 scripts/validate_axplugins.py --files "${CHANGED_ZIPS[@]}" --fail-on-error --report-md pr_report.md --report-json pr_report.json
+          else
+            echo "No plugin ZIPs changed in this PR." > pr_report.md
+            echo '{"summary":{"PASS":0,"WARN":0,"FAIL":0,"SKIP":0},"plugins":[]}' > pr_report.json
+          fi
+
+      - name: Validate all repository plugins
+        if: always()
+        run: |
+          python3 scripts/validate_axplugins.py --report-md compatibility_report.md --report-json compatibility_report.json
+
+      - name: Append report to Job Summary
+        if: always()
+        run: |
+          if [ -f pr_report.md ]; then
+            echo "## PR Changed Plugins Check" >> "$GITHUB_STEP_SUMMARY"
+            cat pr_report.md >> "$GITHUB_STEP_SUMMARY"
+            echo "" >> "$GITHUB_STEP_SUMMARY"
+          fi
+          cat compatibility_report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Comment PR with pre-install check
+        if: github.event_name == 'pull_request' && always()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            if (!fs.existsSync('pr_report.md')) return;
+            const body = fs.readFileSync('pr_report.md', 'utf8').slice(0, 60000);
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body
+            });
+
+      - name: Upload compatibility report artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: axplugin-compatibility-report
+          path: |
+            compatibility_report.md
+            compatibility_report.json

@@ -1,0 +1,8 @@
+id=codm_booster_light
+name=CODM Booster Light (Compat)
+version=1.0
+versionCode=1
+author=@Justicelight (cleaned for OmniShizuku)
+description=Safe non-root CODM Garena game_overlay (mode=2, 0.85x scale, 120 FPS) and 0.5x animation toggle with backup/restore. Fixed conflicting 90/120/144 writes and unreadable 0.40 downscale.
+axeronPlugin=13000
+action=action.sh

@@ -1,0 +1,6 @@
+id=coreshift_preload_metrics
+name=CoreShift Preload Metrics (Read-Only)
+version=1.0-compat
+versionCode=1
+author=t.me/Diky_I (cleaned for OmniShizuku)
+description=Read-only memory, vmstat, PSI pressure, and ZRAM metrics viewer ported from CoreShift Preload. Strips missing external binary dependency (kasane), infinite 4s polling loop, and AxManager toast intents.

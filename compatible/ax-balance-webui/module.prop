@@ -1,0 +1,9 @@
+id=ax_balance_webui
+name=AX Balance WebUI (Compat)
+version=7.0
+versionCode=700
+author=Gabriel
+description=OmniShizuku-compatible no-root Balance plugin with safe Android battery & memory tuning (removed broken 4-byte .jpg banner, added functional toggle action.sh and clean rollback).
+axeronPlugin=13170
+minMagisk=0
+action=action.sh

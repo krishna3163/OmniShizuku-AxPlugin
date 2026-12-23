@@ -1,0 +1,6 @@
+id=celestial_render_flowx
+name=Celestial Render FlowX (Safe Edition)
+version=v1.7G-compat
+versionCode=17
+author=Kzyoo | kazuyoo-stuff (cleaned for OmniShizuku)
+description=Safe, Shizuku-compatible SurfaceFlinger, HWUI, and ADPF rendering flags ported from Celestial-Render-FlowX v1.7G. Strips thermal overrides, Adreno/Mali clock locks, destructive cache/no_backup/webview deletes, root .rc files, and donation redirects.

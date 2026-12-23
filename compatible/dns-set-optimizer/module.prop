@@ -1,0 +1,6 @@
+id=dns_set_optimizer
+name=DNS-Set Optimizer (Safe Edition)
+version=1.0-compat
+versionCode=1
+author=@shefuyu (cleaned for OmniShizuku)
+description=Safe DNS-over-TLS switcher (Cloudflare / Google / Quad9 / AdGuard) ported from DNS-set Plugin. Strips destructive no_backup/webview deletes, wifi remove-all-suggestions, network app force-stops, Telegram popup, and forced Private DNS disable on uninstall.

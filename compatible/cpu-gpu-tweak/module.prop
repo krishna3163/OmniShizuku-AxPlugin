@@ -1,0 +1,7 @@
+id=cpu_gpu_tweak
+name=CPU-GPU Tweak
+version=4.0
+versionCode=40
+author=TheXnOp1 (OmniShizuku compatible port)
+description=Safe non-root performance mode & HWUI hint-manager toggle. Removed thermal disabling, deviceidle disable, perf_harden=0, and logcat wipes.
+axeronPlugin=13000

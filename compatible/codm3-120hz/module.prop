@@ -1,0 +1,7 @@
+id=codm3_120hz
+name=CODM3 120Hz
+version=3.0
+versionCode=3
+author=@ZOGEN_TWEAKS (OmniShizuku compatible port)
+description=Safe CODM Garena/Global Game Mode performance profile with toggle and rollback.
+axeronPlugin=12030

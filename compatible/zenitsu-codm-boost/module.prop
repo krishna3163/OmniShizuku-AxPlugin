@@ -1,0 +1,7 @@
+id=zenitsu_codm_boost
+name=ZENITSU CODM Boost
+version=1.0
+versionCode=2
+author=@ZenitsuOfficialz (OmniShizuku compatible port)
+description=Safe CODM Game Mode & SkiaVK/animation toggle. Removed critical global device_config wipe from uninstall.sh.
+axeronPlugin=1

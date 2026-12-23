@@ -1,0 +1,26 @@
+#!/system/bin/sh
+
+echo "===== DISPLAY & REFRESH RATE ====="
+echo "System Peak  : $(settings get system peak_refresh_rate 2>/dev/null)"
+echo "System Min   : $(settings get system min_refresh_rate 2>/dev/null)"
+echo "Secure Peak  : $(settings get secure peak_refresh_rate 2>/dev/null)"
+
+echo ""
+echo "===== SURFACEFLINGER DURATIONS (ns) ====="
+echo "Phase-as-Dur : $(getprop debug.sf.use_phase_offsets_as_durations)"
+echo "Early App    : $(getprop debug.sf.early.app.duration)"
+echo "Late App     : $(getprop debug.sf.late.app.duration)"
+echo "HFPS Early A : $(getprop debug.sf.high_fps.early.app.duration)"
+echo "HFPS Late A  : $(getprop debug.sf.high_fps.late.app.duration)"
+echo "Early SF     : $(getprop debug.sf.early.sf.duration)"
+echo "Late SF      : $(getprop debug.sf.late.sf.duration)"
+echo "HFPS Early S : $(getprop debug.sf.high_fps.early.sf.duration)"
+echo "HFPS Late S  : $(getprop debug.sf.high_fps.late.sf.duration)"
+echo "Next-Vsync   : $(getprop debug.sf.phase_offset_threshold_for_next_vsync_ns)"
+
+echo ""
+echo "===== HWUI BUFFER FLAGS ====="
+echo "Buffer Age   : $(getprop debug.hwui.use_buffer_age)"
+echo "Skip Empty   : $(getprop debug.hwui.skip_empty_damage)"
+echo "Partial Upd  : $(getprop debug.hwui.use_partial_updates)"
+echo "DisableVSync : $(getprop debug.hwui.disable_vsync)"

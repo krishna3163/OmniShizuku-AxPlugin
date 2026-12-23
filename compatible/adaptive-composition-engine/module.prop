@@ -1,0 +1,8 @@
+id=render_composer
+name=Adaptive-Composition-Engine v4 (Compat)
+version=4.0
+versionCode=4
+author=@modulegaming6969fps (cleaned for OmniShizuku)
+description=OmniShizuku-compatible HWC composition toggle (removed missing APK unzip, su/0777 calls, SD-card script drop, YouTube/Telegram ad spam; added proper prop rollback).
+axeronPlugin=14600
+action=action.sh

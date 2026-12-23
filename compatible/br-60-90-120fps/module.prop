@@ -1,0 +1,8 @@
+id=br_60_90_120fps
+name=BR-60-90-120FPS (Compat)
+version=1.0
+versionCode=1
+author=Renz (cleaned for OmniShizuku)
+description=OmniShizuku-compatible 60/90/120Hz refresh-rate switcher (converted CRLF->LF, removed /sdcard/BR-FPS.log, undocumented SurfaceFlinger 1008 call & swapinterval=0, replaced broken 'restart' uninstall.sh with clean rollback).
+axeronPlugin=1300
+action=action.sh

@@ -1,0 +1,6 @@
+id=gx_pride_perf
+name=GxPride Perf Toggle (OmniShizuku Safe)
+version=2.0.5
+versionCode=205
+author=@ReiiEja (cleaned for OmniShizuku)
+description=Safe Performance/Balanced power-mode toggle and HWUI target power hint with backup/restore. Thermal override, donation redirect, and broken uninstall props removed.

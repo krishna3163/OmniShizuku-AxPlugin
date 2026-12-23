@@ -1,0 +1,8 @@
+id=android_source_gl
+name=Android Source GL (Compat)
+version=1.0
+versionCode=1
+author=AndroidID x Zxriee (cleaned for OmniShizuku)
+description=OmniShizuku-compatible OpenGL/SurfaceFlinger hints (fixed ID spaces, added integer versionCode=1, removed thermal throttle disable, renderer disable, VSync disable, and undefined reset_device_config call).
+axeronPlugin=14600
+action=action.sh

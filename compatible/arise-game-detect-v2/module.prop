@@ -1,0 +1,7 @@
+id=arise_game_detect_v2
+name=ARISE GAME DETECT ENGINE V2 (Compat)
+version=2.0-compat
+versionCode=21
+author=ARISE SYSTEM | @ariseplugin
+description=Normalized module.prop, removed infinite am kill-all loop, added full prop/animation rollback.
+axeronPlugin=13180

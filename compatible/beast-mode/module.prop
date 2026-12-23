@@ -1,0 +1,8 @@
+id=beast_mode
+name=Beast Mode (Safe Compat)
+version=1.0
+versionCode=1
+author=xander (cleaned for OmniShizuku)
+description=OmniShizuku-compatible gaming mode (fixed float versionCode, removed thermal-engine/zone disabling, removed CPU/GPU overclock & infinite loops, fixed critical uninstall bug that wrote 0 to cpu*/online).
+axeronPlugin=11200
+action=action.sh

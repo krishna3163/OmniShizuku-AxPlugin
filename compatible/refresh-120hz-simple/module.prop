@@ -1,0 +1,7 @@
+id=refresh_120hz_simple
+name=120Hz Refresh Rate (Simple)
+version=1.0
+versionCode=1
+author=OmniShizuku-AxPlugin (converted from SetEdit snippet)
+description=Sets peak_refresh_rate and user_refresh_rate to 120Hz safely. Converted from the SetEdit APK/TXT bundle into a valid OmniShizuku plugin.
+axeronPlugin=13000

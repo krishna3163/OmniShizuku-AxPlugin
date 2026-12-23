@@ -1,0 +1,6 @@
+id=game_boost_lite
+name=GameBoost Lite (OmniShizuku Safe)
+version=1.0
+versionCode=1
+author=Chatty (cleaned for OmniShizuku)
+description=Lightweight 0.5x animation scale toggle with backup/restore. Removed nonexistent keys and aggressive background process limit.

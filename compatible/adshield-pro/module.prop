@@ -1,0 +1,9 @@
+id=adshield_pro
+name=AdShield Pro v5.3 (Compat)
+version=5.3
+versionCode=530
+author=Gabriel (cleaned for OmniShizuku)
+description=OmniShizuku-compatible no-root Private DNS (DoT) ad/tracker blocker. Consolidated v1.0, v5.1, and v5.3; dropped broken 4-byte .jpg banner; replaced empty no-op scripts with real backup/toggle/restore using dns.adguard-dns.com.
+axeronPlugin=13170
+minMagisk=0
+action=action.sh

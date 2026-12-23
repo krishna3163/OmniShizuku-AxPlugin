@@ -1,0 +1,8 @@
+id=akuri_booster
+name=Akuri Booster (Compat)
+version=1.0
+versionCode=1
+author=Akuri (cleaned for OmniShizuku)
+description=OmniShizuku-compatible smooth animation & SkiaVK render hints (fixed ID spaces, broken post-fs-data syntax, undefined set_dns & $app, invalid system.prop setprop lines, thermal override, and infinite while-true loop).
+axeronPlugin=13100
+action=action.sh

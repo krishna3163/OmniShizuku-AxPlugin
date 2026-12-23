@@ -1,0 +1,7 @@
+id=buttery_battery
+name=Buttery Battery
+version=2.0
+versionCode=20
+author=MelanieMari (OmniShizuku compatible port)
+description=Safe adaptive battery, standby, and cached-app freezer optimizations with toggle and rollback.
+axeronPlugin=13000

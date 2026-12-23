@@ -1,0 +1,8 @@
+id=ereshikimaz_gaming_tweak
+name=All Game Booster by ERISHIKIMAZ (Compat)
+version=1.1
+versionCode=11
+author=@ERISHIKIMAZ
+description=OmniShizuku-compatible gaming booster (removed invalid adb shell prefixes, broken assignment lines, Samsung GOS/thermal disabling, Telegram popup, slow 1.6x animations, and echo syntax typos; added toggle action.sh and rollback).
+axeronPlugin=30
+action=action.sh

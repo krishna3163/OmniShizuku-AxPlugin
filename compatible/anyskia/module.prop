@@ -1,0 +1,8 @@
+id=anyskia
+name=Any Skia (Compat)
+version=1.3.1
+versionCode=131
+author=sxSoleum (cleaned for OmniShizuku)
+description=OmniShizuku-compatible Skia GL/VK renderer toggle (fixed capital VersionCode->versionCode, removed chmod -R 777 & axeronPlugin stripping, removed destructive other/bye.sh app-crash loop, added clean rollback).
+axeronPlugin=13000
+action=action.sh

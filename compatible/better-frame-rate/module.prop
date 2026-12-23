@@ -1,0 +1,8 @@
+id=better_frame_rate
+name=Better Frame Rate v1.0 (Compat)
+version=1.0
+versionCode=1
+author=SuikaCodes! (cleaned for OmniShizuku)
+description=OmniShizuku-compatible frame-rate & GPU hints (removed Telegram popup action.sh, logcat -c, root-only sysfs/VM writes, /data/adb rm -rf & /sdcard log; added real toggle and clean rollback).
+axeronPlugin=5001
+action=action.sh

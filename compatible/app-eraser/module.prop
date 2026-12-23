@@ -1,0 +1,9 @@
+id=app_eraser
+name=App Eraser (Safe Scan Compat)
+version=2.0
+versionCode=200
+author=Gabriel (cleaned for OmniShizuku)
+description=OmniShizuku-compatible read-only HyperOS/bloatware package scanner (removed broken 4-byte .jpg banner; action.sh lists installed candidates safely without auto-uninstalling any app).
+axeronPlugin=13170
+minMagisk=0
+action=action.sh

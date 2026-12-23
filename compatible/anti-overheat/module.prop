@@ -1,0 +1,8 @@
+id=anti_overheat
+name=Anti Overheat & Stable FPS (Compat)
+version=1.0
+versionCode=1
+author=Asukaaa Gaming (cleaned for OmniShizuku)
+description=OmniShizuku-compatible anti-overheat tuning (fixed ID spaces & float versionCode, removed thermalservice override-status 0, removed heat-inducing min_refresh_rate=120 & mobile_data_always_on=1, stopped hardcoding 60Hz on uninstall).
+axeronPlugin=13176
+action=action.sh

@@ -1,0 +1,6 @@
+id=frame_pacing
+name=FramePacing (OmniShizuku Safe)
+version=2.5.0
+versionCode=250
+author=@Bgaszz (cleaned for OmniShizuku)
+description=Dynamic refresh-rate SurfaceFlinger frame-pacing durations and safe HWUI buffer flags with targeted backup/restore and read-only status check.

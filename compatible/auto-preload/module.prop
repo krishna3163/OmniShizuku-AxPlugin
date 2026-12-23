@@ -1,0 +1,7 @@
+id=auto_preload
+name=AUTO-PRELOAD (OmniShizuku Compat)
+version=251116-compat
+versionCode=251116
+author=t.me/HoyoSlave
+description=Safe game preload & overlay helper (removed .bin extension issue, disown/nohup error, com.android.shell force-stop, bc dependency, input tap & Telegram auto-open).
+axeronPlugin=12200

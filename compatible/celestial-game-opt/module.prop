@@ -1,0 +1,7 @@
+id=celestial_game_opt
+name=Celestial-Game-Opt
+version=2.9
+versionCode=29
+author=Kzyoo (OmniShizuku compatible port)
+description=Safe ADPF & game frame-rate hints consolidated from v2.7-2.9. Removed native binaries, broken uninstall.sh (Private DNS wipe & 60Hz force), and logcat wipes.
+axeronPlugin=13000

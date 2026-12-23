@@ -1,0 +1,7 @@
+id=auto_ex_ef
+name=AUTO EX/EF (OmniShizuku Compat)
+version=9.6-compat
+versionCode=96
+author=Unknown (split from ABOMINATION bundle)
+description=Standalone split of AUTO.zip from ABOMINATION bundle. Normalized ASCII ID, integer versionCode, removed blocking getevent volume-key prompts.
+axeronPlugin=13000

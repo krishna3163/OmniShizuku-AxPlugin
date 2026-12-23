@@ -1,0 +1,6 @@
+id=gaming_fix_lag_overlay
+name=Gaming Fix Lag Overlay (OmniShizuku Safe)
+version=1.0
+versionCode=1
+author=@SHAM (cleaned for OmniShizuku)
+description=Applies safe Android Game Mode overlay hints only for installed supported games (CODM, MLBB, Blood Strike) with toggle and backup/restore.

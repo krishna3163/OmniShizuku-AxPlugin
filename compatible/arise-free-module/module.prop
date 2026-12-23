@@ -1,0 +1,7 @@
+id=arise_free_module
+name=ARISE FREE MODULE (Compat)
+version=1.0.0-compat
+versionCode=101
+author=ARISE SYSTEM | @ariseplugin
+description=Safe animation, touch, game driver, and standby tweaks. Normalized ID, removed root-only drop_caches, added full uninstall rollback.
+axeronPlugin=13170

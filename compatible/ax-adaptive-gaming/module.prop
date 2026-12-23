@@ -1,0 +1,8 @@
+id=ax_adaptive_gaming
+name=AxAdaptiveGaming (Compat)
+version=1.0
+versionCode=1
+author=AxAdaptiveGaming (cleaned for OmniShizuku)
+description=OmniShizuku-compatible adaptive thermal/RAM gaming profile helper (added integer versionCode=1, removed /sdcard/Android/data/*/cache delete & battery-draining 5s infinite polling loop, added clean uninstall.sh rollback).
+axeronPlugin=13100
+action=action.sh

@@ -1,0 +1,7 @@
+id=arise_low_latency_ultra
+name=ARISE LOW LATENCY ENGINE ULTRA (Compat)
+version=3.0-compat
+versionCode=31
+author=ARISE SYSTEM | @ariseplugin
+description=Normalized module.prop, removed periodic am kill-all loop, added safe animation & prop rollback.
+axeronPlugin=13180

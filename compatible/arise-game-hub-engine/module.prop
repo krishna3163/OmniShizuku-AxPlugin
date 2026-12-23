@@ -1,0 +1,7 @@
+id=arise_game_hub_engine
+name=ARISE GAME HUB ENGINE (Compat)
+version=2.0-compat
+versionCode=21
+author=ARISE SYSTEM | @ariseplugin
+description=Normalized module.prop, removed infinite am kill-all loop, added clean uninstall rollback (no am kill-all on uninstall).
+axeronPlugin=13180

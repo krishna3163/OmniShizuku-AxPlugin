@@ -1,0 +1,6 @@
+id=netguard_x
+name=NetGuard X Private DNS (OmniShizuku Safe)
+version=1.0
+versionCode=10
+author=@SuperChrisss (cleaned for OmniShizuku)
+description=Blocks ads and trackers system-wide via encrypted Private DNS (dns.adguard.com) with on/off toggle and backup/restore of original DNS settings.

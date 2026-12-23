@@ -1,0 +1,6 @@
+id=light_core
+name=Light Core Safe (OmniShizuku)
+version=1.0
+versionCode=1
+author=@justicelight (cleaned for OmniShizuku)
+description=Safe SkiaGL renderer hint and peak refresh-rate toggle with backup/restore. Thermal disable, bogus RenderScript frequency props, and conflicting refresh-rate overrides removed.

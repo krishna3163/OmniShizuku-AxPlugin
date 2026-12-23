@@ -134,8 +134,11 @@ def validate_zip(zip_path: Path) -> dict:
             prop_name = "module.prop" if "module.prop" in prop_candidates else sorted(prop_candidates)[0]
             if "/" in prop_name:
                 prefix = prop_name.split("/", 1)[0] + "/"
-            prop_text = zf.read(prop_name).decode("utf-8", errors="replace")
-            props = parse_module_prop(prop_text)
+            try:
+                prop_text = zf.read(prop_name).decode("utf-8", errors="replace")
+                props = parse_module_prop(prop_text)
+            except Exception as exc:
+                errors.append(f"Cannot read {prop_name}: {exc}")
 
         mod_id = props.get("id", "").strip()
         mod_name = props.get("name", "").strip() or zip_path.stem

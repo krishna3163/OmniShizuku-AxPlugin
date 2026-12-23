@@ -1,0 +1,6 @@
+id=lowtexyih_lite_skiagl
+name=LowTexYih Lite SkiaGL (OmniShizuku Safe)
+version=5.1
+versionCode=51
+author=@yih855 (cleaned for OmniShizuku)
+description=Safe SkiaGL renderer hint and 0.8x game overlay for detected supported games with backup/restore. Thermal disable, am kill-all, deviceidle disable, and forced app-kills removed.

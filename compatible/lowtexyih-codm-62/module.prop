@@ -1,0 +1,6 @@
+id=lowtexyih_codm_62
+name=LowTexYih CODM 6.2 Safe (OmniShizuku)
+version=6.2
+versionCode=62
+author=@yih855 (cleaned for OmniShizuku)
+description=Safe 0.5x animation toggle and optional CODM performance mode with backup/restore. Removes low_ram_mode=1, aggressive background_process_limit=3, blocking boot loop, and hwui fence overrides.

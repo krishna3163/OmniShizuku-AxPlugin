@@ -3,7 +3,7 @@
 <p align="center">
   <strong>A community collection of AxManager-compatible plugins and resources, plus audited & cleaned OmniShizuku/AxManager-compatible builds under <code>compatible/</code>.</strong>
   <br />
-  Browse the catalog, explore individual plugin details, or build clean installable zips directly from GitHub.
+  Browse the category index, inspect plugin features, or generate installable zips directly from GitHub.
 </p>
 
 <p align="center">
@@ -15,31 +15,85 @@
 
 ---
 
-## Explore the collection
+## Plugin Index (565 / 565 Audited)
 
-All **565 plugin/resource folders** under `plugins/` have been audited for OmniShizuku and AxManager compatibility. Original third-party archives remain untouched under `plugins/`, while cleaned, unobfuscated, reversible non-root modules live under `compatible/`.
+- [Cleaned Compatible Plugins (`compatible/`)](#compatible-plugins)
+- [Category Index (`plugins/` — 565 folders)](#category-index)
+  - [FPS Boosters & Game Modes](#fps-game) — **106**
+  - [Graphics, Renderers & Display](#graphics-display) — **48**
+  - [Performance & CPU/RAM Tweaks](#perf-cpu-ram) — **152**
+  - [Battery, Charging & Thermal](#battery-thermal) — **18**
+  - [Network, DNS & Connectivity](#network-dns) — **5**
+  - [System Tools, Audio & Utilities](#system-tools) — **79**
+  - [Other Plugins & Resources](#other) — **157**
+- [Build Installable Zips](#building-zips)
+- [Repository Layout](#repository-layout)
+- [Compatibility & Safety](#compatibility-and-safety)
 
 <p align="center">
   <a href="https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/compatible"><strong>Browse cleaned compatible plugins →</strong></a>
   &nbsp; · &nbsp;
-  <a href="https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/plugins"><strong>Browse original archive catalog →</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/krishna3163/OmniShizuku-AxPlugin/releases"><strong>Large-file downloads →</strong></a>
+  <a href="https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/plugins"><strong>Browse all 565 plugins →</strong></a>
   &nbsp; · &nbsp;
   <a href="https://github.com/krishna3163/OmniShizuku-AxPlugin/issues"><strong>Report an issue →</strong></a>
 </p>
 
-## Compatible plugins (`compatible/`)
+<a id="compatible-plugins"></a>
+## Cleaned Compatible Plugins (`compatible/`)
 
-Modules in [`compatible/`](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/compatible) are cleaned, human-readable POSIX `#!/system/bin/sh` plugins built for **OmniShizuku / AxManager** (non-root shell context):
+All **565 plugin folders** under `plugins/` were audited for OmniShizuku / AxManager non-root compatibility. Original archives remain untouched under `plugins/`, while cleaned, unobfuscated, reversible POSIX `#!/system/bin/sh` modules live under [`compatible/`](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/compatible):
 
 - **Valid metadata**: unique ASCII `id`, integer `versionCode`, `name`, `version`, `author`, and `description` in `module.prop`.
-- **Safe scripts**: LF line endings, syntax-checked with `sh -n`, and no thermal disabling, `ro.*` property writes, `rm -rf /data`, `logcat -G`, Telegram redirects, obfuscated `base64`/`eval`, or blocking foreground loops.
+- **Safe scripts**: LF line endings, `sh -n` validated, and free of thermal disabling, `ro.*` writes, `rm -rf /data`, `logcat -G`, Telegram redirects, obfuscated `base64`/`eval`, and blocking foreground loops.
 - **Reversible changes**: backup/restore state in `service.sh`, on-demand toggles in `action.sh`, and clean rollback in `uninstall.sh`.
 
-See [`compatible/README.md`](https://github.com/krishna3163/OmniShizuku-AxPlugin/blob/main/compatible/README.md) for the full Batches 1–34 audit table, and `compatible/AUDIT_BATCHES_35_46.md` (Draft PR #19) for the Batches 35–46 index covering Draft PRs #8–#18 (entries 201–565).
+For Batches 1–34 (entries 1–200), see [`compatible/README.md`](https://github.com/krishna3163/OmniShizuku-AxPlugin/blob/main/compatible/README.md). Below are the **18 modules added in Batches 35–46** (Draft PRs #8–#18, entries 201–565 — also indexed in `compatible/AUDIT_BATCHES_35_46.md`):
 
-### Building installable `.zip` archives
+- **`infinix-optimizer/`** (PR #8, #201–#230) — Cleaned non-root optimization with backup/restore.
+- **`kxtweaks-safe/`** (PR #8, #201–#230) — Safe subset of `KxTweaks` with rollback.
+- **`light-core/`** (PR #8, #201–#230) — Stripped unsafe/obfuscated calls; clean ASCII `id`.
+- **`lowtexyih-lite-skiagl/`** (PR #9, #231–#260) — Safe SkiaGL renderer backend toggle + rollback.
+- **`lowtexyih-lite-skiavk/`** (PR #9, #231–#260) — Safe SkiaVK renderer backend toggle + rollback.
+- **`mlbb-game-overlay/`** (PR #10, #261–#290) — Consolidated `ML90FPS`/`ML_120FPS` into real `90fps → 120fps → off` `game_overlay` toggle.
+- **`lowtexyih-codm-62/`** (PR #10, #261–#290) — Cleaned CODM performance overlay + rollback.
+- **`netguard-x/`** (PR #11, #291–#320) — AdGuard DoT Private DNS toggle with backup/restore & API ≥28 guard.
+- **`renz-fps-force/`** (PR #12, #321–#350) — Fixed malformed version & broken `uninstall.sh`; `60 → 90 → 120 → default` toggle.
+- **`sadpf-adpf/`** (PR #13, #351–#380) — Apache-2.0 ADPF hint toggle; removed Telegram redirect & blocking loop.
+- **`skiagl-renderer-kzyoo/`** (PR #14, #381–#410) — MIT SkiaGL backend; removed `eval` force-stop-all-apps loop & screen-lock `keyevent 26`.
+- **`skiavk-renderer-kzyoo/`** (PR #14, #381–#410) — MIT SkiaVK backend; removed `eval` force-stop-all-apps loop & screen-lock `keyevent 26`.
+- **`ultraperf-booster/`** (PR #15, #411–#440) — Safe Android 12+ fixed performance mode + `device_config` toggle; stripped `ro.*`, `kill-all` & daemon loop.
+- **`winscale-compat/`** (PR #16, #441–#470) — Apache-2.0 pure-POSIX `100% → 85% → 75% → reset` display scaler (no `bc` needed).
+- **`bootloop-protector-axm/`** (PR #16, #441–#470) — Safe 3-boot counter guard with numeric validation, `action.sh` reset & cleanup.
+- **`sfrevert-redvel/`** (PR #17, #501–#530) — Per-key backup/restore of 17 SurfaceFlinger debug duration/offset properties.
+- **`shizuku-auto-start/`** (PR #17, #501–#530) — Fixed invalid `id=1.0`/`versionCode=1.0`; existence-checked `start.sh` launcher.
+- **`codm-booster-light/`** (PR #18, #531–#565) — Safe CODM `game_overlay` (`0.85x, 120 FPS`) + `0.5x` animation toggle with backup/restore.
+
+<a id="category-index"></a>
+## Category Index (`plugins/` — 565 Folders)
+
+| Category | Count | Anchor |
+|---|---:|---|
+| Performance & CPU/RAM Tweaks | 152 | [`#perf-cpu-ram`](#perf-cpu-ram) |
+| FPS Boosters & Game Modes | 106 | [`#fps-game`](#fps-game) |
+| System Tools, Audio & Utilities | 79 | [`#system-tools`](#system-tools) |
+| Graphics, Renderers & Display | 48 | [`#graphics-display`](#graphics-display) |
+| Battery, Charging & Thermal | 18 | [`#battery-thermal`](#battery-thermal) |
+| Network, DNS & Connectivity | 5 | [`#network-dns`](#network-dns) |
+| Other Plugins & Resources | 157 | [`#other`](#other) |
+| **Total** | **565** | — |
+
+To expand the full **#001–#565** per-file catalog list (with category, file type, size, and links) directly into this `README.md`, run:
+
+```bash
+python3 scripts/update_readme_catalog.py
+```
+
+<!-- PLUGIN_CATALOG_START -->
+<!-- Run `python3 scripts/update_readme_catalog.py` to populate the full #001-#565 categorized listing. -->
+<!-- PLUGIN_CATALOG_END -->
+
+<a id="building-zips"></a>
+## Building Installable Zips
 
 ```bash
 python3 scripts/build_compatible_zips.py
@@ -47,28 +101,8 @@ python3 scripts/build_compatible_zips.py
 
 This packages every module under `compatible/` into installable `.zip` files under `dist/`.
 
-## Featured plugins
-
-A quick selection from the original catalog. Each **Open / Download** link takes you to that plugin's folder, where you can review its README and download the archive.
-
-| Plugin | Short description | Download |
-|---|---|---|
-| **DNS-set Plugin Net Optimizer** | DNS and network-optimization themed plugin archive. | [Open / Download](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/plugins/DNS-set_Plugin_Net_Optimizer) |
-| **Performance-AI V2.2** | Performance-tuning themed AxManager plugin archive. | [Open / Download](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/plugins/Performance-AI_V2.2_(AxM_Plugin)) |
-| **SkiaGL Renderer v1.0** | Renderer-related plugin for the SkiaGL graphics path. | [Open / Download](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/plugins/SkiaGL_Renderer_[_AxM_Plugin]_v1.0) |
-| **SkiaVK Renderer v1.0** | Renderer-related plugin for the Skia Vulkan path. | [Open / Download](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/plugins/SkiaVK_Renderer_[_AxM_Plugin]_v1.0) |
-| **Shell-AI x AxManager** | Shell/AI-themed AxManager plugin archive; detailed feature list is not included in its current README. | [Open / Download](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/plugins/Shell-Ai_x_AxManager_plugin) |
-| **AXM CODM VIP** | Call of Duty: Mobile-labelled plugin archive. | [Open / Download](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/plugins/AXM_CODM_VIP_PLUGIN) |
-| **ZYV3X VIP** | VIP-labelled AxManager plugin archive; functionality is not specified in its current README. | [Open / Download](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/plugins/ZYV3X_VIP_PLUGIN) |
-| **SUKUNA VIP** | VIP-labelled AxManager plugin archive; functionality is not specified in its current README. | [Open / Download](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/plugins/SUKUNA_VIP_PLUGIN) |
-| **ARISE VIP** | VIP-labelled AxManager plugin archive; functionality is not specified in its current README. | [Open / Download](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/plugins/ARISE_VIP_PLUGIN_(🥜)) |
-| **ACU Non-Root Plugin** | Non-root-labelled AxManager plugin archive. Check its files for exact requirements and features. | [Open / Download](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/plugins/%5BAX-NON-ROOT-PLUGIN%5DACU) |
-| **Drake.plugin** | AxManager plugin archive; detailed functionality is not documented in its current README. | [Open / Download](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/plugins/Drake.plugin) |
-| **S26 Ultra Balance** | Device-profile-labelled plugin for the Samsung Galaxy S26 Ultra. Verify device compatibility before use. | [Open / Download](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/plugins/S26Ultra_Balance_AxManager_Plugin_v1) |
-
-> **Note:** Original archives under `plugins/` are third-party files and are **not** certified safe or compatible. Prefer the cleaned modules under `compatible/` whenever available.
-
-## Repository layout
+<a id="repository-layout"></a>
+## Repository Layout
 
 ```text
 OmniShizuku-AxPlugin/
@@ -86,52 +120,25 @@ OmniShizuku-AxPlugin/
 │   │   └── README.md
 │   └── ...
 ├── scripts/
-│   └── build_compatible_zips.py
+│   ├── build_compatible_zips.py
+│   └── update_readme_catalog.py
 └── README.md
 ```
 
-## Downloading files
+<a id="compatibility-and-safety"></a>
+## Compatibility and Safety
 
-- **Cleaned compatible plugins:** clone the repo and run `python3 scripts/build_compatible_zips.py`, or browse [`compatible/`](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/compatible).
-- **Original third-party archives:** open the [plugin catalog](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/plugins), read its `README.md`, and use GitHub's **Download raw file** option.
-
-> **Large files:** GitHub's normal repository browsing does not contain several files larger than the repository's 49 MB handling limit. Those files are provided separately through the [large-files release](https://github.com/krishna3163/OmniShizuku-AxPlugin/releases/tag/v1.0-large-files).
-
-## Large files hosted in Releases
-
-The following files were skipped from the regular repository and are available in [Release `v1.0-large-files`](https://github.com/krishna3163/OmniShizuku-AxPlugin/releases/tag/v1.0-large-files):
-
-| File | Reported size |
-|---|---:|
-| `120FPS + AIMLOCK.zip` | 111.4 MB |
-| `BLOODSTRIKE CONFIG UPDATE FREE VERSION.zip` | 162.0 MB |
-| `LOSKISAV FREE CONFIG.zip` | 789.8 MB |
-| `Pubg Mobile Optimizer V1.3 [ Natsu Modz] (2).zip` | 541.4 MB |
-| `RealmeUI EXP 12.3.zip` | 504.3 MB |
-| `SHIZUKO MONSTER👹.zip` | 170.0 MB |
-
-## Compatibility and safety
-
-- Original archives under `plugins/` are third-party files; inclusion here does **not** mean every item is maintained, verified, or guaranteed to work on every device.
+- Original archives under `plugins/` are third-party files; inclusion here does **not** mean every item is safe, maintained, or guaranteed to work on every device.
 - Cleaned modules under `compatible/` target non-root Shizuku/AxManager shell execution and include rollback scripts, though actual behavior still depends on Android version and OEM implementation.
 - Always review a plugin's source before installing or running it, keep a backup, and only install files from sources you trust.
 
-## Contributing
+## Contributing & Issues
 
-Contributions that improve documentation, correct metadata, report broken downloads, or add properly attributed items are welcome.
-
-1. Open an issue describing the plugin or problem.
-2. Include the original source link and relevant version/device details.
-3. For a contribution, submit a pull request with a clear description and attribution.
-4. Do not upload files that you do not have permission to redistribute.
-
-## Issues and support
-
-Found a broken file, incorrect description, or compatibility problem? Please [open an issue](https://github.com/krishna3163/OmniShizuku-AxPlugin/issues) and include the plugin folder name and relevant details.
+Found a broken file, incorrect description, or compatibility problem? Please [open an issue](https://github.com/krishna3163/OmniShizuku-AxPlugin/issues) with the plugin folder name and relevant details.
 
 ## Disclaimer
 
-This repository is provided for archival, discovery, and community reference purposes. Plugin names, files, and trademarks belong to their respective authors. The repository maintainer is not responsible for damage, data loss, device instability, or other issues caused by third-party files. Always verify the original source, license, and permissions before use.
+This repository is provided for archival, discovery, and community reference purposes. Plugin names, files, and trademarks belong to their respective authors. The repository maintainer is not responsible for damage, data loss, device instability, or other issues caused by third-party files.
 
 ---
 

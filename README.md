@@ -20,8 +20,8 @@ A curated collection of AxManager and OmniShizuku plugins for non-rooted Android
   - [Network & DNS](#compat-network)
   - [Utilities & Shizuku helpers](#compat-utilities)
 - [Plugin catalog (`plugins/` — 565 folders)](#plugin-catalog)
-  - [FPS boosters & game modes](#fps-game) (106)
-  - [Graphics, renderers & display](#graphics-display) (48)
+  - [FPS boosters & game modes](#fps-game) (115)
+  - [Graphics, renderers & display](#graphics-display) (39)
   - [Performance & CPU/RAM tweaks](#perf-cpu-ram) (152)
   - [Battery, charging & thermal](#battery-thermal) (18)
   - [Network, DNS & connectivity](#network-dns) (5)
@@ -81,21 +81,19 @@ Cleaned, unobfuscated POSIX `#!/system/bin/sh` modules with unique ASCII `id`, i
 
 ## Plugin catalog (`plugins/` — 565 folders)
 
-All 565 original folders under [`plugins/`](plugins/) are grouped below. Run `python3 scripts/update_readme_catalog.py` to regenerate the complete `#001`–`#565` per-item bullet list in this exact style.
+All 565 original folders under [`plugins/`](plugins/) are grouped below. Run `python3 scripts/update_readme_catalog.py` to populate every `#001`–`#565` entry inline in this exact `awesome-shizuku` format.
 
 <!-- PLUGIN_CATALOG_START -->
 
 ### Category summary
 
-* [FPS boosters & game modes](#fps-game) - **106** folders
-* [Graphics, renderers & display](#graphics-display) - **48** folders
+* [FPS boosters & game modes](#fps-game) - **115** folders
+* [Graphics, renderers & display](#graphics-display) - **39** folders
 * [Performance & CPU/RAM tweaks](#perf-cpu-ram) - **152** folders
 * [Battery, charging & thermal](#battery-thermal) - **18** folders
 * [Network, DNS & connectivity](#network-dns) - **5** folders
 * [System tools, audio & utilities](#system-tools) - **79** folders
 * [Other plugins & resources](#other) - **157** folders
-
-<!-- Run `python3 scripts/update_readme_catalog.py` to populate every #001-#565 entry inline. -->
 
 <!-- PLUGIN_CATALOG_END -->
 

@@ -1,0 +1,6 @@
+id=renz_fps_force
+name=Renz FPS Force 60/90/120Hz (OmniShizuku Safe)
+version=1.0
+versionCode=1
+author=Renz (cleaned for OmniShizuku)
+description=Cycles display peak refresh-rate preference (60Hz / 90Hz / 120Hz / default) with backup/restore. Fixed garbled module.prop, missing versionCode, broken uninstall.sh, and /sdcard log spam.

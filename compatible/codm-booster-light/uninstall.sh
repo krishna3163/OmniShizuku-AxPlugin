@@ -27,4 +27,3 @@ if [ -f "$BACKUP_FILE" ]; then
 fi
 
 rm -rf "$STATE_DIR" 2>/dev/null || true
-EOF

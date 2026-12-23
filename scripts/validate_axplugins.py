@@ -99,9 +99,21 @@ def validate_zip(zip_path: Path) -> dict:
         }
 
     with zf:
-        bad_member = zf.testzip()
-        if bad_member is not None:
-            errors.append(f"CRC error in ZIP entry: {bad_member}")
+        try:
+            bad_member = zf.testzip()
+            if bad_member is not None:
+                errors.append(f"CRC error in ZIP entry: {bad_member}")
+        except Exception as exc:
+            errors.append(f"Password-protected or unreadable ZIP: {exc}")
+            return {
+                "path": rel,
+                "name": zip_path.stem,
+                "id": "",
+                "version": "",
+                "status": "FAIL",
+                "errors": errors,
+                "warnings": warnings,
+            }
 
         names = zf.namelist()
         for member in names:

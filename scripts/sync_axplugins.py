@@ -17,12 +17,29 @@ import re
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
+import zipfile
 
 ROOT = Path(__file__).resolve().parent.parent
 BASE_URL = "https://www.magiskmodule.com"
+REPO_RAW_BASE = "https://raw.githubusercontent.com/krishna3163/OmniShizuku-AxPlugin/main"
 RETRY_STATUSES = {403, 408, 429, 500, 502, 503, 504}
 TEMPFAIL_EXIT = 75
+SKIP_ZIP_MARKERS = (
+    "mais.de.",
+    "97.módulos",
+    "97.modulos",
+    "all_plugins_in_1",
+    "plug_40",
+    "install_log",
+    "quickshell_log",
+    "bugreport",
+    "axmanager_v",
+    "shizuku-",
+    "local_adb",
+    "mt_manager",
+)
 
 
 def clean_text(raw: str | None) -> str:
@@ -343,6 +360,88 @@ def scrape_category(
     return result, new_count, rate_limited
 
 
+def format_size(num_bytes: int) -> str:
+    if num_bytes >= 1024 * 1024:
+        return f"{num_bytes / (1024 * 1024):.1f} MB"
+    if num_bytes >= 1024:
+        return f"{max(1, round(num_bytes / 1024))} KB"
+    return f"{num_bytes} B"
+
+
+def read_module_prop_from_zip(zip_path: Path) -> dict[str, str]:
+    props: dict[str, str] = {}
+    try:
+        with zipfile.ZipFile(zip_path, "r") as zf:
+            candidates = [
+                n for n in zf.namelist()
+                if n == "module.prop" or (n.count("/") == 1 and n.endswith("/module.prop"))
+            ]
+            if not candidates:
+                return props
+            target = "module.prop" if "module.prop" in candidates else sorted(candidates)[0]
+            raw = zf.read(target).decode("utf-8", errors="replace")
+            for line in raw.splitlines():
+                line = line.strip()
+                if not line or line.startswith("#") or "=" not in line:
+                    continue
+                k, v = line.split("=", 1)
+                props[k.strip()] = v.strip()
+    except Exception as exc:
+        print(f"[warn] Could not inspect {zip_path.name}: {exc}")
+    return props
+
+
+def scan_local_plugins() -> list[dict]:
+    plugins_dir = ROOT / "plugins"
+    if not plugins_dir.is_dir():
+        return []
+
+    local_items: list[dict] = []
+    for zip_path in sorted(plugins_dir.rglob("*.zip"), key=lambda p: p.as_posix().lower()):
+        if not zip_path.is_file():
+            continue
+        lower_name = zip_path.name.lower()
+        if any(marker in lower_name for marker in SKIP_ZIP_MARKERS):
+            continue
+
+        props = read_module_prop_from_zip(zip_path)
+        rel_posix = zip_path.relative_to(ROOT).as_posix()
+        encoded_path = urllib.parse.quote(rel_posix, safe="/")
+        raw_url = f"{REPO_RAW_BASE}/{encoded_path}"
+
+        fallback_name = zip_path.stem.replace("_", " ").strip()
+        name = clean_text(props.get("name")) or fallback_name
+        slug_base = props.get("id") or zip_path.parent.name or zip_path.stem
+        slug = re.sub(r"[^a-zA-Z0-9._-]+", "-", slug_base).strip("-").lower() or "axplugin"
+        author = clean_text(props.get("author"))
+        if author and not author.startswith("@"):
+            author = f"@{author}"
+        version = clean_text(props.get("version"))
+        summary = clean_text(props.get("description"))[:240]
+        if not summary:
+            summary = "Direct AxManager plugin ZIP from OmniShizuku-AxPlugin."
+
+        local_items.append({
+            "id": props.get("id") or slug,
+            "name": name,
+            "slug": slug,
+            "author": author,
+            "version": version,
+            "installs": "",
+            "downloadCount": 0,
+            "size": format_size(zip_path.stat().st_size),
+            "category": "axmanager-plugin",
+            "categorySlug": "axmanager-plugin",
+            "summary": summary,
+            "thumbnail": None,
+            "url": raw_url,
+            "updatedAt": "",
+        })
+
+    print(f"[local] Scanned {len(local_items)} direct plugin ZIPs from plugins/")
+    return local_items
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--max-pages", type=int, default=45)
@@ -351,26 +450,36 @@ def main() -> int:
 
     out_path = ROOT / "plugins.json"
     existing = load_existing(out_path)
-    items, new_count, hit_rl = scrape_category(
+    scraped_items, new_count, hit_rl = scrape_category(
         "axmanager-plugin",
         existing,
         max_pages=args.max_pages,
         page_delay=args.delay,
     )
+    local_items = scan_local_plugins()
 
-    if items:
-        out_path.write_text(json.dumps(items, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    merged_items: list[dict] = []
+    seen_urls: set[str] = set()
+    for item in local_items + scraped_items:
+        url = item.get("url", "")
+        if url and url not in seen_urls:
+            seen_urls.add(url)
+            merged_items.append(item)
+
+    if merged_items:
+        out_path.write_text(json.dumps(merged_items, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
     meta = {
         "category": "axmanager-plugin",
         "source": f"{BASE_URL}/category/axmanager-plugin",
-        "total_plugins": len(items),
+        "local_direct_zips": len(local_items),
+        "total_plugins": len(merged_items),
         "new_plugins_found": new_count,
         "rate_limited": hit_rl,
         "last_scan_utc": datetime.now(timezone.utc).isoformat(),
     }
     (ROOT / "sync_meta.json").write_text(json.dumps(meta, indent=2) + "\n", encoding="utf-8")
-    print(f"Synced axmanager-plugin: total={len(items)}, new={new_count}, rate_limited={hit_rl}")
+    print(f"Synced axmanager-plugin: local={len(local_items)}, total={len(merged_items)}, new={new_count}, rate_limited={hit_rl}")
     return TEMPFAIL_EXIT if hit_rl else 0
 
 

@@ -1,0 +1,8 @@
+id=shizuku_auto_start
+name=Shizuku Auto Start (Compat)
+version=1.0
+versionCode=1
+author=@Zota (cleaned for OmniShizuku)
+description=Starts Shizuku on boot/action if its start script is present (fixed non-unique id=1.0 and non-integer versionCode=1.0).
+axeronPlugin=13000
+action=action.sh

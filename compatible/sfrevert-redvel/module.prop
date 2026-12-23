@@ -1,0 +1,8 @@
+id=sfrevert_redvel
+name=RedVelsf SurfaceFlinger Revert (Compat)
+version=1.0
+versionCode=131
+author=sxSoleum (cleaned for OmniShizuku)
+description=Backs up default SurfaceFlinger debug duration/offset properties and restores them cleanly on demand via action.sh without rebooting.
+axeronPlugin=13000
+action=action.sh

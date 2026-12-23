@@ -1,0 +1,8 @@
+id=ultraperf_booster_compat
+name=Ultra Performance Booster (Compat)
+version=3.0
+versionCode=30
+author=@SuperChrisss (cleaned for OmniShizuku)
+description=Safe non-root Android 12+ fixed performance mode and cached-process tuner with backup/restore. Removed ro.* props, ineffective dalvik.vm tweaks, cmd activity kill-all, and blocking while-true daemon.
+axeronPlugin=13000
+action=action.sh

@@ -1,0 +1,8 @@
+id=winscale_compat
+name=Winscale Display Scaler (Compat)
+version=1.0
+versionCode=1
+author=Dcx400 (cleaned for OmniShizuku)
+description=Safe non-root display downscaler (100% / 85% / 75% / reset) using wm size & wm density without requiring /system/bin/bc (Apache-2.0). Removed Telegram link and WebUI requirement.
+axeronPlugin=13000
+action=action.sh

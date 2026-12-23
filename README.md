@@ -1,9 +1,9 @@
 # OmniShizuku AxPlugin Collection
 
 <p align="center">
-  <strong>A community collection of AxManager-compatible plugins and resources.</strong>
+  <strong>A community collection of AxManager-compatible plugins and resources, plus audited & cleaned OmniShizuku/AxManager-compatible builds under <code>compatible/</code>.</strong>
   <br />
-  Browse the catalog, explore individual plugin details, and download available files directly from GitHub.
+  Browse the catalog, explore individual plugin details, or build clean installable zips directly from GitHub.
 </p>
 
 <p align="center">
@@ -17,19 +17,39 @@
 
 ## Explore the collection
 
-This repository currently contains **565 plugin/resource folders**. Each item is organized separately under `plugins/`, with its own `README.md` where available, so you can inspect an item before downloading it.
+All **565 plugin/resource folders** under `plugins/` have been audited for OmniShizuku and AxManager compatibility. Original third-party archives remain untouched under `plugins/`, while cleaned, unobfuscated, reversible non-root modules live under `compatible/`.
 
 <p align="center">
-  <a href="https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/plugins"><strong>Browse all plugins →</strong></a>
+  <a href="https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/compatible"><strong>Browse cleaned compatible plugins →</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/plugins"><strong>Browse original archive catalog →</strong></a>
   &nbsp; · &nbsp;
   <a href="https://github.com/krishna3163/OmniShizuku-AxPlugin/releases"><strong>Large-file downloads →</strong></a>
   &nbsp; · &nbsp;
   <a href="https://github.com/krishna3163/OmniShizuku-AxPlugin/issues"><strong>Report an issue →</strong></a>
 </p>
 
+## Compatible plugins (`compatible/`)
+
+Modules in [`compatible/`](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/compatible) are cleaned, human-readable POSIX `#!/system/bin/sh` plugins built for **OmniShizuku / AxManager** (non-root shell context):
+
+- **Valid metadata**: unique ASCII `id`, integer `versionCode`, `name`, `version`, `author`, and `description` in `module.prop`.
+- **Safe scripts**: LF line endings, syntax-checked with `sh -n`, and no thermal disabling, `ro.*` property writes, `rm -rf /data`, `logcat -G`, Telegram redirects, obfuscated `base64`/`eval`, or blocking foreground loops.
+- **Reversible changes**: backup/restore state in `service.sh`, on-demand toggles in `action.sh`, and clean rollback in `uninstall.sh`.
+
+See [`compatible/README.md`](https://github.com/krishna3163/OmniShizuku-AxPlugin/blob/main/compatible/README.md) for the full Batches 1–34 audit table, and `compatible/AUDIT_BATCHES_35_46.md` (Draft PR #19) for the Batches 35–46 index covering Draft PRs #8–#18 (entries 201–565).
+
+### Building installable `.zip` archives
+
+```bash
+python3 scripts/build_compatible_zips.py
+```
+
+This packages every module under `compatible/` into installable `.zip` files under `dist/`.
+
 ## Featured plugins
 
-A quick selection from the catalog. Each **Open / Download** link takes you to that plugin's folder, where you can review its README and download the archive.
+A quick selection from the original catalog. Each **Open / Download** link takes you to that plugin's folder, where you can review its README and download the archive.
 
 | Plugin | Short description | Download |
 |---|---|---|
@@ -46,30 +66,34 @@ A quick selection from the catalog. Each **Open / Download** link takes you to t
 | **Drake.plugin** | AxManager plugin archive; detailed functionality is not documented in its current README. | [Open / Download](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/plugins/Drake.plugin) |
 | **S26 Ultra Balance** | Device-profile-labelled plugin for the Samsung Galaxy S26 Ultra. Verify device compatibility before use. | [Open / Download](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/plugins/S26Ultra_Balance_AxManager_Plugin_v1) |
 
-> **Note:** These short summaries are based on the plugin names and the documentation currently present in the repository. They are not independent compatibility or safety certifications. The catalog contains many more items—use **Browse all plugins** to explore all 565 folders.
+> **Note:** Original archives under `plugins/` are third-party files and are **not** certified safe or compatible. Prefer the cleaned modules under `compatible/` whenever available.
 
 ## Repository layout
 
 ```text
 OmniShizuku-AxPlugin/
+├── compatible/
+│   ├── <clean-module>/
+│   │   ├── module.prop
+│   │   ├── service.sh
+│   │   ├── action.sh
+│   │   └── uninstall.sh
+│   ├── README.md
+│   └── AUDIT_BATCHES_35_46.md
 ├── plugins/
 │   ├── <plugin-name>/
 │   │   ├── <plugin-file>
 │   │   └── README.md
 │   └── ...
+├── scripts/
+│   └── build_compatible_zips.py
 └── README.md
 ```
 
-- **One folder per item** — plugin files are grouped by their plugin directory.
-- **Plugin-level documentation** — open the item's `README.md` for the information provided for that item.
-- **GitHub-hosted files** — browse the folder and open or download files from GitHub.
-
 ## Downloading files
 
-1. Open the [plugin catalog](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/plugins).
-2. Select a plugin folder or use one of the featured links above.
-3. Read its `README.md` and review the included files.
-4. Open the required file and use GitHub's **Download raw file** option.
+- **Cleaned compatible plugins:** clone the repo and run `python3 scripts/build_compatible_zips.py`, or browse [`compatible/`](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/compatible).
+- **Original third-party archives:** open the [plugin catalog](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/plugins), read its `README.md`, and use GitHub's **Download raw file** option.
 
 > **Large files:** GitHub's normal repository browsing does not contain several files larger than the repository's 49 MB handling limit. Those files are provided separately through the [large-files release](https://github.com/krishna3163/OmniShizuku-AxPlugin/releases/tag/v1.0-large-files).
 
@@ -88,11 +112,9 @@ The following files were skipped from the regular repository and are available i
 
 ## Compatibility and safety
 
-- This repository is a collection of third-party plugin/resource files; inclusion here does **not** mean every item is maintained, verified, or guaranteed to work on every device.
-- Compatibility depends on the plugin, AxManager version, Android version, device/OEM implementation, and required permissions.
-- Review the plugin's own documentation and source before installing or running it.
-- Only install files from sources you trust. Keep a backup and understand what a plugin changes before granting elevated access.
-- Do not assume a plugin is safe simply because it is listed in this repository.
+- Original archives under `plugins/` are third-party files; inclusion here does **not** mean every item is maintained, verified, or guaranteed to work on every device.
+- Cleaned modules under `compatible/` target non-root Shizuku/AxManager shell execution and include rollback scripts, though actual behavior still depends on Android version and OEM implementation.
+- Always review a plugin's source before installing or running it, keep a backup, and only install files from sources you trust.
 
 ## Contributing
 

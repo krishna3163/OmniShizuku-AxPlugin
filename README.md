@@ -4,7 +4,7 @@
 [![License](https://img.shields.io/github/license/krishna3163/OmniShizuku-AxPlugin?style=flat-square)](https://github.com/krishna3163/OmniShizuku-AxPlugin/blob/main/LICENSE)
 [![Plugins Audited](https://img.shields.io/badge/audited-565%20%2F%20565-brightgreen?style=flat-square)](https://github.com/krishna3163/OmniShizuku-AxPlugin/tree/main/compatible)
 
-A curated collection of AxManager and OmniShizuku plugins for non-rooted Android devices using Shizuku/ADB shell privileges. All **565 folders** under `plugins/` have been audited, and safe, cleaned, reversible builds live under [`compatible/`](compatible/).
+A curated collection of AxManager and OmniShizuku plugins for non-rooted Android devices using Shizuku/ADB shell privileges. All **565 folders** under `plugins/` are audited and indexed below, and safe, cleaned, reversible builds live under [`compatible/`](compatible/).
 
 > [!NOTE]
 > Prefer modules under [`compatible/`](compatible/) whenever available — original archives under [`plugins/`](plugins/) are unverified third-party files kept only for archival reference.
@@ -19,14 +19,14 @@ A curated collection of AxManager and OmniShizuku plugins for non-rooted Android
   - [Performance & system tweaks](#compat-perf)
   - [Network & DNS](#compat-network)
   - [Utilities & Shizuku helpers](#compat-utilities)
-- [Plugin catalog (`plugins/` — 565 folders)](#plugin-catalog)
-  - [FPS boosters & game modes](#fps-game) (106)
-  - [Graphics, renderers & display](#graphics-display) (48)
-  - [Performance & CPU/RAM tweaks](#perf-cpu-ram) (152)
-  - [Battery, charging & thermal](#battery-thermal) (18)
-  - [Network, DNS & connectivity](#network-dns) (5)
-  - [System tools, audio & utilities](#system-tools) (79)
-  - [Other plugins & resources](#other) (157)
+- [Full plugin catalog (`plugins/` — 565 / 565)](#plugin-catalog)
+  - [FPS boosters & game modes](catalog/fps-game.md) (115)
+  - [Graphics, renderers & display](catalog/graphics-display.md) (39)
+  - [Performance & CPU/RAM tweaks](catalog/perf-cpu-ram.md) (152)
+  - [Battery, charging & thermal](catalog/battery-thermal.md) (18)
+  - [Network, DNS & connectivity](catalog/network-dns.md) (5)
+  - [System tools, audio & utilities](catalog/system-tools.md) (79)
+  - [Other plugins & resources](catalog/other.md) (157)
 - [Building installable zips](#building-installable-zips)
 - [Annotations](#annotations)
 - [Safety & disclaimer](#safety--disclaimer)
@@ -37,7 +37,7 @@ A curated collection of AxManager and OmniShizuku plugins for non-rooted Android
 
 ## Compatible plugins (`compatible/`)
 
-Cleaned, unobfuscated POSIX `#!/system/bin/sh` modules with unique ASCII `id`, integer `versionCode`, LF line endings, `sh -n` validation, and backup/restore rollback. For the complete Batches 1–34 audit table, see [`compatible/README.md`](compatible/README.md). For Batches 35–46 (Draft PRs #8–#18), see [`compatible/AUDIT_BATCHES_35_46.md`](compatible/AUDIT_BATCHES_35_46.md).
+Cleaned, unobfuscated POSIX `#!/system/bin/sh` modules with unique ASCII `id`, integer `versionCode`, LF line endings, `sh -n` validation, and backup/restore rollback. For the complete Batches 1–34 audit table, see [`compatible/README.md`](compatible/README.md). For Batches 35–46 (PRs #8–#18), see [`compatible/AUDIT_BATCHES_35_46.md`](compatible/AUDIT_BATCHES_35_46.md).
 
 <a id="compat-fps-game"></a>
 ### FPS & game modes
@@ -79,25 +79,18 @@ Cleaned, unobfuscated POSIX `#!/system/bin/sh` modules with unique ASCII `id`, i
 
 --------------------
 
-## Plugin catalog (`plugins/` — 565 folders)
+<a id="plugin-catalog"></a>
+## Full plugin catalog (`plugins/` — 565 / 565)
 
-All 565 original folders under [`plugins/`](plugins/) are grouped below. Run `python3 scripts/update_readme_catalog.py` to regenerate the complete `#001`–`#565` per-item bullet list in this exact style.
+Every single folder (`#001`–`#565`) is indexed across 7 category lists in `catalog/`:
 
-<!-- PLUGIN_CATALOG_START -->
-
-### Category summary
-
-* [FPS boosters & game modes](#fps-game) - **106** folders
-* [Graphics, renderers & display](#graphics-display) - **48** folders
-* [Performance & CPU/RAM tweaks](#perf-cpu-ram) - **152** folders
-* [Battery, charging & thermal](#battery-thermal) - **18** folders
-* [Network, DNS & connectivity](#network-dns) - **5** folders
-* [System tools, audio & utilities](#system-tools) - **79** folders
-* [Other plugins & resources](#other) - **157** folders
-
-<!-- Run `python3 scripts/update_readme_catalog.py` to populate every #001-#565 entry inline. -->
-
-<!-- PLUGIN_CATALOG_END -->
+* [FPS boosters & game modes](catalog/fps-game.md) - **115** folders
+* [Graphics, renderers & display](catalog/graphics-display.md) - **39** folders
+* [Performance & CPU/RAM tweaks](catalog/perf-cpu-ram.md) - **152** folders
+* [Battery, charging & thermal](catalog/battery-thermal.md) - **18** folders
+* [Network, DNS & connectivity](catalog/network-dns.md) - **5** folders
+* [System tools, audio & utilities](catalog/system-tools.md) - **79** folders
+* [Other plugins & resources](catalog/other.md) - **157** folders
 
 --------------------
 

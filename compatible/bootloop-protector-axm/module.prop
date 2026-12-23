@@ -1,0 +1,8 @@
+id=bootloop_protector_axm
+name=Bootloop Protector AXM (Compat)
+version=2.0
+versionCode=200
+author=TerX Official (cleaned for OmniShizuku)
+description=Safe non-root boot-counter guard that disables other AxManager plugins after 3 incomplete boots and resets after a stable boot.
+axeronPlugin=13000
+action=action.sh

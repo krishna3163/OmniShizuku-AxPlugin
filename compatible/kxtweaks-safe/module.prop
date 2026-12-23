@@ -1,0 +1,6 @@
+id=kxtweaks_safe
+name=KxTweaks Safe Toggle (OmniShizuku)
+version=1.0
+versionCode=1
+author=@KarusXenxyz (cleaned for OmniShizuku)
+description=Safe Performance/Balanced power-mode toggle with optional SkiaVK HWUI hint and full backup/restore. Hourly trim-caches loop, thermal override, zram disable, and sysfs CPU reads removed.

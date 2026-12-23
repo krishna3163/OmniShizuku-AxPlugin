@@ -1,0 +1,6 @@
+id=infinix_optimizer
+name=Infinix Optimizer (OmniShizuku Safe)
+version=1.0
+versionCode=1
+author=@Zestofficial (cleaned for OmniShizuku)
+description=Safe Performance/Balanced power-mode toggle, refresh-rate preference, and optional CODM 0.8x/120fps game overlay with backup/restore. Fake ro.* props, SurfaceFlinger binder call, and typoed props removed.

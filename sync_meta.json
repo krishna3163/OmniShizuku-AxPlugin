@@ -1,8 +1,9 @@
 {
   "category": "axmanager-plugin",
   "source": "https://www.magiskmodule.com/category/axmanager-plugin",
-  "total_plugins": 324,
+  "local_direct_zips": 456,
+  "total_plugins": 780,
   "new_plugins_found": 0,
   "rate_limited": false,
-  "last_scan_utc": "2026-12-23T15:01:17.348805+00:00"
+  "last_scan_utc": "2026-12-23T15:11:29.690118+00:00"
 }
